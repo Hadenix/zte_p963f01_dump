@@ -57,9 +57,10 @@
               <item name = "band1900"   value = "0"/>
           </params_value>
        </params_rat>
-       <params_rat name = "WCDMA" operation = "1" count = "4">
+       <params_rat name = "WCDMA" operation = "1">
            <item name = "1"  value ="1"/>
            <item name = "2"  value ="2"/>
+           <item name = "4"  value ="2"/>
            <item name = "5"  value ="3"/>
            <item name = "8"  value ="4"/>
        </params_rat>
@@ -146,9 +147,10 @@
                 <item name = "band1900"   value = "0"/>
             </params_value>
         </params_rat>
-        <params_rat name = "WCDMA" operation = "1" count = "4">
+        <params_rat name = "WCDMA" operation = "1">
             <item name = "1"  value ="1"/>
             <item name = "2"  value ="-2"/>
+            <item name = "4"  value ="2"/>
             <item name = "5"  value ="3"/>
             <item name = "8"  value ="4"/>
         </params_rat>
@@ -235,9 +237,10 @@
                 <item name = "band1900"   value = "0"/>
             </params_value>
         </params_rat>
-        <params_rat name = "WCDMA" operation = "1" count = "4">
+        <params_rat name = "WCDMA" operation = "1">
             <item name = "1"  value ="-1"/>
             <item name = "2"  value ="-2"/>
+            <item name = "4"  value ="2"/>
             <item name = "5"  value ="3"/>
             <item name = "8"  value ="4"/>
         </params_rat>
@@ -324,9 +327,10 @@
                 <item name = "band1900"   value = "0"/>
             </params_value>
         </params_rat>
-        <params_rat name = "WCDMA" operation = "1" count = "4">
+        <params_rat name = "WCDMA" operation = "1">
             <item name = "1"  value ="1"/>
             <item name = "2"  value ="2"/>
+            <item name = "4"  value ="2"/>
             <item name = "5"  value ="3"/>
             <item name = "8"  value ="4"/>
         </params_rat>
@@ -413,9 +417,10 @@
                 <item name = "band1900"   value = "0"/>
             </params_value>
         </params_rat>
-        <params_rat name = "WCDMA" operation = "1" count = "4">
+        <params_rat name = "WCDMA" operation = "1">
             <item name = "1"  value ="1"/>
             <item name = "2"  value ="2"/>
+            <item name = "4"  value ="2"/>
             <item name = "5"  value ="3"/>
             <item name = "8"  value ="4"/>
         </params_rat>
@@ -502,11 +507,12 @@
                 <item name = "band1900"   value = "0"/>
             </params_value>
         </params_rat>
-        <params_rat name = "WCDMA" operation = "1" count = "4">
+        <params_rat name = "WCDMA" operation = "1">
             <item name = "1"  value ="1"/>
             <item name = "2"  value ="2"/>
-            <item name = "5"  value ="3"/>
-            <item name = "8"  value ="4"/>
+            <item name = "4"  value =""/>
+            <item name = "5"  value =""/>
+            <item name = "8"  value =""/>
         </params_rat>
         <params_rat  name = "LTE" operation = "1">
             <item name = "1"  value ="1"/>
@@ -591,9 +597,10 @@
                 <item name = "band1900"   value = "0"/>
             </params_value>
         </params_rat>
-        <params_rat name = "WCDMA" operation = "1" count = "4">
+        <params_rat name = "WCDMA" operation = "1">
             <item name = "1"  value ="1"/>
             <item name = "2"  value ="2"/>
+            <item name = "4"  value ="2"/>
             <item name = "5"  value ="3"/>
             <item name = "8"  value ="4"/>
         </params_rat>
@@ -680,9 +687,10 @@
                 <item name = "band1900"   value = "0"/>
             </params_value>
         </params_rat>
-        <params_rat name = "WCDMA" operation = "1" count = "4">
+        <params_rat name = "WCDMA" operation = "1">
             <item name = "1"  value ="1"/>
             <item name = "2"  value ="2"/>
+            <item name = "4"  value ="2"/>
             <item name = "5"  value ="3"/>
             <item name = "8"  value ="4"/>
         </params_rat>

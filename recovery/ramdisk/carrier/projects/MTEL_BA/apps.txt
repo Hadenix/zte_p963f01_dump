@@ -1,9 +1,0 @@
-mgo2
-UMEBrowser
-BestWeather
-appmanager.conf
-facebook
-facebook-appmanager
-facebook-installer
-facebook-services
-FaceLock

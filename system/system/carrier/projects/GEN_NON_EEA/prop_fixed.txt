@@ -1,7 +1,0 @@
-persist.custom.variant.id=GEN_NON_EEA 
-ro.build.display.id=GEN_GLB_D_V10_VITA_V1.0 
-persist.vendor.sys.volte.enable=false 
-persist.sys.support.vt=false 
-persist.dbg.wfc_avail_ovr=0 
-ro.oem.key1=GEN_NON_EEA
-

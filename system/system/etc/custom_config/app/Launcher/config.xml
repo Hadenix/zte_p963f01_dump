@@ -1,5 +1,5 @@
 <resources>
-    <integer name="WORKSPACE_Y">6</integer>
+    <integer name="WORKSPACE_Y">5</integer>
     <integer name="WORKSPACE_X">4</integer>
     <integer name="MIN_SCREEN_COUNT">1</integer>
     <integer name="DEFAULT_SCREEN">0</integer>
@@ -31,6 +31,4 @@
     <string name="MY_PHOTOS_PACKAGE">com.google.android.apps.photos</string>
     <boolean name="ALLOW_ROTATE">true</boolean>
     <integer name="ICON_SIZE_LANDSCAPE">34</integer>
-    <boolean name="MINUS_ONE_ENABLE_DEFAULT">false</boolean>
-    <boolean name="SUPPORT_TRANSFORM">true</boolean>
 </resources>

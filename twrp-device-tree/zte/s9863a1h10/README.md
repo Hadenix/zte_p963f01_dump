@@ -1,4 +1,4 @@
-# Android device tree for ZTE ZTE Blade V10 Vita (s9863a1h10)
+# Android device tree for ZTE ZTE Blade V10 Vita RU (s9863a1h10)
 
 ```
 #

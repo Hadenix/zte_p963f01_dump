@@ -33,7 +33,7 @@ ro.com.google.gmsversion=9_201907
 #
 # BOOTIMAGE_BUILD_PROPERTIES
 #
-ro.bootimage.build.date=Thu Oct 17 03:23:53 CST 2019
-ro.bootimage.build.date.utc=1571253833
-ro.bootimage.build.fingerprint=ZTE/P963F01/P963F01:9/PPR1.180610.011/20191017.032424:user/release-keys
+ro.bootimage.build.date=Thu Dec 19 00:28:24 CST 2019
+ro.bootimage.build.date.utc=1576686504
+ro.bootimage.build.fingerprint=ZTE/GEN_RU_P963F01D/P963F01D:9/PPR1.180610.011/20191219.002852:user/release-keys
 persist.sys.usb.config=none

@@ -100,10 +100,10 @@ on property:ro.vendor.ramconfig=8
 
 #    write /proc/sys/vm/extra_free_kbytes 24300
 
-#Set LMK watermark as {45M,108M,126M,144M,160M,184MB}
-#    setprop sys.lmk.adj "0,100,300,800,900,906"
-#    setprop sys.lmk.minfree "11520,27648,32256,36864,40960,47104"
-    setprop sys.lmk.autocalc true
+#Set LMK watermark as {92M,115M,138M,161M,276M,403MB}
+    setprop sys.lmk.adj "0,100,300,800,900,906"
+    setprop sys.lmk.minfree "23040,28800,34560,40320,69120,100800"
+    setprop sys.lmk.autocalc false
 
 #Set vmpressure
     write /sys/module/lowmemorykiller/parameters/enable_adaptive_lmk 1

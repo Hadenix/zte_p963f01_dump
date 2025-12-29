@@ -16,7 +16,7 @@
 
 <favorites xmlns:launcher="http://schemas.android.com/apk/res-auto/com.android.launcher3">
     <item
-        launcher:componentName="com.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider"
+        launcher:componentName="com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider"
         launcher:spanX="4"
         launcher:spanY="2"
         launcher:minSpanX="4"

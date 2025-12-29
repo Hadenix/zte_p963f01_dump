@@ -218,4 +218,7 @@ Description:
         <RoamingCancelInfo simNumeric="502153,50211" plmnNumeric="50219" rat="2,3,9,10,11,15"/>
         <!-- S.Africa Vodacom -->
         <OperatorOverrideInfo simNumeric="65101" plmnOverride="Vodacom" showPlmn="true"/>
+
+        <!-- T-2 -->
+        <OperatorOverrideInfo simNumeric="29364" plmnNumeric="29341" plmnOverride="T-2" showSpn="false" showPlmn="true"/>
 </OperatorOverrideInfos>
