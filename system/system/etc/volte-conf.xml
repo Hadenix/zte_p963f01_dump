@@ -54,6 +54,7 @@
 <allowPlmn numeric="502152" enable="true" confuri="sip:conference-factory@yes.my" apn="Sos"/>
 <allowPlmn numeric="510009"  apn="sos"/>
 <allowPlmn numeric="510028"  apn="sos"/>
+<allowPlmn numeric="64304"   apn="sos"/>
 
 <allowPlmn numeric="60202" xcap="xcap.ims.mnc002.mcc602.3gppnetwork.org" confuri="mmtel@conf-factory.ims.mnc002.mcc602.3gppnetwork.org"
            bsf="bsf.ims.mnc002.mcc602.pub.3gppnetwork.org" cameraresolution="4"/>

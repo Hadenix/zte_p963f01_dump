@@ -1,4 +1,4 @@
-# All blobs from s9863a1h10_Natv-user 9 PPR1.180610.011 254 release-keys, unless pinned
+# All blobs from s9863a1h10_Natv-user 9 PPR1.180610.011 310 release-keys, unless pinned
 
 # Audio
 vendor/lib/libAudioCustomMmi.so
@@ -225,7 +225,33 @@ vendor/lib/libstagefrighthw.so
 vendor/lib64/libstagefrighthw.so
 
 # NFC
+etc/nfcee_access.xml
+etc/permissions/com.nxp.nfc.xml
+-framework/com.nxp.nfc.jar
+vendor/bin/hw/android.hardware.nfc@1.1-service
+vendor/bin/hw/android.hardware.secure_element@1.0-service
+vendor/etc/init/android.hardware.nfc@1.1-service.rc
+vendor/etc/init/android.hardware.secure_element@1.0-service.rc
 vendor/etc/init/init.nfc.rc
+vendor/etc/libnfc-nci.conf
+vendor/etc/libnfc-nxp.conf
+vendor/etc/libnfc-nxp_RF.conf
+vendor/etc/permissions/com.android.nfc_extras.xml
+vendor/etc/permissions/com.gsma.services.nfc.xml
+vendor/etc/permissions/com.nxp.mifare.xml
+vendor/etc/permissions/vendor.nxp.nxpnfc.xml
+vendor/lib/ese_spi_nxp.so
+vendor/lib/libpn553_fw.so
+vendor/lib/ls_client.so
+vendor/lib/nfc_nci_nxp.so
+vendor/lib/vendor.nxp.nxpese@1.0.so
+vendor/lib/vendor.nxp.nxpnfc@1.0.so
+vendor/lib64/ese_spi_nxp.so
+vendor/lib64/ls_client.so
+vendor/lib64/nfc_nci_nxp.so
+vendor/lib64/vendor.nxp.nxpese@1.0.so
+vendor/lib64/vendor.nxp.nxpnfc@1.0.so
+vendor/lib64/vendor.nxp.nxpwiredse@1.0.so
 
 # Perf
 
@@ -322,9 +348,11 @@ vendor/bin/flush_slog_modem
 vendor/bin/gatordstart
 vendor/bin/gf_pv_test
 vendor/bin/gpsd
+vendor/bin/hw/android.hardware.wired_se@1.0-service
 vendor/bin/hw/sprdrild
 vendor/bin/hw/vendor.sprd.hardware.aprd@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.connmgr@1.0-service
+vendor/bin/hw/vendor.sprd.hardware.cplog_connmgr@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.enhance@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.log@1.0-service
 vendor/bin/init_expand
@@ -390,7 +418,7 @@ vendor/bin/refnotify
 vendor/bin/rpmbserver
 vendor/bin/rscompiler
 vendor/bin/sensor_cali_test
-vendor/bin/slogmodem
+vendor/bin/slogmodem_vendor
 vendor/bin/sprdstorageproxyd
 vendor/bin/srtd
 vendor/bin/ssdaemon_vendor
@@ -412,6 +440,7 @@ vendor/etc/enhance/abc.xml
 vendor/etc/enhance/bld.xml
 vendor/etc/enhance/cms.xml
 vendor/etc/enhance/gamma.xml
+vendor/etc/init/android.hardware.wired_se@1.0-service.rc
 vendor/etc/init/autotest.rc
 vendor/etc/init/charge.rc
 vendor/etc/init/cp_diskserver.rc
@@ -420,7 +449,6 @@ vendor/etc/init/ext_data.rc
 vendor/etc/init/factorytest.rc
 vendor/etc/init/init.leddrv.rc
 vendor/etc/init/init.microarray.rc
-vendor/etc/init/init.tcs3430.rc
 vendor/etc/init/init.vibdrv.rc
 vendor/etc/init/init_expand.rc
 vendor/etc/init/iqfeed.rc
@@ -431,7 +459,7 @@ vendor/etc/init/otpd.rc
 vendor/etc/init/phasecheckserver.rc
 vendor/etc/init/refnotify.rc
 vendor/etc/init/rpmbserver_androido.rc
-vendor/etc/init/slogmodem.rc
+vendor/etc/init/slogmodem_vendor.rc
 vendor/etc/init/sprdrild.rc
 vendor/etc/init/srtd.rc
 vendor/etc/init/ssdaemon_vendor.rc
@@ -439,6 +467,7 @@ vendor/etc/init/storageproxyd_androidp.rc
 vendor/etc/init/tsupplicant.rc
 vendor/etc/init/vendor.sprd.hardware.aprd@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc
+vendor/etc/init/vendor.sprd.hardware.cplog_connmgr@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.enhance@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.log@1.0-service.rc
 vendor/etc/init/wcn.rc
@@ -591,6 +620,7 @@ vendor/lib/hw/enhance.sp9863a.so
 vendor/lib/hw/gsp.sp9863a.so
 vendor/lib/hw/vendor.sprd.hardware.aprd@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.connmgr@1.0-impl.so
+vendor/lib/hw/vendor.sprd.hardware.cplog_connmgr@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.enhance@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.log@1.0-impl.so
 vendor/lib/libae.so
@@ -714,6 +744,7 @@ vendor/lib/libwifi-hal.so
 vendor/lib/libXMPCore.so
 vendor/lib/libXMPFiles.so
 vendor/lib/libyuv420_scaler.so
+vendor/lib/libztesensor.so
 vendor/lib/lib_factorytest_ft2.so
 vendor/lib/npidevice/autotestfinger.so
 vendor/lib/npidevice/autotestfm.so
@@ -744,6 +775,7 @@ vendor/lib/power.sprd.so
 vendor/lib/production/libpubefuseapi.so
 vendor/lib/vendor.sprd.hardware.aprd@1.0.so
 vendor/lib/vendor.sprd.hardware.connmgr@1.0.so
+vendor/lib/vendor.sprd.hardware.cplog_connmgr@1.0.so
 vendor/lib/vendor.sprd.hardware.enhance@1.0.so
 vendor/lib/vendor.sprd.hardware.log@1.0.so
 vendor/lib64/drm-vts-test-libs/libvtswidevine.so
@@ -752,6 +784,7 @@ vendor/lib64/hw/enhance.sp9863a.so
 vendor/lib64/hw/gsp.sp9863a.so
 vendor/lib64/hw/vendor.sprd.hardware.aprd@1.0-impl.so
 vendor/lib64/hw/vendor.sprd.hardware.connmgr@1.0-impl.so
+vendor/lib64/hw/vendor.sprd.hardware.cplog_connmgr@1.0-impl.so
 vendor/lib64/hw/vendor.sprd.hardware.enhance@1.0-impl.so
 vendor/lib64/hw/vendor.sprd.hardware.log@1.0-impl.so
 vendor/lib64/libae.so
@@ -863,6 +896,7 @@ vendor/lib64/libvendorutils.so
 vendor/lib64/libXMPCore.so
 vendor/lib64/libXMPFiles.so
 vendor/lib64/libyuv420_scaler.so
+vendor/lib64/libztesensor.so
 vendor/lib64/npidevice/libcheckkeybox.so
 vendor/lib64/npidevice/libFactoryRadioTest.so
 vendor/lib64/npidevice/libgetuid.so
@@ -871,6 +905,7 @@ vendor/lib64/power.sprd.so
 vendor/lib64/production/libpubefuseapi.so
 vendor/lib64/vendor.sprd.hardware.aprd@1.0.so
 vendor/lib64/vendor.sprd.hardware.connmgr@1.0.so
+vendor/lib64/vendor.sprd.hardware.cplog_connmgr@1.0.so
 vendor/lib64/vendor.sprd.hardware.enhance@1.0.so
 vendor/lib64/vendor.sprd.hardware.log@1.0.so
 vendor/lib64/vendor.zte.subsys@1.0.so

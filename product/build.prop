@@ -1,7 +1,7 @@
 
-ro.product.build.date=Tue Jul 23 02:01:40 CST 2019
-ro.product.build.date.utc=1563818500
-ro.product.build.fingerprint=ZTE/GEN_RU_P963F01/P963F01:9/PPR1.180610.011/20190723.020216:user/release-keys
+ro.product.build.date=Thu Dec 19 00:28:24 CST 2019
+ro.product.build.date.utc=1576686504
+ro.product.build.fingerprint=ZTE/GEN_RU_P963F01D/P963F01D:9/PPR1.180610.011/20191219.002852:user/release-keys
 #
 # ADDITIONAL PRODUCT PROPERTIES
 #
