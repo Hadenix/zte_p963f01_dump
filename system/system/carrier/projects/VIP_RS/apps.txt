@@ -1,0 +1,12 @@
+appmanager.conf
+facebook
+facebook-appmanager
+facebook-installer
+facebook-services
+UMEBrowser
+SuperbCleaner
+BestWeather
+kidslox
+koofrviprs
+MojVip
+FaceLock

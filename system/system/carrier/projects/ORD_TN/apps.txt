@@ -1,0 +1,8 @@
+appmanager.conf
+facebook
+facebook-appmanager
+facebook-installer
+facebook-services
+UMEBrowser
+BestWeather
+MyOoredoo

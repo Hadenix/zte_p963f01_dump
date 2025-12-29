@@ -1,0 +1,8 @@
+persist.custom.variant.id=TELN_RS 
+ro.build.display.id=TLN_RS_V10_VITA_V1.1 
+ro.product.locale=sr-Latn-RS 
+persist.vendor.sys.volte.enable=false 
+persist.sys.support.vt=false 
+persist.dbg.wfc_avail_ovr=0 
+ro.oem.key1=TELN_RS
+

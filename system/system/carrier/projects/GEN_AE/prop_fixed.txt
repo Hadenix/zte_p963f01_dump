@@ -1,0 +1,4 @@
+persist.custom.variant.id=GEN_AE 
+ro.build.display.id=GEN_AE_V10_VITA_V1.1 
+ro.oem.key1=GEN_AE
+

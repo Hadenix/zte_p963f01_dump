@@ -1,0 +1,20 @@
+service uncrypt /system/bin/uncrypt
+    class main
+    group media_rw
+    socket uncrypt stream 600 system system
+    disabled
+    oneshot
+
+service setup-bcb /system/bin/uncrypt --setup-bcb
+    class main
+    group media_rw
+    socket uncrypt stream 600 system system
+    disabled
+    oneshot
+
+service clear-bcb /system/bin/uncrypt --clear-bcb
+    class main
+    group media_rw
+    socket uncrypt stream 600 system system
+    disabled
+    oneshot

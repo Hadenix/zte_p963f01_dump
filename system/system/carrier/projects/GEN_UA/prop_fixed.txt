@@ -1,0 +1,8 @@
+persist.custom.variant.id=GEN_UA 
+ro.product.locale=ru-RU 
+persist.sys.timezone=Europe/Kiev 
+persist.vendor.sys.volte.enable=false 
+persist.sys.support.vt=false 
+persist.dbg.wfc_avail_ovr=0 
+ro.oem.key1=GEN_UA
+

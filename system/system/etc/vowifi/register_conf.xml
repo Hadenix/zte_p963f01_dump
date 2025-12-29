@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    There is sample for customer to add the VOWIFI configuration item: user agent.
+    <operator spn="CHT TW" mcc="466" mnc="092,011" userAgent="VOWIFI UA" />
+
+    Note:
+    spn Used to mark the operator's name
+    mcc The length must be 3
+    mnc The length must be 3, and if there is more than one mnc, please seperate by ','
+    userAgent The UA will be used with VOWIFI sip
+ -->
+<AccountSettings>
+    <operator spn="Telstra AUS" mcc="505" mnc="001,071,072" userAgent="Telstra ZTE Blade A3 2019-T Android9 T01" />
+</AccountSettings>

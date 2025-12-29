@@ -1,0 +1,6 @@
+persist.custom.variant.id=GEN_MY 
+ro.build.display.id=GEN_MY_V10_VITA_V1.1 
+persist.sys.timezone=Asia/Kuala_Lumpur 
+ro.product.locale=en-US 
+ro.oem.key1=GEN_MY
+

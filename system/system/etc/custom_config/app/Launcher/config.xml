@@ -1,0 +1,36 @@
+<resources>
+    <integer name="WORKSPACE_Y">6</integer>
+    <integer name="WORKSPACE_X">4</integer>
+    <integer name="MIN_SCREEN_COUNT">1</integer>
+    <integer name="DEFAULT_SCREEN">0</integer>
+    <integer name="WORKSPACE_TEXT_SIZE">13</integer>
+    <integer name="APPS_TEXT_SIZE">13</integer>
+    <integer name="ALL_APPS_START_SCREEN">1</integer>
+    <integer name="CLING_FIRSTRUN_TYPE">2</integer>
+    <boolean name="CALENDER_ALARM_DYNAMIC_ICON">false</boolean>
+    <boolean name="THEME_ITEM_NEW_BACKGROUND">true</boolean>
+    <boolean name="HOME_SCREEN_PRESENT">true</boolean>
+    <boolean name="NO_STRIP_EMPTY_SCREEN">true</boolean>
+    <integer name="WORKSPACE_ICON_TEXT_PADDING">3</integer>
+    <integer name="STANDARD_DENSITY">320</integer>
+    <boolean name="BROADCAST_TO_FINGERPRINT">true</boolean>
+    <boolean name="ALWAYS_SHOW_DELETE">true</boolean>
+    <boolean name="HIDE_THEME">false</boolean>
+    <integer name="ICON_SIZE">48</integer>
+    <integer name="HOTSEAT_HEIGHT">140</integer>
+    <integer name="ALL_APP_CELL_HEIGHT">80</integer>
+    <boolean name="ALLOW_ROWS_COLUMNS_6_4">true</boolean>
+    <boolean name="ALLOW_ROWS_COLUMNS_6_5">true</boolean>
+    <boolean name="MINUS_ONE_ENABLE_DEFAULT">true</boolean>
+    <boolean name="STK_NAME_DYNAMIC">true</boolean>
+    <integer name="DEFAULT_EFFECT_POSITION">0</integer>
+    <boolean name="NO_MINUS_ONE">false</boolean>
+    <boolean name="LEGACY_ICON_TREATMENT">true</boolean>
+    <integer name="DEFAULT_WALLPAPER_INDEX">12</integer>
+    <integer name="NOTCH_SCREEN_TOP_OFFSET">50</integer>
+    <string name="MY_PHOTOS_PACKAGE">com.google.android.apps.photos</string>
+    <boolean name="ALLOW_ROTATE">true</boolean>
+    <integer name="ICON_SIZE_LANDSCAPE">34</integer>
+    <boolean name="MINUS_ONE_ENABLE_DEFAULT">false</boolean>
+    <boolean name="SUPPORT_TRANSFORM">true</boolean>
+</resources>

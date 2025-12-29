@@ -1,0 +1,11 @@
+BestWeather
+SuperbCleaner
+appmanager.conf
+facebook
+facebook-appmanager
+facebook-installer
+facebook-services
+Deezerappofficial
+MojTelenor
+TelenorBanka
+FaceLock

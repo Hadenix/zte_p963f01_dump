@@ -1,0 +1,5 @@
+persist.custom.variant.id=ORD_TN 
+ro.oem.key1=ORD_TN 
+ro.build.display.id=ORD_TN_V10_VITA_V1.0 
+ro.product.locale=fr-FR
+

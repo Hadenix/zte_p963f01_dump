@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<radarconfig>
+    <policyconfig>
+        <Policy>
+            <policyname>DropBoxPolicy</policyname>
+            <loadstatus>true</loadstatus>
+            <agentname>adblog</agentname>
+            <initialstatus>false</initialstatus>
+            <reportevent>RADAR_EVENT_CRASH_REPORT</reportevent>
+            <reportlogtype></reportlogtype>
+            <reportlogid>INTERNAL_LOG_ID</reportlogid>
+            <rulename>dropbox</rulename>
+            <maxcount>3</maxcount>
+            <compress>true</compress>
+            <submit>true</submit>
+            <offline></offline>
+            <repeat>true</repeat>
+            <delaytime>60000</delaytime>
+        </Policy>
+    </policyconfig>
+</radarconfig>

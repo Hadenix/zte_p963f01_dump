@@ -1,0 +1,15 @@
+service bootanim /system/bin/bootanimation
+    class core animation
+    user media
+    group graphics audio
+    disabled
+    oneshot
+    writepid /dev/stune/top-app/tasks
+
+service shutdownanim /system/bin/bootanimation -s
+    class core animation
+    user root
+    group root graphics audio system
+    disabled
+    oneshot
+    writepid /dev/stune/top-app/tasks

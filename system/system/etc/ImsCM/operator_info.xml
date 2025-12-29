@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<operators version="1">
+    <!-- numeric: mcc + mnc -->
+    <!-- name: operator name -->
+
+    <!-- Reliance -->
+    <operator numeric="405840" name="reliance"/>
+    <operator numeric="405854" name="reliance"/>
+    <operator numeric="405855" name="reliance"/>
+    <operator numeric="405856" name="reliance"/>
+    <operator numeric="405857" name="reliance"/>
+    <operator numeric="405858" name="reliance"/>
+    <operator numeric="405859" name="reliance"/>
+    <operator numeric="405860" name="reliance"/>
+    <operator numeric="405861" name="reliance"/>
+    <operator numeric="405862" name="reliance"/>
+    <operator numeric="405863" name="reliance"/>
+    <operator numeric="405864" name="reliance"/>
+    <operator numeric="405865" name="reliance"/>
+    <operator numeric="405866" name="reliance"/>
+    <operator numeric="405867" name="reliance"/>
+    <operator numeric="405868" name="reliance"/>
+    <operator numeric="405869" name="reliance"/>
+    <operator numeric="405870" name="reliance"/>
+    <operator numeric="405871" name="reliance"/>
+    <operator numeric="405872" name="reliance"/>
+    <operator numeric="405873" name="reliance"/>
+    <operator numeric="405874" name="reliance"/>
+
+    <!-- TRUE -->
+    <operator numeric="520000" name="true" />
+    <operator numeric="520004" name="true" />
+
+    <!-- DTAC -->
+    <operator numeric="520005" name="dtac" />
+    <operator numeric="520018" name="dtac" />
+
+    <!-- EE -->
+    <operator numeric="234030" name="ee"/>
+    <operator numeric="234033" name="ee"/>
+
+    <!-- AIS -->
+    <operator numeric="520003" name="ais"/>
+
+    <!-- AIRTEL -->
+    <operator numeric="639003" name="Airtel"/>
+
+    <!-- TIM -->
+    <operator numeric="724002" name="tim"/>
+    <operator numeric="724003" name="tim"/>
+    <operator numeric="724004" name="tim"/>
+
+    <!-- YTLC -->
+    <operator numeric="502152" name="ytlc"/>
+
+    <!-- SMARTFREN -->
+    <operator numeric="510009" name="smartfren"/>
+    <operator numeric="510028" name="smartfren"/>
+
+    <!-- DTAG -->
+    <operator numeric="262001" name="dtag"/>
+    <operator numeric="230001" name="dtag"/>
+    <!-- DTAG PL-->
+    <operator numeric="260002" name="dtag"/>
+
+    <!-- VODAFONE -->
+    <operator numeric="262002" name="vodafone"/>
+    <operator numeric="222010" name="vodafone"/>
+    <operator numeric="262009" name="vodafone"/>
+    <!-- VODAFONE UK-->
+    <operator numeric="234015" name="vodafone_uk"/>
+    <!-- VODAFONE NL -->
+    <operator numeric="204004" name="vodafone_nl"/>
+    <!-- VODAFONE Czech -->
+    <operator numeric="230003" name="vodafone_cz"/>
+
+    <!-- TELCEL -->
+    <operator numeric="334020" name="telcel"/>
+
+    <!-- Etisalat -->
+    <operator numeric="602003" name="etisalat"/>
+
+    <!-- MTN -->
+    <operator numeric="655010" name="mtn"/>
+
+    <!-- Claro Colombia -->
+    <operator numeric="732101" name="claro"/>
+    <!-- Claro Peru -->
+    <operator numeric="716010" name="claro"/>
+    <!-- Claro Brazil -->
+    <operator numeric="724005" name="claro"/>
+    <!-- Claro DO -->
+    <operator numeric="370002" name="claro"/>
+
+    <!-- SMART -->
+    <operator numeric="515003" name="smart"/>
+    <operator numeric="456006" name="smart"/>
+
+    <!-- South Africa Cellc -->
+    <operator numeric="655007" name="cellc"/>
+
+    <!-- Orange -->
+    <operator numeric="208002" name="orange"/>
+    <operator numeric="214003" name="orange"/>
+    <operator numeric="214009" name="orange"/>
+    <operator numeric="260003" name="orange"/>
+    <operator numeric="270099" name="orange"/>
+    <operator numeric="231001" name="orange"/>
+    <operator numeric="231005" name="orange"/>
+    <operator numeric="602001" name="orange"/>
+    <!-- Orange RO -->
+    <operator numeric="226010" name="orange"/>
+    <!-- Orange BE -->
+    <operator numeric="206010" name="orange"/>
+    <!-- Orange OFR-->
+    <operator numeric="208001" name="orange_ofr"/>
+
+    <!-- Movistar -->
+    <operator numeric="334030" name="movistar"/>
+    <operator numeric="722007" name="movistar"/>
+    <operator numeric="730002" name="movistar"/>
+    <!-- Movistar PE -->
+    <operator numeric="716006" name="movistar"/>
+
+    <!-- MTS of Russia -->
+    <operator numeric="250001" name="mts"/>
+
+    <!-- Digicel -->
+    <operator numeric="714004" name="digicel"/>
+
+    <!-- Vivo -->
+    <operator numeric="724006" name="vivo"/>
+    <operator numeric="724010" name="vivo"/>
+    <operator numeric="724011" name="vivo"/>
+    <operator numeric="724023" name="vivo"/>
+
+    <!-- Digi -->
+    <operator numeric="502016" name="digi"/>
+    <!-- Telenor HU-->
+    <operator numeric="216001" name="digi"/>
+    <!-- Digi HU-->
+    <operator numeric="216003" name="digi"/>
+    <!-- Digi RO-->
+    <operator numeric="226005" name="digi"/>
+
+    <!-- FET -->
+    <operator numeric="466001" name="fet"/>
+    <operator numeric="466002" name="fet"/>
+    <operator numeric="466003" name="fet"/>
+
+    <!-- CHT -->
+    <operator numeric="466092" name="cht"/>
+    <operator numeric="466011" name="cht"/>
+
+    <!-- APTG -->
+    <operator numeric="466005" name="aptg"/>
+
+    <!-- Telstra -->
+    <operator numeric="505001" name="telstra"/>
+    <operator numeric="505071" name="telstra"/>
+    <operator numeric="505072" name="telstra"/>
+
+    <!-- Hutchison UK -->
+    <operator numeric="234020" name="hutchison_uk"/>
+    <operator numeric="235094" name="hutchison_uk"/>
+    <!-- Hutchison DK -->
+    <operator numeric="238006" name="hutchison"/>
+    <!-- Hutchison AT -->
+    <operator numeric="232005" name="hutchison"/>
+    <operator numeric="232010" name="hutchison"/>
+
+    <!-- O2 -->
+    <operator numeric="234010" name="o2"/>
+    <!-- O2 Chech-->
+    <operator numeric="230002" name="o2"/>
+    <!-- O2 DE -->
+    <operator numeric="262003" name="o2"/>
+    <operator numeric="262007" name="o2"/>
+    <!-- O2 DE_LAB -->
+    <operator numeric="262077" name="o2"/>
+
+    <!-- Vodacom -->
+    <operator numeric="655001" name="vodacom"/>
+
+    <!-- Play PL-->
+    <operator numeric="260006" name="play"/>
+    <operator numeric="260098" name="play"/>
+
+    <!-- Cosmote Greece -->
+    <operator numeric="202001" name="cosmote"/>
+
+    <!-- Telekom AT -->
+    <operator numeric="232003" name="telekom"/>
+    <!-- Telekom RO -->
+    <operator numeric="226003" name="telekom"/>
+    <operator numeric="226006" name="telekom"/>
+    <!-- Telekom HR -->
+    <operator numeric="219001" name="telekom"/>
+
+    <!-- Entel CL -->
+    <operator numeric="730001" name="entel"/>
+
+    <!-- Megafon RUS -->
+    <operator numeric="250002" name="megafon"/>
+
+    <!-- Idea India -->
+    <operator numeric="404020" name="idea"/>
+    <operator numeric="404005" name="idea"/>
+    <operator numeric="404011" name="idea"/>
+    <operator numeric="404030" name="idea"/>
+    <operator numeric="404086" name="idea"/>
+    <operator numeric="404084" name="idea"/>
+    <operator numeric="404013" name="idea"/>
+    <operator numeric="404088" name="idea"/>
+    <operator numeric="404015" name="idea"/>
+    <operator numeric="404001" name="idea"/>
+    <operator numeric="404060" name="idea"/>
+    <operator numeric="404046" name="idea"/>
+    <operator numeric="404027" name="idea"/>
+    <operator numeric="404043" name="idea"/>
+    <operator numeric="405067" name="idea"/>
+    <operator numeric="405066" name="idea"/>
+    <operator numeric="405753" name="idea"/>
+    <operator numeric="405751" name="idea"/>
+    <operator numeric="405756" name="idea"/>
+    <operator numeric="405752" name="idea"/>
+    <operator numeric="405755" name="idea"/>
+    <operator numeric="405754" name="idea"/>
+    <operator numeric="405750" name="idea"/>
+
+    <!-- Altice FR -->
+    <operator numeric="208010" name="altice"/>
+    <operator numeric="208011" name="altice"/>
+    <operator numeric="208013" name="altice"/>
+
+    <!-- Telenor -->
+    <operator numeric="410006" name="telenor"/>
+
+    <!-- Optus AU -->
+    <operator numeric="505002" name="optus"/>
+
+    <!-- WOM CL -->
+    <operator numeric="730009" name="wom"/>
+
+    <!-- Bouygues FR -->
+    <operator numeric="208020" name="bouygues"/>
+
+    <!-- Grameenphone -->
+    <operator numeric="470001" name="grameenphone"/>
+
+    <!-- TWM TW -->
+    <operator numeric="466097" name="twm"/>
+
+    <!-- Movistar -->
+    <operator numeric="732123" name="movistar"/>
+
+    <!-- HI3G -->
+    <operator numeric="242002" name="hi3g"/>
+
+    <!-- entel -->
+    <operator numeric="716017" name="entel"/>
+
+    <!-- zte add -->
+    <!-- U mobile -->
+    <operator numeric="502018" name="umobile"/>
+    <!-- celcom -->
+    <operator numeric="502019" name="celcom"/>
+    <!-- unifi -->
+    <operator numeric="502153" name="unifi"/>
+    <!-- Claro CL -->
+    <operator numeric="730003" name="claro"/>
+    <!-- Velcom A1 -->
+    <operator numeric="257001" name="a1_by"/>
+    <!-- A1 -->
+    <operator numeric="232001" name="a1"/>
+</operators>

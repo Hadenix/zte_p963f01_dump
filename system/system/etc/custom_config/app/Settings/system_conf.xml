@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings version="6">
+    <system key = "charging_indicator"
+        value = "1"
+    />
+    <system key = "low_battery_indicator"
+        value = "1"
+    />
+    <system key = "new_event_indicator"
+        value = "1"
+    />
+    <system key = "notification_indicator"
+        value = "1"
+    />
+    <system key = "no_charge_indication_at_night"
+        value = "0"
+    />
+   <system key = "time_12_24"
+        value = "12"
+    />
+    <system key = "date_format"
+        value = "dd/mm/yyyy"
+    />
+   <system key = "vibrate_when_ringing"
+        value = "1"
+    />
+    <system key = "dtmf_tone"
+        value = "0"
+    />
+    <system key = "sound_effects_enabled"
+        value = "1"
+    />
+    <system key = "accelerometer_rotation"
+        value = "0"
+    />
+    <system key = "status_bar_show_battery_percent"
+        value = "1"
+    />
+    <system key = "screen_brightness_mode"
+        value = "1"
+    />
+</settings>
