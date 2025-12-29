@@ -24,9 +24,10 @@
     <string>com.zte.softda</string>
     <string>com.archermind.mobilepolice</string>
     <string>com.android.zte.AutoEmodeTest</string>
+    <string>cn.wps.moffice_eng</string>
     <string>com.zte.pressure.market</string>
     <string>com.qiyi.video.zte</string>
-    <string>zte.com.market</string>
+    <string>zte.com.market</string>		
     <string>zte.com.game</string>
     <string>org.zx.AuthComp</string>
     <string>com.autonavi.minimap.carmode</string>
@@ -44,49 +45,4 @@
     <string>de.number26.android</string>
     <string>com.paypal.android.p2pmobile</string>
     <string>com.instagram.android</string>
-    <string>jp.softbank.tether.entitlement</string>
-    <string>jp.softbank.spkids.kidshome</string>
-    <string>jp.softbank.mb.ichinaviclt</string>
-    <string>jp.co.softbank.wispr.froyo</string>
-    <string>jp.softbank.mb.amcn</string>
-    <string>jp.softbank.mb.plusmessage</string>
-    <string>jp.softbank.mb.mail</string>
-    <string>jp.softbank.mb.tdrl</string>
-    <string>jp.softbank.mb.softwareinformant</string>
-    <string>jp.softbank.link</string>
-    <string>jp.co.softbank.mb.pim</string>
-    <string>jp.co.optim.orullpp01</string>
-    <string>jp.softbank.mb.survey</string>
-    <string>jp.softbank.mb.walkingalert</string>
-    <string>jp.softbank.mb.parentalcontrols</string>
-    <string>jp.softbank.mb.karada_support</string>
-    <string>jp.co.bbss.android.security.sagiwall_softbank</string>
-    <string>com.mcafee.vsm_android_sbm</string>
-    <string>jp.softbank.meiwakudenwablock</string>
-    <string>com.mobiroo.xgen</string>
-    <string>com.sprint.ce.updater</string>
-    <string>jp.co.yahoo.android.yshopping</string>
-    <string>jp.co.yahoo.android.yjtop</string>
-    <string>jp.co.yahoo.android.ybackup</string>
-    <string>jp.softbank.mb.mimamorimap</string>
-    <string>jp.softbank.mb.SBMRoaming</string>
-    <string>jp.softbank.android.mpi.manager</string>
-    <string>jp.ymobile.android.mpi.manager</string>
-    <string>com.kurashiru</string>
-    <string>com.facebook.katana</string>
-    <string>com.facebook.appmanager</string>
-    <string>com.facebook.system</string>
-    <string>com.facebook.services</string>
-    <string>jp.co.yahoo.android.ymobile.mail</string>
-    <string>jp.co.yahoo.android.apps.navi</string>
-    <string>jp.co.yahoo.android.ymsetupcore</string>
-    <string>jp.co.yahoo.android.ymsetupman</string>
-    <string>jp.softbank.mb.bizlock</string>
-    <string>jp.softbank.mb.addressbooksync</string>
-    <string>jp.softbank.mb.bhssimple</string>
-    <string>jp.ne.paypay.android.app</string>
-    <string>jp.softbank.mb.xcap</string>
-    <string>com.spbtv.velcom</string>
-    <string>com.velcom.vbanking</string>
-    <string>by.a1.selfcare</string>
 </list>

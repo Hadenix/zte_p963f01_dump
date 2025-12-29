@@ -12,10 +12,7 @@ dtbo/00_kernel
 dtbo/01_dtbdump_fragment.dtb
 dtbodts/01_dtbdump_fragment.dts
 dtbo.img
-product/app/SmartcardService_zte/SmartcardService_zte.apk
 product/build.prop
-product/etc/permissions/org.simalliance.openmobileapi_zte.xml
-product/framework/org.simalliance.openmobileapi_zte.jar
 proprietary-files.sha1
 proprietary-files.txt
 README.md
@@ -293,9 +290,6 @@ system/system/app/GoogleExtShared/oat/arm64/GoogleExtShared.vdex
 system/system/app/GoogleNews_ZTEA/GoogleNews_ZTEA.apk
 system/system/app/GoogleNews_ZTEA/oat/arm64/GoogleNews_ZTEA.odex
 system/system/app/GoogleNews_ZTEA/oat/arm64/GoogleNews_ZTEA.vdex
-system/system/app/GooglePay/GooglePay.apk
-system/system/app/GooglePay/oat/arm64/GooglePay.odex
-system/system/app/GooglePay/oat/arm64/GooglePay.vdex
 system/system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk
 system/system/app/GooglePrintRecommendationService/oat/arm64/GooglePrintRecommendationService.odex
 system/system/app/GooglePrintRecommendationService/oat/arm64/GooglePrintRecommendationService.vdex
@@ -334,9 +328,6 @@ system/system/app/MmsFolderView/oat/arm64/MmsFolderView.vdex
 system/system/app/Music2/Music2.apk
 system/system/app/Music2/oat/arm64/Music2.odex
 system/system/app/Music2/oat/arm64/Music2.vdex
-system/system/app/NfcNci_zte/NfcNci_zte.apk
-system/system/app/NfcNci_zte/oat/arm64/NfcNci_zte.odex
-system/system/app/NfcNci_zte/oat/arm64/NfcNci_zte.vdex
 system/system/app/PacProcessor/oat/arm64/PacProcessor.odex
 system/system/app/PacProcessor/oat/arm64/PacProcessor.vdex
 system/system/app/PacProcessor/PacProcessor.apk
@@ -365,9 +356,9 @@ system/system/app/Recorder_stock/Recorder_stock.apk
 system/system/app/RingBackTonePlugin/oat/arm64/RingBackTonePlugin.odex
 system/system/app/RingBackTonePlugin/oat/arm64/RingBackTonePlugin.vdex
 system/system/app/RingBackTonePlugin/RingBackTonePlugin.apk
-system/system/app/SecureElement_zte/oat/arm64/SecureElement_zte.odex
-system/system/app/SecureElement_zte/oat/arm64/SecureElement_zte.vdex
-system/system/app/SecureElement_zte/SecureElement_zte.apk
+system/system/app/SecureElement/oat/arm64/SecureElement.odex
+system/system/app/SecureElement/oat/arm64/SecureElement.vdex
+system/system/app/SecureElement/SecureElement.apk
 system/system/app/SettingsForDynaNavigationBar/SettingsForDynaNavigationBar.apk
 system/system/app/SimAppDialog/oat/arm64/SimAppDialog.odex
 system/system/app/SimAppDialog/oat/arm64/SimAppDialog.vdex
@@ -456,6 +447,7 @@ system/system/bin/calibration_init
 system/system/bin/cameraserver
 system/system/bin/clatd
 system/system/bin/cmd
+system/system/bin/cmdclient
 system/system/bin/cmd_services
 system/system/bin/collect_apr
 system/system/bin/content
@@ -537,7 +529,6 @@ system/system/bin/mediaserver
 system/system/bin/mke2fs
 system/system/bin/mkfs.exfat
 system/system/bin/mkfs.f2fs_ota
-system/system/bin/modemlog_connmgr_service
 system/system/bin/monkey
 system/system/bin/mount.exfat
 system/system/bin/mtpd
@@ -576,7 +567,6 @@ system/system/bin/sgdisk
 system/system/bin/sgm.cpu_memory
 system/system/bin/sh
 system/system/bin/sload_f2fs
-system/system/bin/slogmodem
 system/system/bin/sm
 system/system/bin/statsd
 system/system/bin/storaged
@@ -687,7 +677,6 @@ system/system/etc/custom_config/app/Settings/system_conf.xml
 system/system/etc/default-permissions/default-permissions-google.xml
 system/system/etc/deviceidle.xml
 system/system/etc/dirty-image-objects
-system/system/etc/eccList-conf.xml
 system/system/etc/event-log-tags
 system/system/etc/fonts.xml
 system/system/etc/fs_config_dirs
@@ -731,7 +720,6 @@ system/system/etc/init/mediadrmserver.rc
 system/system/etc/init/mediaextractor.rc
 system/system/etc/init/mediametrics.rc
 system/system/etc/init/mediaserver.rc
-system/system/etc/init/modemlog_connmgr_service.rc
 system/system/etc/init/mtpd.rc
 system/system/etc/init/netbox.rc
 system/system/etc/init/netd.rc
@@ -739,7 +727,6 @@ system/system/etc/init/perfetto.rc
 system/system/etc/init/performancemanager.rc
 system/system/etc/init/racoon.rc
 system/system/etc/init/servicemanager.rc
-system/system/etc/init/slogmodem.rc
 system/system/etc/init/sprd_vowifi.rc
 system/system/etc/init/statsd.rc
 system/system/etc/init/storaged.rc
@@ -763,17 +750,12 @@ system/system/etc/mke2fs.conf
 system/system/etc/mkshrc
 system/system/etc/models/mnasnet_1.3_224.tflite
 system/system/etc/models/mnasnet_1.3_224.txt
-system/system/etc/nfcee_access.xml
-system/system/etc/nfcscc_access.xml
-system/system/etc/nfcse_access.xml
 system/system/etc/NOTICE.xml.gz
 system/system/etc/old-apns-conf.xml
 system/system/etc/Operator-conf.xml
 system/system/etc/otpdata/input_parameters_values.txt
 system/system/etc/otpdata/obj_disc.txt
 system/system/etc/otpdata/otpgoldendata.txt
-system/system/etc/otpdata/sale_after_input_parameters_values.txt
-system/system/etc/otpdata/sell_aft_cali.txt
 system/system/etc/parameter-framework/ParameterFrameworkConfigurationPolicy.xml
 system/system/etc/parameter-framework/Settings/Policy/PolicyConfigurableDomains.xml
 system/system/etc/parameter-framework/Structure/Policy/PolicyClass.xml
@@ -785,7 +767,6 @@ system/system/etc/permissions/com.android.location.provider.xml
 system/system/etc/permissions/com.android.mediadrm.signer.xml
 system/system/etc/permissions/com.android.media.remotedisplay.xml
 system/system/etc/permissions/com.google.android.maps.xml
-system/system/etc/permissions/com.nxp.nfc.xml
 system/system/etc/permissions/platform.xml
 system/system/etc/permissions/privapp-permissions-com.android.subsys.xml
 system/system/etc/permissions/privapp-permissions-com.telephony.service.xml
@@ -813,7 +794,6 @@ system/system/etc/public.libraries-sprd.txt
 system/system/etc/public.libraries.txt
 system/system/etc/pwctl_config.xml
 system/system/etc/radarconfig.xml
-system/system/etc/radioPowerFallback-conf.xml
 system/system/etc/scenario.conf
 system/system/etc/seccomp_policy/crash_dump.arm64.policy
 system/system/etc/seccomp_policy/crash_dump.arm.policy
@@ -1379,8 +1359,6 @@ system/system/framework/com.android.location.provider.jar
 system/system/framework/com.android.mediadrm.signer.jar
 system/system/framework/com.android.media.remotedisplay.jar
 system/system/framework/com.google.android.maps.jar
-system/system/framework/com.gsma.services.nfc.jar
-system/system/framework/com.nxp.nfc.jar
 system/system/framework/conscrypt.jar
 system/system/framework/content.jar
 system/system/framework/core-libart.jar
@@ -1423,10 +1401,6 @@ system/system/framework/oat/arm64/com.android.media.remotedisplay.odex
 system/system/framework/oat/arm64/com.android.media.remotedisplay.vdex
 system/system/framework/oat/arm64/com.google.android.maps.odex
 system/system/framework/oat/arm64/com.google.android.maps.vdex
-system/system/framework/oat/arm64/com.gsma.services.nfc.odex
-system/system/framework/oat/arm64/com.gsma.services.nfc.vdex
-system/system/framework/oat/arm64/com.nxp.nfc.odex
-system/system/framework/oat/arm64/com.nxp.nfc.vdex
 system/system/framework/oat/arm64/content.odex
 system/system/framework/oat/arm64/content.vdex
 system/system/framework/oat/arm64/dpm.odex
@@ -1488,10 +1462,6 @@ system/system/framework/oat/arm/com.android.media.remotedisplay.odex
 system/system/framework/oat/arm/com.android.media.remotedisplay.vdex
 system/system/framework/oat/arm/com.google.android.maps.odex
 system/system/framework/oat/arm/com.google.android.maps.vdex
-system/system/framework/oat/arm/com.gsma.services.nfc.odex
-system/system/framework/oat/arm/com.gsma.services.nfc.vdex
-system/system/framework/oat/arm/com.nxp.nfc.odex
-system/system/framework/oat/arm/com.nxp.nfc.vdex
 system/system/framework/oat/arm/content.odex
 system/system/framework/oat/arm/content.vdex
 system/system/framework/oat/arm/dpm.odex
@@ -1601,15 +1571,12 @@ system/system/lib64/android.hardware.media.omx@1.0.so
 system/system/lib64/android.hardware.memtrack@1.0.so
 system/system/lib64/android.hardware.neuralnetworks@1.0.so
 system/system/lib64/android.hardware.neuralnetworks@1.1.so
-system/system/lib64/android.hardware.nfc@1.0.so
-system/system/lib64/android.hardware.nfc@1.1.so
 system/system/lib64/android.hardware.power@1.0.so
 system/system/lib64/android.hardware.power@1.1.so
 system/system/lib64/android.hardware.radio@1.0.so
 system/system/lib64/android.hardware.radio@1.1.so
 system/system/lib64/android.hardware.radio.deprecated@1.0.so
 system/system/lib64/android.hardware.renderscript@1.0.so
-system/system/lib64/android.hardware.secure_element@1.0.so
 system/system/lib64/android.hardware.sensors@1.0.so
 system/system/lib64/android.hardware.soundtrigger@2.0.so
 system/system/lib64/android.hardware.soundtrigger@2.1.so
@@ -1633,7 +1600,6 @@ system/system/lib64/android.hidl.token@1.0-utils.so
 system/system/lib64/android.system.net.netd@1.0.so
 system/system/lib64/android.system.net.netd@1.1.so
 system/system/lib64/android.system.wifi.keystore@1.0.so
-system/system/lib64/ese_spi_nxp.so
 system/system/lib64/extractors/libaacextractor.so
 system/system/lib64/extractors/libamrextractor.so
 system/system/lib64/extractors/libaviextractor.so
@@ -1864,8 +1830,6 @@ system/system/lib64/libnetdutils.so
 system/system/lib64/libnetlink.so
 system/system/lib64/libnetutils.so
 system/system/lib64/libneuralnetworks.so
-system/system/lib64/libnfc_nci_jni_zte.so
-system/system/lib64/libnfc-nci_zte.so
 system/system/lib64/libnl.so
 system/system/lib64/libnpt.so
 system/system/lib64/libopencv_java3.so
@@ -1907,7 +1871,6 @@ system/system/lib64/libRS_internal.so
 system/system/lib64/librs_jni.so
 system/system/lib64/libRS.so
 system/system/lib64/librtp_jni.so
-system/system/lib64/libSaleAfterCali.so
 system/system/lib64/libschedulerservicehidl.so
 system/system/lib64/libselinux.so
 system/system/lib64/libsensorservicehidl.so
@@ -1992,10 +1955,7 @@ system/system/lib64/libyuv_jpeg_converter_jni.so
 system/system/lib64/libziparchive.so
 system/system/lib64/libzmf.so
 system/system/lib64/libz.so
-system/system/lib64/vendor.nxp.nxpese@1.0.so
-system/system/lib64/vendor.nxp.nxpnfc@1.0.so
 system/system/lib64/vendor.sprd.hardware.aprd@1.0.so
-system/system/lib64/vendor.sprd.hardware.cplog_connmgr@1.0.so
 system/system/lib64/vendor.sprd.hardware.fingerprintmmi@1.0.so
 system/system/lib64/vendor.sprd.hardware.gnss@2.0.so
 system/system/lib64/vendor.sprd.hardware.log@1.0.so
@@ -2261,14 +2221,11 @@ system/system/lib/android.hardware.media.omx@1.0.so
 system/system/lib/android.hardware.memtrack@1.0.so
 system/system/lib/android.hardware.neuralnetworks@1.0.so
 system/system/lib/android.hardware.neuralnetworks@1.1.so
-system/system/lib/android.hardware.nfc@1.0.so
-system/system/lib/android.hardware.nfc@1.1.so
 system/system/lib/android.hardware.power@1.0.so
 system/system/lib/android.hardware.power@1.1.so
 system/system/lib/android.hardware.radio@1.0.so
 system/system/lib/android.hardware.radio@1.1.so
 system/system/lib/android.hardware.renderscript@1.0.so
-system/system/lib/android.hardware.secure_element@1.0.so
 system/system/lib/android.hardware.sensors@1.0.so
 system/system/lib/android.hardware.soundtrigger@2.0.so
 system/system/lib/android.hardware.soundtrigger@2.1.so
@@ -2288,7 +2245,6 @@ system/system/lib/android.hidl.memory.token@1.0.so
 system/system/lib/android.hidl.token@1.0.so
 system/system/lib/android.hidl.token@1.0-utils.so
 system/system/lib/drm/libdrmzteplugin.so
-system/system/lib/ese_spi_nxp.so
 system/system/lib/hw/android.hidl.memory@1.0-impl.so
 system/system/lib/hw/audio.a2dp.default.so
 system/system/lib/ld-android.so
@@ -2452,7 +2408,6 @@ system/system/lib/libnetdutils.so
 system/system/lib/libnetlink.so
 system/system/lib/libnetutils.so
 system/system/lib/libneuralnetworks.so
-system/system/lib/libnfc-nci_zte.so
 system/system/lib/libnpt.so
 system/system/lib/libopenjdkjvm.so
 system/system/lib/libopenjdkjvmti.so
@@ -2579,9 +2534,6 @@ system/system/lib/libziparchive.so
 system/system/lib/libzmf.so
 system/system/lib/libz.so
 system/system/lib/libztedrmcore.so
-system/system/lib/vendor.nxp.nxpese@1.0.so
-system/system/lib/vendor.nxp.nxpnfc@1.0.so
-system/system/lib/vendor.sprd.hardware.cplog_connmgr@1.0.so
 system/system/lib/vendor.sprd.hardware.fingerprintmmi@1.0.so
 system/system/lib/vendor.sprd.hardware.gnss@2.0.so
 system/system/lib/vendor.sprd.hardware.log@1.0.so
@@ -3123,9 +3075,6 @@ system/system/priv-app/SubsysService/SubsysService.apk
 system/system/priv-app/SystemUI/oat/arm64/SystemUI.odex
 system/system/priv-app/SystemUI/oat/arm64/SystemUI.vdex
 system/system/priv-app/SystemUI/SystemUI.apk
-system/system/priv-app/Tag/oat/arm64/Tag.odex
-system/system/priv-app/Tag/oat/arm64/Tag.vdex
-system/system/priv-app/Tag/Tag.apk
 system/system/priv-app/Telecom/oat/arm64/Telecom.odex
 system/system/priv-app/Telecom/oat/arm64/Telecom.vdex
 system/system/priv-app/Telecom/Telecom.apk
@@ -3163,9 +3112,6 @@ system/system/priv-app/Wellbeing/Wellbeing.apk
 system/system/priv-app/zdmDaemon_common/oat/arm64/zdmDaemon_common.odex
 system/system/priv-app/zdmDaemon_common/oat/arm64/zdmDaemon_common.vdex
 system/system/priv-app/zdmDaemon_common/zdmDaemon_common.apk
-system/system/priv-app/zdmDaemon_install/oat/arm64/zdmDaemon_install.odex
-system/system/priv-app/zdmDaemon_install/oat/arm64/zdmDaemon_install.vdex
-system/system/priv-app/zdmDaemon_install/zdmDaemon_install.apk
 system/system/priv-app/ZteScreenshot_stock/oat/arm64/ZteScreenshot_stock.odex
 system/system/priv-app/ZteScreenshot_stock/oat/arm64/ZteScreenshot_stock.vdex
 system/system/priv-app/ZteScreenshot_stock/ZteScreenshot_stock.apk
@@ -3417,19 +3363,15 @@ vendor/bin/hw/android.hardware.keymaster@3.0-service
 vendor/bin/hw/android.hardware.light@2.0-service
 vendor/bin/hw/android.hardware.media.omx@1.0-service
 vendor/bin/hw/android.hardware.memtrack@1.0-service
-vendor/bin/hw/android.hardware.nfc@1.1-service
-vendor/bin/hw/android.hardware.secure_element@1.0-service
 vendor/bin/hw/android.hardware.sensors@1.0-service
 vendor/bin/hw/android.hardware.usb@1.1-service
 vendor/bin/hw/android.hardware.vibrator@1.0-service
 vendor/bin/hw/android.hardware.wifi@1.0-service
-vendor/bin/hw/android.hardware.wired_se@1.0-service
 vendor/bin/hw/hostapd
 vendor/bin/hw/sprdrild
 vendor/bin/hw/vendor.silead.hardware.fingerprintext@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.aprd@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.connmgr@1.0-service
-vendor/bin/hw/vendor.sprd.hardware.cplog_connmgr@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.enhance@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.gnss@2.0-service
 vendor/bin/hw/vendor.sprd.hardware.log@1.0-service
@@ -3506,7 +3448,7 @@ vendor/bin/rscompiler
 vendor/bin/sensor_cali_test
 vendor/bin/sh
 vendor/bin/silead_factory
-vendor/bin/slogmodem_vendor
+vendor/bin/slogmodem
 vendor/bin/sprdstorageproxyd
 vendor/bin/srtd
 vendor/bin/ssdaemon_vendor
@@ -3565,13 +3507,10 @@ vendor/etc/init/android.hardware.keymaster@3.0-service.rc
 vendor/etc/init/android.hardware.light@2.0-service.rc
 vendor/etc/init/android.hardware.media.omx@1.0-service.rc
 vendor/etc/init/android.hardware.memtrack@1.0-service.rc
-vendor/etc/init/android.hardware.nfc@1.1-service.rc
-vendor/etc/init/android.hardware.secure_element@1.0-service.rc
 vendor/etc/init/android.hardware.sensors@1.0-service.rc
 vendor/etc/init/android.hardware.usb@1.1-service.rc
 vendor/etc/init/android.hardware.vibrator@1.0-service.rc
 vendor/etc/init/android.hardware.wifi@1.0-service.rc
-vendor/etc/init/android.hardware.wired_se@1.0-service.rc
 vendor/etc/init/autotest.rc
 vendor/etc/init/charge.rc
 vendor/etc/init/cp_diskserver.rc
@@ -3591,6 +3530,7 @@ vendor/etc/init/init.goodix.rc
 vendor/etc/init/init.leddrv.rc
 vendor/etc/init/init.microarray.rc
 vendor/etc/init/init.nfc.rc
+vendor/etc/init/init.tcs3430.rc
 vendor/etc/init/init.vibdrv.rc
 vendor/etc/init/iqfeed.rc
 vendor/etc/init/mlogservice.rc
@@ -3600,7 +3540,7 @@ vendor/etc/init/otpd.rc
 vendor/etc/init/phasecheckserver.rc
 vendor/etc/init/refnotify.rc
 vendor/etc/init/rpmbserver_androido.rc
-vendor/etc/init/slogmodem_vendor.rc
+vendor/etc/init/slogmodem.rc
 vendor/etc/init/sprdrild.rc
 vendor/etc/init/srtd.rc
 vendor/etc/init/ssdaemon_vendor.rc
@@ -3610,7 +3550,6 @@ vendor/etc/init/tsupplicant.rc
 vendor/etc/init/vendor.silead.hardware.fingerprintext@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.aprd@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc
-vendor/etc/init/vendor.sprd.hardware.cplog_connmgr@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.enhance@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.gnss@2.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.log@1.0-service.rc
@@ -3622,9 +3561,6 @@ vendor/etc/init/wcn.rc
 vendor/etc/init/ylog_lite.rc
 vendor/etc/.jenkinsinfo.gpg
 vendor/etc/lgtsensor_ts_para.conf
-vendor/etc/libnfc-nci.conf
-vendor/etc/libnfc-nxp.conf
-vendor/etc/libnfc-nxp_RF.conf
 vendor/etc/media_codecs_google_audio.xml
 vendor/etc/media_codecs_google_telephony.xml
 vendor/etc/media_codecs_google_video.xml
@@ -3642,9 +3578,6 @@ vendor/etc/permissions/android.hardware.camera.flash-autofocus.xml
 vendor/etc/permissions/android.hardware.camera.front.xml
 vendor/etc/permissions/android.hardware.fingerprint.xml
 vendor/etc/permissions/android.hardware.location.gps.xml
-vendor/etc/permissions/android.hardware.nfc.hcef.xml
-vendor/etc/permissions/android.hardware.nfc.hce.xml
-vendor/etc/permissions/android.hardware.nfc.xml
 vendor/etc/permissions/android.hardware.opengles.aep.xml
 vendor/etc/permissions/android.hardware.sensor.accelerometer.xml
 vendor/etc/permissions/android.hardware.sensor.light.xml
@@ -3661,12 +3594,8 @@ vendor/etc/permissions/android.hardware.wifi.xml
 vendor/etc/permissions/android.software.cts.xml
 vendor/etc/permissions/android.software.midi.xml
 vendor/etc/permissions/android.software.verified_boot.xml
-vendor/etc/permissions/com.android.nfc_extras.xml
-vendor/etc/permissions/com.gsma.services.nfc.xml
-vendor/etc/permissions/com.nxp.mifare.xml
 vendor/etc/permissions/com.zte.hardware.display.camera_notch.xml
 vendor/etc/permissions/handheld_core_hardware.xml
-vendor/etc/permissions/vendor.nxp.nxpnfc.xml
 vendor/etc/power_resource_file_info.xml
 vendor/etc/power_scene_config.xml
 vendor/etc/power_scene_id_define.txt
@@ -3844,7 +3773,6 @@ vendor/lib64/drm-vts-test-libs/libvtswidevine.so
 vendor/lib64/egl/libEGL_POWERVR_ROGUE.so
 vendor/lib64/egl/libGLESv1_CM_POWERVR_ROGUE.so
 vendor/lib64/egl/libGLESv2_POWERVR_ROGUE.so
-vendor/lib64/ese_spi_nxp.so
 vendor/lib64/hw/android.hardware.audio@4.0-impl.so
 vendor/lib64/hw/android.hardware.audio.effect@4.0-impl.so
 vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-unisoc.so
@@ -3885,7 +3813,6 @@ vendor/lib64/hw/sensors.sp9863a.so
 vendor/lib64/hw/thermal.default.so
 vendor/lib64/hw/vendor.sprd.hardware.aprd@1.0-impl.so
 vendor/lib64/hw/vendor.sprd.hardware.connmgr@1.0-impl.so
-vendor/lib64/hw/vendor.sprd.hardware.cplog_connmgr@1.0-impl.so
 vendor/lib64/hw/vendor.sprd.hardware.enhance@1.0-impl.so
 vendor/lib64/hw/vendor.sprd.hardware.fingerprintmmi@1.0-impl.so
 vendor/lib64/hw/vendor.sprd.hardware.gnss@2.0-impl.so
@@ -4049,12 +3976,9 @@ vendor/lib64/libwvhidl.so
 vendor/lib64/libXMPCore.so
 vendor/lib64/libXMPFiles.so
 vendor/lib64/libyuv420_scaler.so
-vendor/lib64/libztesensor.so
-vendor/lib64/ls_client.so
 vendor/lib64/mediacas/libclearkeycasplugin.so
 vendor/lib64/mediadrm/libdrmclearkeyplugin.so
 vendor/lib64/mediadrm/libwvdrmengine.so
-vendor/lib64/nfc_nci_nxp.so
 vendor/lib64/npidevice/libcheckkeybox.so
 vendor/lib64/npidevice/libFactoryRadioTest.so
 vendor/lib64/npidevice/libgetuid.so
@@ -4069,13 +3993,9 @@ vendor/lib64/soundfx/libeffectproxy.so
 vendor/lib64/soundfx/libldnhncr.so
 vendor/lib64/soundfx/libreverbwrapper.so
 vendor/lib64/soundfx/libvisualizer.so
-vendor/lib64/vendor.nxp.nxpese@1.0.so
-vendor/lib64/vendor.nxp.nxpnfc@1.0.so
-vendor/lib64/vendor.nxp.nxpwiredse@1.0.so
 vendor/lib64/vendor.silead.hardware.fingerprintext@1.0.so
 vendor/lib64/vendor.sprd.hardware.aprd@1.0.so
 vendor/lib64/vendor.sprd.hardware.connmgr@1.0.so
-vendor/lib64/vendor.sprd.hardware.cplog_connmgr@1.0.so
 vendor/lib64/vendor.sprd.hardware.enhance@1.0.so
 vendor/lib64/vendor.sprd.hardware.fingerprintmmi@1.0.so
 vendor/lib64/vendor.sprd.hardware.gnss@2.0.so
@@ -4098,7 +4018,6 @@ vendor/lib/drm-vts-test-libs/libvtswidevine.so
 vendor/lib/egl/libEGL_POWERVR_ROGUE.so
 vendor/lib/egl/libGLESv1_CM_POWERVR_ROGUE.so
 vendor/lib/egl/libGLESv2_POWERVR_ROGUE.so
-vendor/lib/ese_spi_nxp.so
 vendor/lib/hw/android.hardware.audio@4.0-impl.so
 vendor/lib/hw/android.hardware.audio.effect@4.0-impl.so
 vendor/lib/hw/android.hardware.bluetooth@1.0-impl-unisoc.so
@@ -4142,7 +4061,6 @@ vendor/lib/hw/sensors.sp9863a.so
 vendor/lib/hw/thermal.default.so
 vendor/lib/hw/vendor.sprd.hardware.aprd@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.connmgr@1.0-impl.so
-vendor/lib/hw/vendor.sprd.hardware.cplog_connmgr@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.enhance@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.fingerprintmmi@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.gnss@2.0-impl.so
@@ -4234,7 +4152,6 @@ vendor/lib/libomx_mp3enc_sprd.so
 vendor/lib/libomx_vp9dec_hw_sprd.so
 vendor/lib/libomx_vpxdec_hw_sprd.so
 vendor/lib/libomx_vpxenc_hw_sprd.so
-vendor/lib/libpn553_fw.so
 vendor/lib/libpowerhal_cli.so
 vendor/lib/libpvrANDROID_WSEGL.so
 vendor/lib/libPVRRS.sha1.so
@@ -4316,8 +4233,6 @@ vendor/lib/libwvhidl.so
 vendor/lib/libXMPCore.so
 vendor/lib/libXMPFiles.so
 vendor/lib/libyuv420_scaler.so
-vendor/lib/libztesensor.so
-vendor/lib/ls_client.so
 vendor/lib/mediacas/libclearkeycasplugin.so
 vendor/lib/mediadrm/libdrmclearkeyplugin.so
 vendor/lib/mediadrm/libwvdrmengine.so
@@ -4329,7 +4244,7 @@ vendor/lib/modules/sprdbt_tty.ko
 vendor/lib/modules/sprd_fm.ko
 vendor/lib/modules/sprd_vibrator.ko
 vendor/lib/modules/sprdwl_ng.ko
-vendor/lib/nfc_nci_nxp.so
+vendor/lib/modules/tcs3430.ko
 vendor/lib/npidevice/autotestfinger.so
 vendor/lib/npidevice/autotestfm.so
 vendor/lib/npidevice/autotestgps.so
@@ -4366,11 +4281,8 @@ vendor/lib/soundfx/libeffectproxy.so
 vendor/lib/soundfx/libldnhncr.so
 vendor/lib/soundfx/libreverbwrapper.so
 vendor/lib/soundfx/libvisualizer.so
-vendor/lib/vendor.nxp.nxpese@1.0.so
-vendor/lib/vendor.nxp.nxpnfc@1.0.so
 vendor/lib/vendor.sprd.hardware.aprd@1.0.so
 vendor/lib/vendor.sprd.hardware.connmgr@1.0.so
-vendor/lib/vendor.sprd.hardware.cplog_connmgr@1.0.so
 vendor/lib/vendor.sprd.hardware.enhance@1.0.so
 vendor/lib/vendor.sprd.hardware.fingerprintmmi@1.0.so
 vendor/lib/vendor.sprd.hardware.gnss@2.0.so

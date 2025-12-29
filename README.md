@@ -1,20 +1,20 @@
-## s9863a1h10_Natv-user 9 PPR1.180610.011 310 release-keys
+## s9863a1h10_Natv-user 9 PPR1.180610.011 254 release-keys
 - Manufacturer: zte
 - Platform: sp9863a
-- Codename: P963F01D
+- Codename: P963F01
 - Brand: ZTE
 - Flavor: s9863a1h10_Natv-user
 - Release Version: 9
 - Kernel Version: 4.4.147
 - Id: PPR1.180610.011
-- Incremental: 20191219.002852
+- Incremental: 20190723.020216
 - Tags: release-keys
 - CPU Abilist: arm64-v8a,armeabi-v7a,armeabi
 - A/B Device: false
 - Treble Device: true
 - Locale: ru-RU
 - Screen Density: undefined
-- Fingerprint: ZTE/GEN_RU_P963F01D/P963F01D:9/PPR1.180610.011/20191219.002852:user/release-keys
+- Fingerprint: ZTE/GEN_RU_P963F01/P963F01:9/PPR1.180610.011/20190723.020216:user/release-keys
 - OTA version: 
-- Branch: s9863a1h10_Natv-user-9-PPR1.180610.011-310-release-keys
-- Repo: zte_p963f01d_dump
+- Branch: s9863a1h10_Natv-user-9-PPR1.180610.011-254-release-keys
+- Repo: zte_p963f01_dump

@@ -7,4 +7,4 @@
 service ssdaemon_vendor /vendor/bin/ssdaemon_vendor
     class late_start
     user root
-    group system radio audio log root
+    group system radio audio log

@@ -43,9 +43,6 @@
     <!-- AIS -->
     <operator numeric="520003" name="ais"/>
 
-    <!-- AIRTEL -->
-    <operator numeric="639003" name="Airtel"/>
-
     <!-- TIM -->
     <operator numeric="724002" name="tim"/>
     <operator numeric="724003" name="tim"/>
@@ -129,9 +126,6 @@
     <!-- Digicel -->
     <operator numeric="714004" name="digicel"/>
 
-    <!-- CWP -->
-    <operator numeric="714001" name="cwp"/>
-
     <!-- Vivo -->
     <operator numeric="724006" name="vivo"/>
     <operator numeric="724010" name="vivo"/>
@@ -175,8 +169,6 @@
 
     <!-- O2 -->
     <operator numeric="234010" name="o2"/>
-    <!-- O2 Chech-->
-    <operator numeric="230002" name="o2_cz"/>
     <!-- O2 DE -->
     <operator numeric="262003" name="o2"/>
     <operator numeric="262007" name="o2"/>
@@ -266,7 +258,7 @@
 
     <!-- zte add -->
     <!-- U mobile -->
-    <operator numeric="502018" name="umobile"/>
+    <operator numeric="502018" name="u mobile"/>
     <!-- celcom -->
     <operator numeric="502019" name="celcom"/>
     <!-- unifi -->

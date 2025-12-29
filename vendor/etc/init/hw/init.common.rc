@@ -278,8 +278,6 @@ on boot
     chmod 0646 /sys/devices/virtual/tsp_fw/touchscreen/tpd_test_save_file_path
     chmod 0646 /sys/devices/virtual/tsp_fw/touchscreen/tpd_test_save_file_name
     chmod 0646 /proc/touchscreen/wake_gesture
-    chown system system proc/touchscreen/headset_state
-    chmod 644 proc/touchscreen/headset_state
 
     chmod 644 /proc/reserve_space/black_list
     chmod 644 /proc/reserve_space/white_list

@@ -161,9 +161,6 @@ on post-fs-data
        mkdir /data/vendor 0751 root root
        mkdir /data/vendor/local 0751 root root
        # slogmodem config dir
-       mkdir /data/ylog 0770 shell system
-       mkdir /data/local 0751 root root
-       mkdir /data/local/slogmodem 0770 shell system
        mkdir /data/vendor/ylog 0770 shell system
        mkdir /data/vendor/local/slogmodem 0770 shell system
       mkdir /data/vendor/local/mlogservice 0770 shell system 

@@ -217,11 +217,9 @@ privacy                                   u:object_r:privacy_service:s0
 SubsysService                             u:object_r:subsys_service:s0
 activityevent                             u:object_r:activityevent_service:s0
 VendorTelephonyService                    u:object_r:vts:s0
-VendorSensorService                       u:object_r:subsys_service:s0
 cfreezer                                  u:object_r:cfreezer_service:s0
 long_screen_shot                          u:object_r:long_screen_shot_service:s0
 ZteAlarmManagerServiceEx                  u:object_r:ZteAlarmManagerServiceEx_service:s0
 ZtePowerManagerServiceEx                  u:object_r:ZtePowerManagerServiceEx_service:s0
 performance                               u:object_r:performance_service:s0
-VendorPowerManagerService                 u:object_r:VendorPowerManagerService_service:s0
 ThirdPartyFM              u:object_r:ThirdPartyFM_Service:s0
