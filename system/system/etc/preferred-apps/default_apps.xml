@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes'?>
+<preferred-activities>
+<item name="com.google.android.gm/.ComposeActivityGmailExternal">
+        <filter>
+            <action name="android.intent.action.SENDTO" />
+            <cat name="android.intent.category.DEFAULT" />
+            <scheme name="mailto" />
+        </filter>
+</item>
+</preferred-activities>

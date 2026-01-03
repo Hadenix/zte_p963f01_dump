@@ -367,7 +367,6 @@
 /vendor_file_contexts		u:object_r:file_contexts_file:s0
 /system/bin/resize2fs		u:object_r:fsmgr_exec:s0
 /product/bin/cndaemon		u:object_r:cndaemon_exec:s0
-/system/bin/slogmodem		u:object_r:slogmodem_exec:s0
 /system/bin/bpfloader		u:object_r:bpfloader_exec:s0
 /system/bin/fsck\.f2fs		--	u:object_r:fsck_exec:s0
 /system/bin/make_f2fs		--	u:object_r:e2fs_exec:s0
@@ -386,9 +385,9 @@
 /system/bin/tzdatacheck		u:object_r:tzdatacheck_exec:s0
 /plat_property_contexts		u:object_r:property_contexts_file:s0
 /nonplat_seapp_contexts		u:object_r:seapp_contexts_file:s0
-/system/bin/log_service		u:object_r:log_service_exec:s0
 /system/bin/collect_apr		u:object_r:aprd_exec:s0
 /system/bin/ims_bridged		u:object_r:ims_bridged_exec:s0
+/system/bin/log_service		u:object_r:log_service_exec:s0
 /system/bin/mediametrics		u:object_r:mediametrics_exec:s0
 /system/bin/cameraserver		u:object_r:cameraserver_exec:s0
 /system/bin/crash_dump32		u:object_r:crash_dump_exec:s0
@@ -447,7 +446,6 @@
 /dev/socket/pdx/system/buffer_hub		u:object_r:pdx_bufferhub_dir:s0
 /system/bin/busybox-mboot/busybox		u:object_r:zebu_exec:s0
 /dev/socket/pdx/system/performance		u:object_r:pdx_performance_dir:s0
-/system/bin/modemlog_connmgr_service		u:object_r:modemlog_connmgr_service_exec:s0
 /odm/etc/selinux/precompiled_sepolicy		u:object_r:sepolicy_file:s0
 /system/etc/selinux/plat_file_contexts		u:object_r:file_contexts_file:s0
 /dev/socket/pdx/system/vr/display/vsync		u:object_r:pdx_display_vsync_endpoint_socket:s0

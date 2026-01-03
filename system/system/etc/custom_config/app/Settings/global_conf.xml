@@ -6,7 +6,4 @@
     <global key = "charging_sounds_enabled"
         value = "0"
     />
-    <global key = "private_dns_default_mode"
-        value = "off"
-    />
 </settings>

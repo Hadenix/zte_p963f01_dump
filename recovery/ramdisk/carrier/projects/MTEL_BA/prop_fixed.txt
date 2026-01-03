@@ -1,5 +1,0 @@
-persist.custom.variant.id=MTEL_BA 
-ro.build.display.id=MTE_BA_V10_VITA_V1.1 
-ro.product.locale=sr-Latn-RS 
-ro.oem.key1=MTEL_BA
-

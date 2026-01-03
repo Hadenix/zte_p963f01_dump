@@ -1,3 +1,4 @@
+#modify for no zte pid
 on init
     # Create mount-point for ConfigFS USB gadgets
     # Add standard gadget entries
@@ -46,7 +47,7 @@ on boot
 
 on property:sys.usb.ffs.ready=1 && property:sys.usb.config=adb && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x19d2
-    write /config/usb_gadget/g1/idProduct 0x1352
+    write /config/usb_gadget/g1/idProduct 0x0285
     write /config/usb_gadget/g1/bcdDevice 0x0404
     write /config/usb_gadget/g1/bDeviceClass 0
     rm /config/usb_gadget/g1/configs/b.1/f1
@@ -72,7 +73,7 @@ on property:sys.usb.ffs.ready=1 && property:sys.usb.config=adb && property:sys.u
 
 on property:sys.usb.config=mtp && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x19d2
-    write /config/usb_gadget/g1/idProduct 0x0307
+    write /config/usb_gadget/g1/idProduct 0x0322
     write /config/usb_gadget/g1/bcdDevice 0xffff
     write /config/usb_gadget/g1/bDeviceClass 0
     rm /config/usb_gadget/g1/configs/b.1/f1
@@ -89,7 +90,7 @@ on property:sys.usb.config=mtp && property:sys.usb.configfs=1
 
 on property:sys.usb.ffs.ready=1 && property:sys.usb.config=mtp,adb && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x19d2
-    write /config/usb_gadget/g1/idProduct 0x0306
+    write /config/usb_gadget/g1/idProduct 0x0321
     write /config/usb_gadget/g1/bcdDevice 0xffff
     write /config/usb_gadget/g1/bDeviceClass 0
     rm /config/usb_gadget/g1/configs/b.1/f1
@@ -116,7 +117,7 @@ on property:sys.usb.ffs.ready=1 && property:sys.usb.config=mtp,adb && property:s
 
 on property:sys.usb.config=ptp && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x19d2
-    write /config/usb_gadget/g1/idProduct 0x0311
+    write /config/usb_gadget/g1/idProduct 0x0324
     write /config/usb_gadget/g1/bcdDevice 0x0404
     write /config/usb_gadget/g1/bDeviceClass 0
     rm /config/usb_gadget/g1/configs/b.1/f1
@@ -133,7 +134,7 @@ on property:sys.usb.config=ptp && property:sys.usb.configfs=1
 
 on property:sys.usb.ffs.ready=1 && property:sys.usb.config=ptp,adb && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x19d2
-    write /config/usb_gadget/g1/idProduct 0x0310
+    write /config/usb_gadget/g1/idProduct 0x0323
     write /config/usb_gadget/g1/bcdDevice 0x0404
     write /config/usb_gadget/g1/bDeviceClass 0
     rm /config/usb_gadget/g1/configs/b.1/f1
@@ -338,7 +339,7 @@ on property:sys.usb.ffs.ready=1 && property:sys.usb.config=midi,adb && property:
 
 on property:sys.usb.config=rndis && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x19d2
-    write /config/usb_gadget/g1/idProduct 0x1365
+    write /config/usb_gadget/g1/idProduct 0x0460
     write /config/usb_gadget/g1/bcdDevice 0x0404
     write /config/usb_gadget/g1/bDeviceClass 0x224
     write /sys/module/usb_f_rndis/parameters/rndis_dl_max_pkt_per_xfer 10
@@ -356,7 +357,7 @@ on property:sys.usb.config=rndis && property:sys.usb.configfs=1
 
 on property:sys.usb.ffs.ready=1 && property:sys.usb.config=rndis,adb && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x19d2
-    write /config/usb_gadget/g1/idProduct 0x1373
+    write /config/usb_gadget/g1/idProduct 0x0503
     write /config/usb_gadget/g1/bcdDevice 0x0404
     write /config/usb_gadget/g1/bDeviceClass 0
     write /sys/module/usb_f_rndis/parameters/rndis_dl_max_pkt_per_xfer 10
@@ -447,7 +448,7 @@ on property:sys.usb.config=cdrom && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/functions/mass_storage.gs6/lun.0/file /vendor/etc/adb.iso
 
     write /config/usb_gadget/g1/idVendor 0x19d2
-    write /config/usb_gadget/g1/idProduct 0x0504
+    write /config/usb_gadget/g1/idProduct 0x0360
     write /config/usb_gadget/g1/bcdDevice 0x0404
     write /config/usb_gadget/g1/bDeviceClass 0
     write /config/usb_gadget/g1/configs/b.1/strings/0x409/configuration "mass_storage"
@@ -476,7 +477,7 @@ on property:sys.usb.ffs.ready=1 && property:sys.usb.config=cdrom,adb && property
     write /config/usb_gadget/g1/functions/mass_storage.gs6/lun.0/ro 1
     write /config/usb_gadget/g1/functions/mass_storage.gs6/lun.0/file /vendor/etc/adb.iso
     write /config/usb_gadget/g1/idVendor 0x19d2
-    write /config/usb_gadget/g1/idProduct 0x0501
+    write /config/usb_gadget/g1/idProduct 0x0359
     write /config/usb_gadget/g1/bcdDevice 0x0404
     write /config/usb_gadget/g1/bDeviceClass 0
     write /config/usb_gadget/g1/configs/b.1/strings/0x409/configuration "mass_storage_adb"
@@ -600,7 +601,7 @@ on property:sys.usb.config=charging,adb && property:sys.usb.configfs=1
 
 on property:sys.usb.ffs.ready=1 && property:sys.usb.config=charging,adb && property:sys.usb.configfs=1
     write /config/usb_gadget/g1/idVendor 0x19d2
-    write /config/usb_gadget/g1/idProduct 0x1352
+    write /config/usb_gadget/g1/idProduct 0x0285
     write /config/usb_gadget/g1/bcdDevice 0x0404
     write /config/usb_gadget/g1/bDeviceClass 0
     rm /config/usb_gadget/g1/configs/b.1/f1

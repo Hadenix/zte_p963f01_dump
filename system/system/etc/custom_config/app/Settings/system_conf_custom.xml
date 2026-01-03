@@ -1,9 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <settings version="6">
-    <system key = "status_bar_show_battery_percent"
-        value = "1"
-    />
     <system key = "time_12_24"
         value = "24"
     />
+    <system key = "date_format"
+        value = "dd/mm/yyyy"
+    />
+   <system key = "vibrate_when_ringing"
+        value = "1"
+    />
+
 </settings>

@@ -44,11 +44,6 @@ when                 who                  what , where,  why                    
         vmnumber="*86"
         vmtag="Voicemail"/>
     <voicemail
-        numeric="36449"
-        carrier="aliv"
-        vmnumber="*123"
-        vmtag="Voicemail"/>
-    <voicemail
         numeric="376350"
         carrier="FLOW"
         vmnumber="*123"
@@ -461,7 +456,7 @@ when                 who                  what , where,  why                    
     <voicemail
         numeric="64700"
         carrier="Orange"
-        vmnumber="800"
+        vmnumber="555"
         vmtag="Voicemail"/>
 
     <voicemail
@@ -610,25 +605,16 @@ when                 who                  what , where,  why                    
         carrier="CNT"
         vmnumber="*123"
         vmtag="Voicemail"/>
-    <!--liuyan: mx_mvs-->
     <voicemail
         numeric="33403"
         carrier="movistar"
-        vmnumber="*86"
+        vmnumber="186"
         vmtag="Voicemail"/>
     <voicemail
         numeric="334030"
         carrier="movistar"
-        vmnumber="*86"
+        vmnumber="186"
         vmtag="Voicemail"/>
-    <!--liuyan: mx_mvs,end-->
-    <!--clc: mx_altan,begin -->
-    <voicemail
-        numeric="334140"
-        carrier="MX Altan"
-        vmnumber="*86"
-        vmtag="Voicemail"/>
-    <!--clc: mx_altan,begin -->
     <voicemail
         numeric="33430"
         carrier="movistar"
@@ -975,6 +961,13 @@ when                 who                  what , where,  why                    
         vmnumber="135"
         vmtag="Voicemail" />
     <!-- Vodafone ALBNIA voicemail,end-->
+    <!-- vodafone 莱索托voicemail-->
+    <voicemail
+        numeric="65101"
+        carrier="Vodacom"
+        vmnumber="133"
+        vmtag="Voicemail" />
+    <!-- Vodafone 莱索托 voicemail,end-->
     <!-- vodafone iceland voicemail-->
     <voicemail
         numeric="27402"
@@ -1074,11 +1067,4 @@ when                 who                  what , where,  why                    
         carrier="ORE"
         vmnumber="800"
         vmtag="Voicemail" />
-    <!-- Duomilia Altice-->
-    <voicemail
-        numeric="37001"
-        carrier="Altice"
-        vmnumber="*777"
-        vmtag="Voicemail"/>
-    <!-- Duomilia Altice,end-->
 </voicemail>

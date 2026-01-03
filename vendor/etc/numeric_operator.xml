@@ -44,7 +44,7 @@
         <item>3631=SETAR</item>
         <item>3632=Digicel</item>
         <item>5051=Telstra</item>
-        <item>5052=YES OPTUS</item>
+        <item>5052=Optus</item>
         <item>5053=Vodafone AU</item>
         <item>5054=\t</item>
         <item>5055=Ozitel</item>
@@ -82,7 +82,7 @@
         <item>4004=Nar Mobile</item>
         <item>36439=BTC</item>
         <item>364390=BaTelCo</item>
-        <item>36449=Aliv</item>
+        <item>36449=NewCo</item>
         <item>4261=Batelco</item>
         <item>4262=zain BH</item>
         <item>4264=VIVA</item>
@@ -1011,8 +1011,8 @@
         <item>4555=3</item>
         <item>4557=China Telecom</item>
         <item>2941=T-Mobile MK</item>
-        <item>2942=A1 MK</item>
-        <item>2943=A1 MK</item>
+        <item>2942=ONE</item>
+        <item>2943=A1.mkd</item>
         <item>6461=Airtel</item>
         <item>6462=Orange</item>
         <item>6463=Sacel</item>
@@ -1058,7 +1058,7 @@
         <item>3343=Movistar</item>
         <item>33410=Nextel</item>
         <item>33420=TELCEL</item>
-        <item>33430=Movistar</item>
+        <item>33430=movistar</item>
         <item>33440=Iusacell / Unefon</item>
         <item>33450=Iusacell</item>
         <item>33470=AT&amp;T</item>

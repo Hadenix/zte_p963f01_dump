@@ -212,22 +212,22 @@
     <apn carrier="SOS" mcc="310" mnc="260" apn="sos" type="sos" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="DEFF" user_visible="false" read_only="true" user_editable="false" mtu="1440"/>
     <apn carrier="SOS" mcc="310" mnc="260" apn="sos" type="sos" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="534D" user_visible="false" read_only="true" user_editable="false" mtu="1440"/>
     <apn carrier="SOS" mcc="310" mnc="260" apn="sos" type="sos" protocol="IPV6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="4D4B" user_visible="false" read_only="true" user_editable="false" mtu="1440"/>
-    <apn carrier="IMS" mcc="311" mnc="480" apn="IMS" authtype="0" type="ims,ia" protocol="IPV4V6" mvno_type="gid" mvno_match_data="BA01270000000000" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14" network_type_bitmask="13|14" profile_id="2" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
-    <apn carrier="Administrative" mcc="311" mnc="480" apn="VZWADMIN" authtype="0" type="fota" protocol="IPV4V6" mvno_type="gid" mvno_match_data="BA01270000000000" user_visible="true" read_only="true" user_editable="false" bearer_bitmask="13|14" network_type_bitmask="13|14" profile_id="3" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
-    <apn carrier="TracFone" mcc="311" mnc="480" apn="TRACFONE.VZWENTP" authtype="0" type="default,supl,dun" protocol="IPV4V6" mvno_type="gid" mvno_match_data="BA01270000000000" user_visible="true" read_only="true" user_editable="false" bearer_bitmask="13|14" network_type_bitmask="13|14" profile_id="0" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
-    <apn carrier="Application" mcc="311" mnc="480" apn="VZWAPP" mmsc="http://mms.vzwreseller.com/servlets/mms" authtype="0" type="mms" protocol="IPV4V6" mvno_type="gid" mvno_match_data="BA01270000000000" user_visible="true" read_only="true" user_editable="false" bearer_bitmask="13|14" network_type_bitmask="13|14" profile_id="4" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="IMS" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" mvno_type="gid" mvno_match_data="BA01270000000000" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14" network_type_bitmask="13|14" profile_id="2" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="Administrative" mcc="311" mnc="480" apn="VZWADMIN" type="fota" protocol="IPV4V6" mvno_type="gid" mvno_match_data="BA01270000000000" user_visible="true" read_only="true" user_editable="false" bearer_bitmask="13|14" network_type_bitmask="13|14" profile_id="3" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="TracFone" mcc="311" mnc="480" apn="TRACFONE.VZWENTP" type="default,supl,dun" protocol="IPV4V6" mvno_type="gid" mvno_match_data="BA01270000000000" user_visible="true" read_only="true" user_editable="false" bearer_bitmask="13|14" network_type_bitmask="13|14" profile_id="0" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="Application" mcc="311" mnc="480" apn="VZWAPP" mmsc="http://mms.vzwreseller.com/servlets/mms" type="mms" protocol="IPV4V6" mvno_type="gid" mvno_match_data="BA01270000000000" user_visible="true" read_only="true" user_editable="false" bearer_bitmask="13|14" network_type_bitmask="13|14" profile_id="4" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
     <apn carrier="LTE - Verizon EMERGENCY" mcc="311" mnc="480" apn="" type="emergency" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA01270000000000" user_visible="false" read_only="true" user_editable="false" modem_cognitive="1" carrier_enabled="true" max_conns="1023" max_conns_time="300" wait_time="0"/>
     <apn carrier="ePDG - Verizon EMERGENCY" mcc="311" mnc="480" apn="VZWEMERGENCY" type="emergency" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BA01270000000000" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="18" network_type_bitmask="18" modem_cognitive="1" carrier_enabled="true" max_conns="1023" max_conns_time="300" wait_time="0"/>
-    <apn carrier="Internet" mcc="311" mnc="480" apn="VZWINTERNET" authtype="0" type="default,supl,dun" protocol="IPV4V6" roaming_protocol="IP" user_visible="true" read_only="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="0" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
-    <apn carrier="IMS" mcc="311" mnc="480" apn="IMS" authtype="0" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="2" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
-    <apn carrier="Administrative" mcc="311" mnc="480" apn="VZWADMIN" authtype="0" type="fota" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="3" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
-    <apn carrier="Application" mcc="311" mnc="480" apn="VZWAPP" mmsc="http://mms.vtext.com/servlets/mms" authtype="0" type="mms,cbs" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="4" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="Internet" mcc="311" mnc="480" apn="VZWINTERNET" type="default,supl,dun" protocol="IPV4V6" roaming_protocol="IP" user_visible="true" read_only="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="0" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="IMS" mcc="311" mnc="480" apn="IMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="2" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="Administrative" mcc="311" mnc="480" apn="VZWADMIN" type="fota" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="3" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="Application" mcc="311" mnc="480" apn="VZWAPP" mmsc="http://mms.vtext.com/servlets/mms" type="mms,cbs" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="4" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
     <apn carrier="LTE - Verizon EMERGENCY" mcc="311" mnc="480" apn="" type="emergency" protocol="IPV4V6" roaming_protocol="IPV6" user_visible="false" read_only="true" user_editable="false" modem_cognitive="1" carrier_enabled="true" max_conns="1023" max_conns_time="300" wait_time="0"/>
     <apn carrier="ePDG - Verizon EMERGENCY" mcc="311" mnc="480" apn="VZWEMERGENCY" type="emergency" protocol="IPV4V6" roaming_protocol="IPV6" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="18" network_type_bitmask="18" modem_cognitive="1" carrier_enabled="true" max_conns="1023" max_conns_time="300" wait_time="0"/>
-    <apn carrier="Internet" mcc="311" mnc="480" apn="VSBLINTERNET" authtype="0" type="default,supl,dun" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="BAE1000000000000" user_visible="true" read_only="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="0" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
-    <apn carrier="IMS" mcc="311" mnc="480" apn="VSBLIMS" authtype="0" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BAE1000000000000" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="2" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
-    <apn carrier="Administrative" mcc="311" mnc="480" apn="VSBLADMIN" authtype="0" type="fota" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="BAE1000000000000" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="3" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
-    <apn carrier="Application" mcc="311" mnc="480" apn="VSBLAPP" mmsc="http://mms.vtext.com/servlets/mms" authtype="0" type="mms,cbs" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="BAE1000000000000" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="4" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="Internet" mcc="311" mnc="480" apn="VSBLINTERNET" type="default,supl,dun" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="BAE1000000000000" user_visible="true" read_only="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="0" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="IMS" mcc="311" mnc="480" apn="VSBLIMS" type="ims,ia" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BAE1000000000000" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="2" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="Administrative" mcc="311" mnc="480" apn="VSBLADMIN" type="fota" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="BAE1000000000000" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="3" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
+    <apn carrier="Application" mcc="311" mnc="480" apn="VSBLAPP" mmsc="http://mms.vtext.com/servlets/mms" type="mms,cbs" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="BAE1000000000000" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="13|14|18" network_type_bitmask="13|14|18" profile_id="4" modem_cognitive="true" carrier_enabled="true" max_conns="20" max_conns_time="300" wait_time="0" mtu="1428"/>
     <apn carrier="LTE - Verizon EMERGENCY" mcc="311" mnc="480" apn="" type="emergency" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BAE1000000000000" user_visible="false" read_only="true" user_editable="false" modem_cognitive="1" carrier_enabled="true" max_conns="1023" max_conns_time="300" wait_time="0"/>
     <apn carrier="ePDG - Verizon EMERGENCY" mcc="311" mnc="480" apn="VZWEMERGENCY" type="emergency" protocol="IPV4V6" roaming_protocol="IPV6" mvno_type="gid" mvno_match_data="BAE1000000000000" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="18" network_type_bitmask="18" modem_cognitive="1" carrier_enabled="true" max_conns="1023" max_conns_time="300" wait_time="0"/>
     <apn carrier="ota" mcc="310" mnc="120" apn="otasn" type="default,fota,supl" protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false" bearer_bitmask="13|14" network_type_bitmask="13|14" profile_id="0" modem_cognitive="true" mtu="1422"/>
@@ -349,27 +349,16 @@
     <apn carrier="IMS APN" mcc="311" mnc="227" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false" mtu="1422"/>
     <apn carrier="IMS APN" mcc="311" mnc="228" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false" mtu="1422"/>
     <apn carrier="IMS APN" mcc="311" mnc="229" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false" mtu="1422"/>
-    <apn carrier="Bell" mcc="302" mnc="610" apn="pda.bell.ca" mmsc="http://mms.bell.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3D" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
-    <apn carrier="IMS" mcc="302" mnc="610" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3D" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="SOS" mcc="302" mnc="610" apn="sos" type="emergency" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3D" user_visible="false" read_only="true" user_editable="false"/>
+    <apn carrier="Internet" mcc="302" mnc="610" apn="pda.bell.ca" mmsc="http://mms.bell.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3D" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
     <apn carrier="Internet" mcc="302" mnc="630" apn="pda.bell.ca" mmsc="http://mms.bell.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
-    <apn carrier="IMS" mcc="302" mnc="630" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="SOS" mcc="302" mnc="630" apn="sos" type="emergency" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false"/>
     <apn carrier="Internet" mcc="302" mnc="640" apn="pda.bell.ca" mmsc="http://mms.bell.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
-    <apn carrier="IMS" mcc="302" mnc="640" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="SOS" mcc="302" mnc="640" apn="sos" type="emergency" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="Virgin Mobile" mcc="302" mnc="610" apn="pda.bell.ca" mmsc="http://mms.bell.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3E" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
-    <apn carrier="IMS" mcc="302" mnc="610" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3E" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="SOS" mcc="302" mnc="610" apn="sos" type="emergency" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3E" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="Solo Mobile" mcc="302" mnc="610" apn="pda.bell.ca" mmsc="http://mms.bell.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3F" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
-    <apn carrier="PC MOBILE" mcc="302" mnc="610" apn="pda.bell.ca" mmsc="http://mms.bell.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="40" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
-    <apn carrier="Lucky Mobile" mcc="302" mnc="610" apn="connect" mmsc="http://mms.luckymobile.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="42" user_visible="true" read_only="true" user_editable="false"/>
-    <apn carrier="BellMTS" mcc="302" mnc="370" apn="sp.mts" mmsproxy="wapgw1.mts.net" mmsport="9401" mmsc="http://mmsc2.mts.net/" type="default,mms,supl,xcap" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="44" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
-    <apn carrier="BellMTS" mcc="302" mnc="660" apn="sp.mts" mmsproxy="wapgw1.mts.net" mmsport="9401" mmsc="http://mmsc2.mts.net/" type="default,mms,supl,xcap" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="44" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
+    <apn carrier="Internet" mcc="302" mnc="610" apn="pda.bell.ca" mmsc="http://mms.bell.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3E" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
+    <apn carrier="Internet" mcc="302" mnc="610" apn="pda.bell.ca" mmsc="http://mms.bell.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3F" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
+    <apn carrier="Internet" mcc="302" mnc="610" apn="pda.bell.ca" mmsc="http://mms.bell.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="40" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
+    <apn carrier="Internet" mcc="302" mnc="610" apn="connect" mmsc="http://mms.luckymobile.ca/mms/wapenc" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="42" user_visible="true" read_only="true" user_editable="false"/>
+    <apn carrier="Internet" mcc="302" mnc="370" apn="sp.mts" mmsproxy="wapgw1.mts.net" mmsport="9401" mmsc="http://mmsc2.mts.net/" type="default,mms,supl,xcap" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="44" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
+    <apn carrier="Internet" mcc="302" mnc="660" apn="sp.mts" mmsproxy="wapgw1.mts.net" mmsport="9401" mmsc="http://mmsc2.mts.net/" type="default,mms,supl,xcap" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="44" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
     <apn carrier="SaskTel Internet" mcc="302" mnc="780" apn="pda.stm.sk.ca" mmsproxy="mig.sasktel.com" mmsport="80" mmsc="http://mms.sasktel.com" type="default,mms,supl,dun" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="5A" user_visible="true" read_only="true" user_editable="false"/>
-    <apn carrier="Jasper" mcc="302" mnc="690" apn="mnet.bell.ca.ioe" type="default,mms,supl,xcap" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="41" user_visible="true" read_only="true" user_editable="false"/>
-    <apn carrier="Ericsson" mcc="302" mnc="690" apn="inet.bell.ca.m2m" type="default,mms,supl,xcap" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="3D" user_visible="true" read_only="true" user_editable="false"/>
-    <apn carrier="Ericsson" mcc="302" mnc="690" apn="inet.bell.ca.m2m" type="default,mms,supl,xcap" protocol="IPV4V6" roaming_protocol="IP" mvno_type="gid" mvno_match_data="43" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="Rogers Internet" mcc="302" mnc="720" apn="ltemobile.apn" mmsproxy="mmsproxy.rogers.com" mmsport="80" mmsc="http://mms.gprs.rogers.com" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="ROGERS" user_visible="true" read_only="true" user_editable="false" mtu="1430"/>
     <apn carrier="Rogers Tethering" mcc="302" mnc="720" apn="ltedata.apn" type="dun" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="ROGERS" user_visible="true" read_only="true" user_editable="false" mtu="1430"/>
     <apn carrier="IMS" mcc="302" mnc="720" apn="ims" type="IMS" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="ROGERS" user_visible="false" read_only="true" user_editable="false"/>
@@ -386,6 +375,10 @@
     <apn carrier="Tbaytel Tethering" mcc="302" mnc="720" apn="ltedata.apn" type="dun" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="Tbaytel" user_visible="true" read_only="true" user_editable="false" mtu="1430"/>
     <apn carrier="Cityfone Internet" mcc="302" mnc="720" apn="ltemobile.apn" mmsproxy="mmsproxy.rogers.com" mmsport="80" mmsc="http://mms.gprs.rogers.com" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="Cityfone" user_visible="true" read_only="true" user_editable="false" mtu="1430"/>
     <apn carrier="Cityfone Tethering" mcc="302" mnc="720" apn="ltedata.apn" type="dun" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="Cityfone" user_visible="true" read_only="true" user_editable="false" mtu="1430"/>
+    <apn carrier="MTS Internet" mcc="302" mnc="370" apn="sp.mts" mmsproxy="wapgw1.mts.net" mmsport="9201" mmsc="http://mmsc2.mts.net/" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="MTS" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
+    <apn carrier="MTS Internet" mcc="302" mnc="660" apn="sp.mts" mmsproxy="wapgw1.mts.net" mmsport="9201" mmsc="http://mmsc2.mts.net/" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="MTS" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
+    <apn carrier="MTS Tethering" mcc="302" mnc="370" apn="internet.mts" type="dun" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="MTS" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
+    <apn carrier="MTS Tethering" mcc="302" mnc="660" apn="internet.mts" type="dun" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="MTS" user_visible="true" read_only="true" user_editable="false" mtu="1500"/>
     <apn carrier="Ztar Internet" mcc="302" mnc="720" apn="rogers-core-appl1.apn" mmsproxy="mmsproxy.rogers.com" mmsport="80" mmsc="http://mms.gprs.rogers.com" type="default,mms,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="Ztar" user_visible="true" read_only="true" user_editable="false" mtu="1430"/>
     <apn carrier="Ztar Tethering" mcc="302" mnc="720" apn="isp.apn" type="dun" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="Ztar" user_visible="true" read_only="true" user_editable="false" mtu="1430"/>
     <apn carrier="TELUS SP" mcc="302" mnc="220" apn="sp.telus.com" mmsproxy="mmscproxy.mobility.ca" mmsport="8799" mmsc="http://aliasredirect.net/proxy/mmsc" type="default,mms,supl" protocol="IP" roaming_protocol="IP" mvno_type="gid" mvno_match_data="54" user_visible="true" read_only="true" user_editable="false" mtu="1440"/>
@@ -460,8 +453,7 @@
     <apn carrier="T-Mobile MMS" mcc="232" mnc="03" apn="gprsmms" mmsproxy="010.012.000.020" mmsport="80" mmsc="http://mmsc.t-mobile.at/servlets/mms" user="t-mobile" password="tm" authtype="1" type="mms"/>
     <apn carrier="A1" mcc="232" mnc="01" apn="A1.net" user="ppp@A1plus.at" password="ppp" type="default,supl,xcap" protocol="IPV4V6"/>
     <apn carrier="A1 MMS" mcc="232" mnc="01" apn="free.A1.net" mmsproxy="194.48.124.71" mmsport="8001" mmsc="http://mmsc.A1.net" user="ppp@A1plus.at" password="ppp" type="mms"/>
-    <apn carrier="A1 IMS" mcc="232" mnc="01" apn="ims" type="ims" protocol="IPV4V6"/>
-    <apn carrier="A1 Emergency" mcc="232" mnc="01" apn="SOS" type="emergency" protocol="IPV4V6"/>
+    <apn carrier="A1 IMS" mcc="232" mnc="01" apn="ims" type="ims"/>
     <apn carrier="Planet 3" mcc="232" mnc="10" apn="drei.at" type="default,supl,xcap"/>
     <apn carrier="Planet 3" mcc="232" mnc="05" apn="drei.at" type="default,supl,xcap"/>
     <apn carrier="3MMS" mcc="232" mnc="10" apn="drei.at" mmsproxy="213.94.78.133" mmsport="8799" mmsc="http://mmsc" type="mms"/>
@@ -509,8 +501,6 @@
     <apn carrier="VIVACOM MMS" mcc="284" mnc="03" apn="mms.vivacom.bg" mmsproxy="192.168.123.123" mmsport="8080" mmsc="http://mmsc.vivacom.bg" user="mms" password="mms" type="mms"/>
     <apn carrier="A1 Internet" mcc="284" mnc="01" apn="internet.a1.bg" type="default,supl"/>
     <apn carrier="A1 MMS" mcc="284" mnc="01" apn="mms.a1.bg" mmsproxy="010.150.000.033" mmsport="8080" mmsc="http://mmsc" type="mms"/>
-    <apn carrier="ims" mcc="284" mnc="01" apn="ims" type="ims" protocol="IP" roaming_protocol="IP"/>
-    <apn carrier="hos" mcc="284" mnc="01" apn="ims" type="xcap" protocol="IP" roaming_protocol="IP"/>
     <apn carrier="T-Mobile Internet" mcc="219" mnc="01" apn="internet.ht.hr" authtype="1" type="default,supl" protocol="IP"/>
     <apn carrier="tm hr mms" mcc="219" mnc="01" apn="mms.htgprs" mmsproxy="010.012.000.004" mmsport="8080" mmsc="http://mms.t-mobile.hr/servlets/mms" authtype="1" type="mms" protocol="IP"/>
     <apn carrier="A1 Internet" mcc="219" mnc="10" apn="internet" type="default,supl"/>
@@ -576,10 +566,10 @@
     <apn carrier="IMS" mcc="208" mnc="01" apn="ims" type="ims" mvno_type="spn" mvno_match_data="Orange F" user_visible="false"/>
     <apn carrier="NRJWEB" mcc="208" mnc="26" apn="fnetnrj" type="default,supl" mvno_type="gid" mvno_match_data="4e524a31"/>
     <apn carrier="NRJMMS" mcc="208" mnc="26" apn="mmsnrj" mmsproxy="10.143.156.5" mmsport="8080" mmsc="http://mmsnrj" server="8080" type="mms" mvno_type="gid" mvno_match_data="4e524a31"/>
-    <apn carrier="Orange World" mcc="208" mnc="01" apn="orange" user="orange" password="orange" type="default,supl,xcap" mvno_type="spn" mvno_match_data="Orange F" read_only="true" user_editable="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19"/>
-    <apn carrier="Orange Internet" mcc="208" mnc="01" apn="orange.fr" user="orange" password="orange" type="dun" mvno_type="spn" mvno_match_data="Orange F" read_only="true" user_editable="false"/>
-    <apn carrier="Orange MMS" mcc="208" mnc="01" apn="orange.acte" mmsproxy="192.168.010.200" mmsport="8080" mmsc="http://mms.orange.fr" user="orange" password="orange" type="mms" mvno_type="spn" mvno_match_data="Orange F" read_only="true" user_editable="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19"/>
-    <apn carrier="Orange entreprises" mcc="208" mnc="01" apn="orange-mib" proxy="172.016.002.008" port="8000" user="orange" password="orange" type="default,supl" mvno_type="spn" mvno_match_data="Orange F" read_only="true" user_editable="false"/>
+    <apn carrier="Orange World" mcc="208" mnc="01" apn="orange" user="orange" password="orange" type="default,supl,xcap" mvno_type="spn" mvno_match_data="Orange F" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19"/>
+    <apn carrier="Orange Internet" mcc="208" mnc="01" apn="orange.fr" user="orange" password="orange" type="dun" mvno_type="spn" mvno_match_data="Orange F"/>
+    <apn carrier="Orange MMS" mcc="208" mnc="01" apn="orange.acte" mmsproxy="192.168.010.200" mmsport="8080" mmsc="http://mms.orange.fr" user="orange" password="orange" type="mms" mvno_type="spn" mvno_match_data="Orange F" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|19"/>
+    <apn carrier="Orange entreprises" mcc="208" mnc="01" apn="orange-mib" proxy="172.016.002.008" port="8000" user="orange" password="orange" type="default,supl" mvno_type="spn" mvno_match_data="Orange F"/>
     <apn carrier="IMS" mcc="208" mnc="01" apn="ims" type="ims" protocol="IPV4V6" user_visible="false"/>
     <apn carrier="VoWifi" mcc="208" mnc="01" apn="vowifiorange" type="mms,xcap" protocol="IPV4V6" mvno_type="spn" mvno_match_data="Orange F" user_visible="false" bearer_bitmask="18" network_type_bitmask="18"/>
     <apn carrier="Virgin mobile" mcc="208" mnc="01" apn="ofnew.fr" proxy="192.168.10.100" port="8080" user="orange" password="orange" type="default,supl" mvno_type="spn" mvno_match_data="Virgin"/>
@@ -669,9 +659,10 @@
     <apn carrier="Telekom Net" mcc="216" mnc="30" apn="internet" authtype="1" type="dun,supl"/>
     <apn carrier="Telekom Web" mcc="216" mnc="30" apn="wnw" authtype="1" type="default,supl"/>
     <apn carrier="T-Mobile MMS" mcc="216" mnc="30" apn="mms" mmsproxy="212.051.126.010" mmsport="8080" mmsc="http://mms.t-mobile.hu/servlets/mms" user="mms" password="mms" authtype="1" type="mms"/>
-    <apn carrier="Telenor Online" mcc="216" mnc="01" apn="online" type="default,supl,xcap"/>
+    <apn carrier="Telenor Online" mcc="216" mnc="01" apn="online" type="default,supl"/>
     <apn carrier="Telenor MMS" mcc="216" mnc="01" apn="mms" mmsproxy="84.225.255.1" mmsport="8080" mmsc="http://mmsc.telenor.hu/" type="mms"/>
-    <apn carrier="IMS" mcc="216" mnc="01" apn="ims" type="ims" protocol="IPV6" user_visible="false"/>
+    <apn carrier="IMS" mcc="216" mnc="01" apn="ims" type="ims" protocol="IPV6"/>
+    <apn carrier="XCAP" mcc="216" mnc="01" apn="online" type="xcap" protocol="IP"/>
     <apn carrier="Vodafone Internet" mcc="216" mnc="70" apn="internet.vodafone.net" authtype="0" type="default,supl,dun"/>
     <apn carrier="Vodafone MMS" mcc="216" mnc="70" apn="mms.vodafone.net" mmsproxy="80.244.97.2" mmsport="8080" mmsc="http://mms.vodafone.hu/servlets/mms" authtype="0" type="mms"/>
     <apn carrier="IMS" mcc="216" mnc="70" apn="ims" authtype="0" type="ims" user_visible="false"/>
@@ -751,10 +742,10 @@
     <apn carrier="TM MK MMS" mcc="294" mnc="01" apn="mms" mmsproxy="62.162.155.227" mmsport="8080" mmsc="http://mms.t-mobile.com.mk" user="mms" password="mms" authtype="1" type="mms" mvno_type="spn" mvno_match_data="T-Mobile MK"/>
     <apn carrier="One" mcc="294" mnc="02" apn="internet" authtype="1" type="default,supl" mvno_type="spn" mvno_match_data="ONE"/>
     <apn carrier="One mms" mcc="294" mnc="02" apn="mms" mmsproxy="212.158.178.36" mmsport="8080" mmsc="http://mm" type="mms" mvno_type="spn" mvno_match_data="ONE"/>
-    <apn carrier="internet" mcc="294" mnc="03" apn="internet" type="default,supl" protocol="IP" roaming_protocol="IP"/>
-    <apn carrier="MMS" mcc="294" mnc="03" apn="MMS" mmsport="8080" mmsc="http://mmsc.a1.mk" type="mms" protocol="IP" roaming_protocol="IP"/>
-    <apn carrier="VoLTE IMS" mcc="294" mnc="03" apn="IMS" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false"/>
-    <apn carrier="VoLTE HoS" mcc="294" mnc="03" apn="HOS" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false"/>
+    <apn carrier="A1 Internet" mcc="294" mnc="03" apn="vipoperator" user="vipoperator" password="vipoperator" type="default,supl"/>
+    <apn carrier="A1 MMS" mcc="294" mnc="03" apn="vipoperator.mms" mmsproxy="78.40.0.1" mmsport="8080" mmsc="http://mmsc.vipoperator.com.mk" user="vipoperator" password="vipoperator" type="mms"/>
+    <apn carrier="A1 IMS" mcc="294" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false"/>
+    <apn carrier="A1 HOS" mcc="294" mnc="03" apn="hos" type="xcap" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false"/>
     <apn carrier="Unite Internet Postpaid" mcc="259" mnc="05" apn="internet.unite.md" type="default,supl"/>
     <apn carrier="WAP Postpaid" mcc="259" mnc="05" apn="wap.unite.md" proxy="10.32.15.164" port="8080" type="default,supl"/>
     <apn carrier="Unite Internet Prepaid" mcc="259" mnc="05" apn="internet3g.unite.md" type="default,supl"/>
@@ -773,15 +764,18 @@
     <apn carrier="mtelinternet" mcc="297" mnc="03" apn="mtelinternet" user="internet" password="068" type="default,supl"/>
     <apn carrier="mtelmms" mcc="297" mnc="03" apn="mtelmms" mmsproxy="172.017.085.131" mmsport="8080" mmsc="http://mmsmtel.com/mms/wapenc" user="mms" password="068" type="mms"/>
     <apn carrier="Mobile TV" mcc="604" mnc="01" apn="wap.iamgprs.ma" type="default,supl"/>
-    <apn carrier="Hi Mobiel Internet" mcc="204" mnc="08" apn="portalmmm.nl" type="default,supl" mvno_type="spn" mvno_match_data="Hi"/>
-    <apn carrier="KPN" mcc="204" mnc="08" apn="internet" authtype="1" type="default,supl" mvno_type="spn" mvno_match_data="KPN"/>
-    <apn carrier="AH Mobiel Internet" mcc="204" mnc="08" apn="multimedia.ah.nl" type="default,supl" mvno_type="spn" mvno_match_data="AH Mobiel"/>
-    <apn carrier="AH Mobiel Internet" mcc="204" mnc="12" apn="multimedia.ah.nl" type="default,supl" mvno_type="spn" mvno_match_data="AH Mobiel"/>
-    <apn carrier="Telfort Mobiel Internet" mcc="204" mnc="12" apn="internet" type="default,supl" mvno_type="spn" mvno_match_data="NL Telfort"/>
+    <apn carrier="Hi Mobiel Internet" mcc="204" mnc="08" apn="portalmmm.nl" mmsproxy="10.10.100.20" mmsport="5080" mmsc="http://mp.mobiel.kpn/mmsc" type="*" mvno_type="spn" mvno_match_data="Hi"/>
+    <apn carrier="KPN Mobiel Internet" mcc="204" mnc="08" apn="portalmmm.nl" mmsproxy="10.10.100.20" mmsport="5080" mmsc="http://mp.mobiel.kpn/mmsc" type="*" mvno_type="spn" mvno_match_data="KPN"/>
+    <apn carrier="AH Mobiel Internet" mcc="204" mnc="08" apn="multimedia.ah.nl" mmsproxy="193.113.200.195" mmsport="8080" mmsc="http://mms" type="*" mvno_type="spn" mvno_match_data="AH Mobiel"/>
+    <apn carrier="AH Mobiel Internet" mcc="204" mnc="12" apn="multimedia.ah.nl" mmsproxy="193.113.200.195" mmsport="8080" mmsc="http://mms" type="*" mvno_type="spn" mvno_match_data="AH Mobiel"/>
+    <apn carrier="Telfort Mobiel Internet" mcc="204" mnc="12" apn="internet" mmsproxy="193.113.200.195" mmsport="8080" mmsc="http://mms" type="*" mvno_type="spn" mvno_match_data="NL Telfort"/>
     <apn carrier="T-Mobile Internet" mcc="204" mnc="16" apn="internet" authtype="1" type="default,supl"/>
-    <apn carrier="Tele2 GPRS" mcc="204" mnc="02" apn="internet.tele2.nl" proxy="130.244.196.090" port="8080" type="default,supl"/>
-    <apn carrier="Orange NL" mcc="204" mnc="20" apn="smartsites.t-mobile" authtype="3" type="default,supl"/>
-    <apn carrier="Internet" mcc="204" mnc="04" apn="live.vodafone.com" user="vodafone" password="vodafone" authtype="0" type="default,supl"/>
+    <apn carrier="T-Mobile MMS" mcc="204" mnc="16" apn="mms" mmsproxy="010.010.010.011" mmsport="8080" mmsc="http://t-mobilemms" user="tmobilemms" password="tmobilemms" authtype="1" type="mms"/>
+    <apn carrier="Tele2 GPRS" mcc="204" mnc="02" apn="Tele2 GPRS" proxy="130.244.196.090" port="8080" type="default,supl"/>
+    <apn carrier="Tele2 MMS" mcc="204" mnc="02" apn="Tele2 GPRS" mmsproxy="193.012.040.064" mmsport="8080" type="mms"/>
+    <apn carrier="Orange NL" mcc="204" mnc="20" apn="internet" mmsproxy="10.250.255.183" mmsport="5080" mmsc="http://mms.orange.nl:8002" authtype="3" type="default,supl"/>
+    <apn carrier="Orange NL MMS" mcc="204" mnc="20" apn="mms" mmsproxy="10.250.255.183" mmsport="5080" mmsc="http://mms.orange.nl:8002" authtype="3" type="mms"/>
+    <apn carrier="Internet" mcc="204" mnc="04" apn="live.vodafone.com" mmsproxy="192.168.251.150" mmsport="8799" mmsc="http://mmsc.mms.vodafone.nl" user="vodafone" password="vodafone" authtype="0" type="default,supl,mms"/>
     <apn carrier="IMS" mcc="204" mnc="04" apn="ims" authtype="0" type="ims" user_visible="false"/>
     <apn carrier="Jump Roam" mcc="204" mnc="04" apn="mobiledata" authtype="0" type="default,supl" mvno_type="spn" mvno_match_data="Jump"/>
     <apn carrier="Telenor" mcc="242" mnc="01" apn="telenor" type="default,supl" mvno_type="spn" mvno_match_data="TELENOR"/>
@@ -820,8 +814,8 @@
     <apn carrier="PLAY MMS" mcc="260" mnc="06" apn="mms" mmsc="http://mmsc.play.pl/mms/wapenc" authtype="3" type="mms" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
     <apn carrier="P4 IMS" mcc="260" mnc="06" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false"/>
     <apn carrier="xcap" mcc="260" mnc="06" apn="xcap" type="xcap" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false"/>
-    <apn carrier="Vodafone Net2" mcc="268" mnc="01" apn="net2.vodafone.pt" mmsproxy="iproxy.vodafone.pt" mmsport="80" mmsc="http://mms.vodafone.pt/servlets/mms" user="vodafone" password="vodafone" authtype="0" type="default,mms,supl" protocol="IPV4V6" read_only="true" user_editable="false"/>
-    <apn carrier="Vodafone Net2" mcc="268" mnc="89" apn="net2.vodafone.pt" mmsproxy="iproxy.vodafone.pt" mmsport="80" mmsc="http://mms.vodafone.pt/servlets/mms" user="vodafone" password="vodafone" authtype="0" type="default,mms,supl" protocol="IPV4V6" read_only="true" user_editable="false"/>
+    <apn carrier="Vodafone Net2" mcc="268" mnc="01" apn="net2.vodafone.pt" mmsproxy="iproxy.vodafone.pt" mmsport="80" mmsc="http://mms.vodafone.pt/servlets/mms" user="vodafone" password="vodafone" authtype="0" type="default,mms,supl" protocol="IPV4V6"/>
+    <apn carrier="Vodafone Net2" mcc="268" mnc="89" apn="net2.vodafone.pt" mmsproxy="iproxy.vodafone.pt" mmsport="80" mmsc="http://mms.vodafone.pt/servlets/mms" user="vodafone" password="vodafone" authtype="0" type="default,mms,supl" protocol="IPV4V6"/>
     <apn carrier="Vodafone Internet" mcc="268" mnc="01" apn="internet.vodafone.pt" authtype="1" type="dun" protocol="IPV4V6"/>
     <apn carrier="IMS" mcc="268" mnc="01" apn="ims" authtype="0" type="ims" user_visible="false"/>
     <apn carrier="IMS" mcc="268" mnc="89" apn="ims" authtype="0" type="ims" user_visible="false"/>
@@ -842,9 +836,10 @@
     <apn carrier="Orange Internet" mcc="226" mnc="10" apn="net" type="default,supl"/>
     <apn carrier="Orange MMS" mcc="226" mnc="10" apn="mms" mmsproxy="062.217.247.252" mmsport="8799" mmsc="http://wap.mms.orange.ro:8002" user="mms" password="mms" authtype="3" type="mms"/>
     <apn carrier="IMS" mcc="226" mnc="10" apn="ims" type="ims" protocol="IPV6" user_visible="false"/>
+    <apn carrier="VoWifi Emergency call" mcc="226" mnc="10" apn="sos" type="sos" protocol="IPV6" user_visible="false" bearer_bitmask="18" network_type_bitmask="18"/>
     <apn carrier="Telenor Internet" mcc="220" mnc="01" apn="internet" user="telenor" password="gprs" type="default"/>
     <apn carrier="Telenor MMS" mcc="220" mnc="01" apn="mms" mmsproxy="217.065.192.033" mmsport="8080" mmsc="http://mms.telenor.rs/servlets/mms" type="mms"/>
-    <apn carrier="mts wap" mcc="220" mnc="03" apn="gprswap" user="mts" password="064" authtype="1" type="default,supl"/>
+    <apn carrier="mts internet" mcc="220" mnc="03" apn="gprsinternet" user="mts" password="064" type="default,supl"/>
     <apn carrier="mts mms" mcc="220" mnc="03" apn="mms" mmsproxy="172.017.085.131" mmsport="8080" mmsc="http://mms.mts064.telekom.rs/mms/wapenc" user="mts" password="064" type="mms"/>
     <apn carrier="Vip GPRS" mcc="220" mnc="05" apn="vipmobile" user="vipmobile" password="vipmobile" type="default,supl"/>
     <apn carrier="Vip MMS" mcc="220" mnc="05" apn="vipmobile.mms" mmsc="http://mms.vipmobile.rs" user="vipmobile" password="vipmobile" type="mms"/>
@@ -860,19 +855,18 @@
     <apn carrier="Orange World" mcc="231" mnc="01" apn="orangewap" proxy="213.151.208.156" port="8799" user="wap" password="wap" authtype="3" type="default,supl" user_visible="true"/>
     <apn carrier="SWAN Internet" mcc="231" mnc="03" apn="internet" authtype="1" type="default,supl"/>
     <apn carrier="IMS" mcc="231" mnc="03" apn="ims" type="ims" protocol="IP"/>
-    <apn carrier="xcap" mcc="231" mnc="03" apn="xcap" type="xcap"/>
     <apn carrier="Internet móvil" mcc="214" mnc="01" apn="airtelwap.es" user="wap@wap" password="wap125" authtype="1" type="default,supl"/>
     <apn carrier="INTERNET" mcc="214" mnc="01" apn="airtelnet.es" user="vodafone" password="vodafone" authtype="1" type="dun"/>
     <apn carrier="MMS" mcc="214" mnc="01" apn="mms.vodafone.net" mmsproxy="212.73.32.10" mmsport="80" mmsc="http://mmsc.vodafone.es/servlets/mms" user="wap@wap" password="wap125" authtype="1" type="mms"/>
-    <apn carrier="IMS" mcc="214" mnc="01" apn="ims" authtype="0" type="ims" user_visible="true" read_only="true" user_editable="false"/>
-    <apn carrier="ut.es" mcc="214" mnc="01" apn="ut.es" authtype="0" type="xcap" user_visible="true"/>
+    <apn carrier="IMS" mcc="214" mnc="01" apn="ims" authtype="0" type="ims" user_visible="false"/>
+    <apn carrier="ut.es" mcc="214" mnc="01" apn="ut.es" authtype="0" type="xcap" user_visible="false"/>
     <apn carrier="Internet móvil" mcc="214" mnc="01" apn="airtelwap.es" user="wap@wap" password="wap125" authtype="1" type="default,supl" mvno_type="spn" mvno_match_data="vodafone ES"/>
     <apn carrier="INTERNET" mcc="214" mnc="01" apn="airtelnet.es" user="vodafone" password="vodafone" authtype="1" type="dun" mvno_type="spn" mvno_match_data="vodafone ES"/>
     <apn carrier="MMS" mcc="214" mnc="01" apn="mms.vodafone.net" mmsproxy="212.73.32.10" mmsport="80" mmsc="http://mmsc.vodafone.es/servlets/mms" user="wap@wap" password="wap125" authtype="1" type="mms" mvno_type="spn" mvno_match_data="vodafone ES"/>
-    <apn carrier="Orange Internet Móvil" mcc="214" mnc="03" apn="orangeworld" user="orange" password="orange" authtype="1" type="default" read_only="true" user_editable="false"/>
-    <apn carrier="Orange MMS" mcc="214" mnc="03" apn="orangemms" mmsproxy="172.22.188.25" mmsport="8080" mmsc="http://mms.orange.es" user="orange" password="orange" authtype="1" type="mms" read_only="true" user_editable="false"/>
-    <apn carrier="Orange Internet PC" mcc="214" mnc="03" apn="internet" user="orange" password="orange" authtype="1" type="dun" read_only="true" user_editable="false"/>
-    <apn carrier="IMS" mcc="214" mnc="03" apn="ims" type="ims" protocol="IPV4V6" user_visible="false"/>
+    <apn carrier="Orange Internet Móvil" mcc="214" mnc="03" apn="orangeworld" user="orange" password="orange" authtype="1" type="default,supl" mvno_type="spn" mvno_match_data="Orange"/>
+    <apn carrier="Orange MMS" mcc="214" mnc="03" apn="orangemms" mmsproxy="172.22.188.25" mmsport="8080" mmsc="http://mms.orange.es" user="orange" password="orange" authtype="1" type="mms" mvno_type="spn" mvno_match_data="Orange"/>
+    <apn carrier="Orange Internet PC" mcc="214" mnc="03" apn="internet" user="orange" password="orange" authtype="1" type="dun" mvno_type="spn" mvno_match_data="Orange"/>
+    <apn carrier="IMS" mcc="214" mnc="03" apn="ims" type="ims" protocol="IPV4V6" mvno_type="spn" mvno_match_data="Orange" user_visible="false"/>
     <apn carrier="Internet" mcc="214" mnc="04" apn="internet" authtype="1" type="default,supl,dun" mvno_type="spn" mvno_match_data="Yoigo"/>
     <apn carrier="Internet" mcc="214" mnc="04" apn="internet" authtype="1" type="default,supl,dun" mvno_type="spn" mvno_match_data="MASMovil"/>
     <apn carrier="Internet" mcc="214" mnc="04" apn="internet" authtype="1" type="default,supl,dun" mvno_type="spn" mvno_match_data="pepephone"/>
@@ -882,16 +876,16 @@
     <apn carrier="mmsdatos" mcc="214" mnc="08" apn="euskaltelmms.euskaltel.mobi" mmsproxy="172.16.18.74" mmsport="8080" mmsc="http://mms.euskaltel.mobi" user="MMS" password="EUSKALTEL" authtype="1" type="mms" mvno_type="spn" mvno_match_data="EUSKALTEL"/>
     <apn carrier="Internet" mcc="214" mnc="03" apn="internet.euskaltel.mobi" user="CLIENTE" password="EUSKALTEL" authtype="1" type="default,supl,dun" mvno_type="spn" mvno_match_data="EUSKALTEL"/>
     <apn carrier="Internet" mcc="214" mnc="08" apn="internet.euskaltel.mobi" user="CLIENTE" password="EUSKALTEL" authtype="1" type="default,supl,dun" mvno_type="spn" mvno_match_data="EUSKALTEL"/>
-    <apn carrier="Simyo MMS" mcc="214" mnc="19" apn="orangemms" mmsproxy="172.22.188.25" mmsport="8080" mmsc="http://mms.orange.es" authtype="1" type="mms" mvno_type="spn" mvno_match_data="simyo"/>
-    <apn carrier="Simyo MMS" mcc="214" mnc="03" apn="orangemms" mmsproxy="172.22.188.25" mmsport="8080" mmsc="http://mms.orange.es" authtype="1" type="mms" mvno_type="spn" mvno_match_data="simyo"/>
-    <apn carrier="Simyo Internet" mcc="214" mnc="19" apn="orangeworld" type="default,supl,dun" mvno_type="spn" mvno_match_data="simyo"/>
-    <apn carrier="Simyo Internet" mcc="214" mnc="03" apn="orangeworld" type="default,supl,dun" mvno_type="spn" mvno_match_data="simyo"/>
+    <apn carrier="Simyo MMS" mcc="214" mnc="19" apn="mms-service.com" mmsproxy="172.22.188.25" mmsport="8080" mmsc="http://mms.orange.es" authtype="1" type="mms" mvno_type="spn" mvno_match_data="simyo"/>
+    <apn carrier="Simyo MMS" mcc="214" mnc="03" apn="mms-service.com" mmsproxy="172.22.188.25" mmsport="8080" mmsc="http://mms.orange.es" authtype="1" type="mms" mvno_type="spn" mvno_match_data="simyo"/>
+    <apn carrier="Simyo Internet" mcc="214" mnc="19" apn="gprs-service.com" type="default,supl,dun" mvno_type="spn" mvno_match_data="simyo"/>
+    <apn carrier="Simyo Internet" mcc="214" mnc="03" apn="gprs-service.com" type="default,supl,dun" mvno_type="spn" mvno_match_data="simyo"/>
     <apn carrier="ONO MMS" mcc="214" mnc="18" apn="mms.ono.com" mmsproxy="10.126.0.50" mmsport="8080" mmsc="http://mms.ono.com" authtype="1" type="mms" mvno_type="spn" mvno_match_data="ONO"/>
     <apn carrier="ONO Internet" mcc="214" mnc="18" apn="internet.ono.com" authtype="1" type="default,supl" mvno_type="spn" mvno_match_data="ONO"/>
-    <apn carrier="jazzmms" mcc="214" mnc="03" apn="jazzmms" mmsproxy="37.132.0.10" mmsport="8080" mmsc="http://jazztelmms.com/servlets/mms" authtype="1" type="mms" mvno_type="spn" mvno_match_data="JAZZTEL"/>
-    <apn carrier="jazzmms" mcc="214" mnc="21" apn="jazzmms" mmsproxy="37.132.0.10" mmsport="8080" mmsc="http://jazztelmms.com/servlets/mms" authtype="1" type="mms" mvno_type="spn" mvno_match_data="JAZZTEL"/>
-    <apn carrier="jazzinternet" mcc="214" mnc="03" apn="jazzinternet" type="default,supl,dun" mvno_type="spn" mvno_match_data="JAZZTEL"/>
-    <apn carrier="jazzinternet" mcc="214" mnc="21" apn="jazzinternet" type="default,supl,dun" mvno_type="spn" mvno_match_data="JAZZTEL"/>
+    <apn carrier="Jazztel MMS" mcc="214" mnc="03" apn="jazzmms" mmsproxy="37.132.0.10" mmsport="8080" mmsc="http://jazztelmms.com/servlets/mms" authtype="1" type="mms" mvno_type="spn" mvno_match_data="JAZZTEL"/>
+    <apn carrier="Jazztel MMS" mcc="214" mnc="21" apn="jazzmms" mmsproxy="37.132.0.10" mmsport="8080" mmsc="http://jazztelmms.com/servlets/mms" authtype="1" type="mms" mvno_type="spn" mvno_match_data="JAZZTEL"/>
+    <apn carrier="Jazztel Internet" mcc="214" mnc="03" apn="jazzinternet" type="default,supl,dun" mvno_type="spn" mvno_match_data="JAZZTEL"/>
+    <apn carrier="Jazztel Internet" mcc="214" mnc="21" apn="jazzinternet" type="default,supl,dun" mvno_type="spn" mvno_match_data="JAZZTEL"/>
     <apn carrier="teleCable mms" mcc="214" mnc="06" apn="mms.telecable.es" mmsproxy="212.89.0.84" mmsport="8080" mmsc="http://mms.telecable.es/mms/" user="telecable" password="telecable" authtype="1" type="mms" mvno_type="spn" mvno_match_data="telecable"/>
     <apn carrier="teleCable mms" mcc="214" mnc="16" apn="mms.telecable.es" mmsproxy="212.89.0.84" mmsport="8080" mmsc="http://mms.telecable.es/mms/" user="telecable" password="telecable" authtype="1" type="mms" mvno_type="spn" mvno_match_data="telecable"/>
     <apn carrier="teleCable mms" mcc="214" mnc="05" apn="mms.telecable.es" mmsproxy="212.89.0.84" mmsport="8080" mmsc="http://mms.telecable.es/mms/" user="telecable" password="telecable" authtype="1" type="mms" mvno_type="spn" mvno_match_data="telecable"/>
@@ -1062,7 +1056,7 @@
     <apn carrier="websi" mcc="293" mnc="40" apn="websi" authtype="1" type="default,supl" mvno_type="imsi" mvno_match_data="293400130"/>
     <apn carrier="mmssi" mcc="293" mnc="40" apn="mmssi" mmsproxy="80.95.224.47" mmsport="8080" mmsc="http://mms.hot.si" type="mms" mvno_type="imsi" mvno_match_data="293400130"/>
     <apn carrier="A1 Internet" mcc="293" mnc="40" apn="internet.simobil.si" user="simobil" password="internet" type="default,supl"/>
-    <apn carrier="A1 MMS" mcc="293" mnc="40" apn="mms.simobil.si" mmsproxy="80.95.224.46" mmsport="9201" mmsc="http://mmc" user="simobil" password="internet" type="mms" protocol="IP" roaming_protocol="IP"/>
+    <apn carrier="A1 MMS" mcc="293" mnc="40" apn="mms.simobil.si" mmsproxy="80.95.224.46" mmsport="9201" mmsc="http://mmsc" user="simobil" password="internet" type="mms" protocol="IP" roaming_protocol="IP"/>
     <apn carrier="Internet" mcc="293" mnc="70" apn="internet" type="default,supl"/>
     <apn carrier="MMS" mcc="293" mnc="70" apn="internet" mmsproxy="91.185.221.85" mmsport="8080" mmsc="http://mms.telemach.net:8002" type="mms"/>
     <apn carrier="T-2" mcc="293" mnc="64" apn="internet.t-2.net" mmsproxy="172.20.18.137" mmsport="8080" mmsc="http://www.mms.t-2.net:8002" type="default,supl,mms" protocol="IP"/>
@@ -1089,7 +1083,6 @@
     <apn carrier="Entel PE" mcc="716" mnc="17" apn="entel.pe" type="default,supl,dun" read_only="true" user_editable="false"/>
     <apn carrier="Entel IMS" mcc="716" mnc="17" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
     <apn carrier="Entel XCAP" mcc="716" mnc="17" apn="entel.pe" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false"/>
-    <apn carrier="Bitel Internet" mcc="716" mnc="15" apn="bitel.pe" type="default,supl" protocol="IPV4V6" roaming_protocol="IP"/>
     <apn carrier="Movistar Internet" mcc="732" mnc="123" apn="internet.movistar.com.co" user="movistar" password="movistar" authtype="1" type="default,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" read_only="true" user_editable="false"/>
     <apn carrier="Movistar Multimedia" mcc="732" mnc="123" apn="mms.movistar.com.co" mmsproxy="192.168.222.7" mmsport="9001" mmsc="http://mms.movistar.com.co" user="movistar" password="movistar" authtype="1" type="mms" protocol="IPV4V6" roaming_protocol="IPV4V6" read_only="true" user_editable="false"/>
     <apn carrier="IMS" mcc="732" mnc="123" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
@@ -1104,8 +1097,6 @@
     <apn carrier="TIGO Web" mcc="732" mnc="103" apn="web.colombiamovil.com.co" authtype="1" type="default,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="TIGO"/>
     <apn carrier="TIGO Multimedia" mcc="732" mnc="111" apn="mms.colombiamovil.com.co" mmsproxy="190.102.206.48" mmsport="8080" mmsc="http://mms.ola.com.co" user="mms-cm1900" password="mms-cm1900" authtype="1" type="mms" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="TIGO"/>
     <apn carrier="TIGO Multimedia" mcc="732" mnc="103" apn="mms.colombiamovil.com.co" mmsproxy="190.102.206.48" mmsport="8080" mmsc="http://mms.ola.com.co" user="mms-cm1900" password="mms-cm1900" authtype="1" type="mms" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="TIGO"/>
-    <apn carrier="IMS" mcc="732" mnc="111" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="IMS" mcc="732" mnc="103" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
     <apn carrier="Móvil Exito" mcc="732" mnc="111" apn="movilexito.net.co" authtype="1" type="default,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="Movil Exito"/>
     <apn carrier="UFF" mcc="732" mnc="103" apn="web.uffmovil.com" authtype="1" type="default,supl" protocol="IP" mvno_type="spn" mvno_match_data="Uff!"/>
     <apn carrier="ETB" mcc="732" mnc="187" apn="moviletb.net.co" user="etb" password="etb" type="default,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="spn" mvno_match_data="ETB 4G"/>
@@ -1119,11 +1110,6 @@
     <apn carrier="ENTEL MMS" mcc="736" mnc="02" apn="mms.movil.com.bo" mmsproxy="127.27.7.10" mmsport="8080" mmsc="http://mms.movil.com.bo/servlets/mms" type="mms"/>
     <apn carrier="ENTEL WAP" mcc="736" mnc="02" apn="wap.movil.com.bo" proxy="172.27.7.10" port="8080" type="default,supl"/>
     <apn carrier="IMS" mcc="736" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
-    <apn carrier="VIVA Internet" mcc="736" mnc="01" apn="internet.nuevatel.com" type="default,supl" protocol="IP"/>
-    <apn carrier="VIVA MMS" mcc="736" mnc="01" apn="mms.nuevatel.com" mmsproxy="192.168.101.4" mmsport="3128" mmsc="http://mmsgw.nuevatel.com:1981" type="mms"/>
-    <apn carrier="WEB TIGO" mcc="736" mnc="03" apn="internet.tigo.bo" type="default,supl" protocol="IP"/>
-    <apn carrier="MMS Tigo" mcc="736" mnc="03" apn="mms.tigo.bo" mmsproxy="172.25.100.8" mmsport="8888" mmsc="http://mms" authtype="1" type="mms"/>
-    <apn carrier="lte.cotas.bo" mcc="736" mnc="04" apn="lte.cotas.bo" type="default,supl,mms"/>
     <apn carrier="Internet" mcc="334" mnc="020" apn="internet.itelcel.com" user="webgprs" password="webgprs2002" authtype="1" type="default,supl,xcap" protocol="IPV4V6" roaming_protocol="IP"/>
     <apn carrier="Mensajes  Multimedia" mcc="334" mnc="020" apn="mms.itelcel.com" mmsproxy="148.233.151.240" mmsport="8080" mmsc="http://mms.itelcel.com/servlets/mms" user="mmsgprs" password="mmsgprs2003" authtype="1" type="mms" protocol="IPV4V6" roaming_protocol="IP"/>
     <apn carrier="ims" mcc="334" mnc="020" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
@@ -1140,19 +1126,18 @@
     <apn carrier="Modem" mcc="334" mnc="090" apn="modem.attmex.mx" type="dun" protocol="IPV4V6" roaming_protocol="IPV4V6" read_only="true" user_editable="false"/>
     <apn carrier="Location" mcc="334" mnc="090" apn="location.attmex.mx" type="supl" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false"/>
     <apn carrier="ims" mcc="334" mnc="050" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false"/>
-    <apn carrier="Movistar INTERNET" mcc="334" mnc="03" apn="internet.movistar.mx" user="movistar" password="movistar" authtype="1" type="default,supl" protocol="IPV4V6" read_only="true" user_editable="false"/>
-    <apn carrier="Movistar INTERNET" mcc="334" mnc="030" apn="internet.movistar.mx" user="movistar" password="movistar" authtype="1" type="default,supl" protocol="IPV4V6" read_only="true" user_editable="false"/>
-    <apn carrier="Movistar MMS" mcc="334" mnc="03" apn="mms.movistar.mx" mmsproxy="10.2.20.1" mmsport="80" mmsc="http://mms.movistar.mx" user="movistar" password="movistar" type="mms" protocol="IPV4V6" read_only="true" user_editable="false"/>
-    <apn carrier="Movistar MMS" mcc="334" mnc="030" apn="mms.movistar.mx" mmsproxy="10.2.20.1" mmsport="80" mmsc="http://mms.movistar.mx" user="movistar" password="movistar" type="mms" protocol="IPV4V6" read_only="true" user_editable="false"/>
-    <apn carrier="ims" mcc="334" mnc="03" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" read_only="true" user_editable="false"/>
-    <apn carrier="ims" mcc="334" mnc="030" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" read_only="true" user_editable="false"/>
-    <apn carrier="Internet" mcc="334" mnc="140" apn="internet.altan" type="default,supl" protocol="IP" read_only="1"/>
-    <apn carrier="MMS" mcc="334" mnc="140" apn="mms.altan" mmsport="8080" mmsc="http://10.172.10.10/mmsc/MMS" type="mms" protocol="IP" read_only="1"/>
-    <apn carrier="ims" mcc="334" mnc="140" apn="ims" type="ims" protocol="IPV4V6" read_only="true" user_editable="false"/>
+    <apn carrier="Movistar WAP" mcc="334" mnc="03" apn="wap.movistar.mx" proxy="10.2.20.1" port="80" user="movistar" password="movistar" authtype="1" type="default,supl"/>
+    <apn carrier="Movistar WAP" mcc="334" mnc="030" apn="wap.movistar.mx" proxy="10.2.20.1" port="80" user="movistar" password="movistar" authtype="1" type="default,supl"/>
+    <apn carrier="Movistar WAP" mcc="334" mnc="30" apn="wap.movistar.mx" proxy="10.2.20.1" port="80" user="movistar" password="movistar" authtype="1" type="default,supl"/>
+    <apn carrier="Movistar INTERNET" mcc="334" mnc="03" apn="internet.movistar.mx" user="movistar" password="movistar" authtype="1" type="default,supl"/>
+    <apn carrier="Movistar INTERNET" mcc="334" mnc="030" apn="internet.movistar.mx" user="movistar" password="movistar" authtype="1" type="default,supl"/>
+    <apn carrier="Movistar INTERNET" mcc="334" mnc="30" apn="internet.movistar.mx" user="movistar" password="movistar" authtype="1" type="default,supl"/>
+    <apn carrier="Movistar MMS" mcc="334" mnc="03" apn="mms.movistar.mx" mmsproxy="10.2.20.1" mmsport="80" mmsc="http://mms.movistar.mx" user="movistar" password="movistar" authtype="1" type="mms"/>
+    <apn carrier="Movistar MMS" mcc="334" mnc="030" apn="mms.movistar.mx" mmsproxy="10.2.20.1" mmsport="80" mmsc="http://mms.movistar.mx" user="movistar" password="movistar" authtype="1" type="mms"/>
+    <apn carrier="Movistar MMS" mcc="334" mnc="30" apn="mms.movistar.mx" mmsproxy="10.2.20.1" mmsport="80" mmsc="http://mms.movistar.mx" user="movistar" password="movistar" authtype="1" type="mms"/>
     <apn carrier="Internet Movil Claro" mcc="370" mnc="02" apn="internet.ideasclaro.com.do" authtype="1" type="default,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" read_only="true" user_editable="false"/>
     <apn carrier="MMS" mcc="370" mnc="02" apn="mms.ideasclaro.com.do" mmsproxy="190.80.147.8" mmsport="8080" mmsc="http://mms.ideasclaro.com.do/mms/wapenc" authtype="1" type="mms" protocol="IPV4V6" roaming_protocol="IPV4V6" read_only="true" user_editable="false"/>
     <apn carrier="IMS" mcc="370" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="Altice" mcc="370" mnc="01" apn="Altice" authtype="1" type="default,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" read_only="true" user_editable="false"/>
     <apn carrier="Orange Net" mcc="370" mnc="01" apn="orangenet.com.do" user="orange" password="orange" type="default,supl"/>
     <apn carrier="Orange Internet" mcc="370" mnc="01" apn="orangeinternet" type="default,supl"/>
     <apn carrier="movistar INTERNET" mcc="710" mnc="30" apn="internet.movistar.ni" user="movistarni" password="movistarni" type="default,supl"/>
@@ -1171,15 +1156,14 @@
     <apn carrier="Digicel Web" mcc="338" mnc="050" apn="web.digiceljamaica.com" type="default,supl" mvno_type="imsi" mvno_match_data="3380500xxxxxxxx"/>
     <apn carrier="Digicel LTE" mcc="338" mnc="05" apn="web.digiceljamaica.com" type="default,supl" mvno_type="imsi" mvno_match_data="3380500xxxxxxxx"/>
     <apn carrier="Digicel LTE" mcc="338" mnc="050" apn="web.digiceljamaica.com" type="default,supl" mvno_type="imsi" mvno_match_data="3380500xxxxxxxx"/>
-    <apn carrier="Movistar INTERNET" mcc="730" mnc="02" apn="wap.tmovil.cl" user="wap" password="wap" type="default,xcap,supl" read_only="true" user_editable="false"/>
+    <apn carrier="Movistar INTERNET" mcc="730" mnc="02" apn="wap.tmovil.cl" user="wap" password="wap" type="default,supl" read_only="true" user_editable="false"/>
     <apn carrier="IMS" mcc="730" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="wap.tmovil.cl" mcc="730" mnc="02" apn="wap.tmovil.cl" type="xcap" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
     <apn carrier="Internet Movil" mcc="730" mnc="01" apn="bam.entelpcs.cl" user="entelpcs" password="entelpcs" authtype="1" type="default,supl" read_only="true" user_editable="false"/>
     <apn carrier="IMS" mcc="730" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="XCAP" mcc="730" mnc="01" apn="hos" type="xcap" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
     <apn carrier="BAM Claro" mcc="730" mnc="03" apn="bam.clarochile.cl" user="clarochile" password="clarochile" authtype="2" type="default,supl" read_only="true" user_editable="false"/>
     <apn carrier="MMS Claro" mcc="730" mnc="03" apn="mms.clarochile.cl" mmsproxy="172.23.200.200" mmsport="8080" mmsc="http://mms.clarochile.cl" user="clarochile" password="clarochile" type="mms" read_only="true" user_editable="false"/>
     <apn carrier="IMS" mcc="730" mnc="03" apn="ims" type="ims" protocol="IP" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
-    <apn carrier="Claro Chile" mcc="730" mnc="03" apn="bam.clarochile.cl" type="xcap" protocol="IPV4V6" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false"/>
     <apn carrier="Internet WOM" mcc="730" mnc="09" apn="internet" type="default,supl" read_only="true" user_editable="false"/>
     <apn carrier="IMS" mcc="730" mnc="09" apn="ims" type="ims" protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
     <apn carrier="Internet VTR" mcc="730" mnc="08" apn="movil.vtr.com" user="vtrmovil" password="vtrmovil" type="default,supl" protocol="IP" roaming_protocol="IP" read_only="true" user_editable="false"/>
@@ -1202,9 +1186,9 @@
     <apn carrier="TIM CONNECT" mcc="724" mnc="02" apn="timbrasil.br" mmsproxy="189.40.191.96" mmsport="8080" mmsc="http://mms.tim.br/" user="tim" password="tim" authtype="1" type="default,xcap,supl,mms" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
     <apn carrier="TIM CONNECT" mcc="724" mnc="03" apn="timbrasil.br" mmsproxy="189.40.191.96" mmsport="8080" mmsc="http://mms.tim.br/" user="tim" password="tim" authtype="1" type="default,xcap,supl,mms" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
     <apn carrier="TIM CONNECT" mcc="724" mnc="04" apn="timbrasil.br" mmsproxy="189.40.191.96" mmsport="8080" mmsc="http://mms.tim.br/" user="tim" password="tim" authtype="1" type="default,xcap,supl,mms" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
-    <apn carrier="TIM IMS" mcc="724" mnc="02" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="true" read_only="false"/>
-    <apn carrier="TIM IMS" mcc="724" mnc="03" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="true" read_only="false"/>
-    <apn carrier="TIM IMS" mcc="724" mnc="04" apn="ims" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="true" read_only="false"/>
+    <apn carrier="TIM IMS" mcc="724" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
+    <apn carrier="TIM IMS" mcc="724" mnc="03" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
+    <apn carrier="TIM IMS" mcc="724" mnc="04" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
     <apn carrier="VIVO WAP" mcc="724" mnc="06" apn="wap.vivo.com.br" proxy="200.142.130.104" port="80" user="vivo" password="vivo" authtype="1" type="default,supl"/>
     <apn carrier="VIVO WAP" mcc="724" mnc="10" apn="wap.vivo.com.br" proxy="200.142.130.104" port="80" user="vivo" password="vivo" authtype="1" type="default,supl"/>
     <apn carrier="VIVO WAP" mcc="724" mnc="11" apn="wap.vivo.com.br" proxy="200.142.130.104" port="80" user="vivo" password="vivo" authtype="1" type="default,supl"/>
@@ -1285,9 +1269,9 @@
     <apn carrier="Internet Claro Honduras" mcc="708" mnc="001" apn="internet.ideasclaro" type="default,supl"/>
     <apn carrier="Wap Claro Honduras" mcc="708" mnc="001" apn="wap.ideasclaro" proxy="10.6.32.2" port="8080" type="default,supl"/>
     <apn carrier="MMS Claro Honduras" mcc="708" mnc="001" apn="mms.ideasclaro" mmsproxy="10.6.32.2" mmsport="8080" mmsc="http://10.6.32.27/servlets/mms" type="mms"/>
-    <apn carrier="INTERNET TIGO" mcc="708" mnc="02" apn="internet.tigo.hn" authtype="1" type="default,supl" protocol="IP" read_only="true" user_editable="false"/>
-    <apn carrier="MMS TIGO HN" mcc="708" mnc="02" apn="mms.tigo.hn" mmsproxy="010.016.017.012" mmsport="8888" mmsc="http://mms" type="mms" read_only="true" user_editable="false"/>
-    <apn carrier="WAP TIGO HN" mcc="708" mnc="02" apn="wap.tigo.hn" proxy="010.016.017.020" port="8888" mmsc="http://wap.tigo.com.hn" type="default,supl" read_only="true" user_editable="false"/>
+    <apn carrier="INTERNET TIGO" mcc="708" mnc="02" apn="internet.tigo.hn" mmsc="http://www.tigo.com.hn" authtype="1" type="default,supl" protocol="IP" read_only="true" user_editable="false"/>
+    <apn carrier="MMS TIGO HN" mcc="708" mnc="02" apn="mms.tigo.hn" port="8888" mmsproxy="010.016.017.012" mmsc="http://mms" type="mms" read_only="true" user_editable="false"/>
+    <apn carrier="WAP TIGO HN" mcc="708" mnc="02" apn="wap.tigo.hn" port="8888" mmsproxy="010.016.017.020" mmsc="http://wap.tigo.com.hn" read_only="true" user_editable="false"/>
     <apn carrier="movistar MMS" mcc="714" mnc="02" apn="mms.movistar.pa" mmsproxy="10.12.21.1" mmsport="80" mmsc="http://mms.movistar.pa" user="movistarpamms" password="movistarpa" type="mms"/>
     <apn carrier="movistar MMS" mcc="714" mnc="020" apn="mms.movistar.pa" mmsproxy="10.12.21.1" mmsport="80" mmsc="http://mms.movistar.pa" user="movistarpamms" password="movistarpa" type="mms"/>
     <apn carrier="movistar INTERNET" mcc="714" mnc="02" apn="internet.movistar.pa" user="movistarpa" password="movistarpa" type="default,supl"/>
@@ -1302,7 +1286,7 @@
     <apn carrier="IMS" mcc="714" mnc="01" apn="ims" type="ims" user_visible="false"/>
     <apn carrier="WAP" mcc="714" mnc="01" apn="apn01.cwpanama.com.pa" type="default,supl"/>
     <apn carrier="MMS" mcc="714" mnc="01" apn="apn02.cwpanama.com.pa" mmsproxy="172.25.3.5" mmsport="8080" mmsc="http://mms.zonamovil.com.pa" type="mms"/>
-    <apn carrier="Internet" mcc="364" mnc="49" apn="pda.newcomobile.com" type="default,supl" protocol="IPV4V6" read_only="true" user_editable="false"/>
+    <apn carrier="Internet" mcc="364" mnc="49" apn="pda.newcomobile.com" type="default,supl" protocol="IPV4V6"/>
     <apn carrier="FLOW Prepaid Internet" mcc="346" mnc="140" apn="ppinternet" type="default,supl"/>
     <apn carrier="FLOW Postpaid Internet" mcc="346" mnc="140" apn="internet" type="default,supl"/>
     <apn carrier="FLOW Prepaid MMS" mcc="346" mnc="140" apn="ppmms" mmsproxy="10.20.5.34" mmsport="8799" mmsc="http://mmsc" type="mms"/>
@@ -1368,10 +1352,10 @@
     <apn carrier="Mobily Mobile Internet Postpaid" mcc="420" mnc="03" apn="web1" type="default,supl"/>
     <apn carrier="Mobily MMS Prepaid" mcc="420" mnc="03" apn="mms2" mmsproxy="10.3.2.133" mmsport="8080" mmsc="http://10.3.3.133:9090/was" type="mms"/>
     <apn carrier="Mobily MMS Postpaid" mcc="420" mnc="03" apn="mms1" mmsproxy="10.3.2.133" mmsport="8080" mmsc="http://10.3.3.133:9090/was" type="mms"/>
-    <apn carrier="STC Internet" mcc="420" mnc="01" apn="Jawalnet.com.sa" type="default,supl"/>
-    <apn carrier="STC mms" mcc="420" mnc="01" apn="mms.net.sa" mmsproxy="10.1.1.1" mmsport="8080" mmsc="http://mms.net.sa:8002" type="mms"/>
-    <apn carrier="Zain Internet" mcc="420" mnc="04" apn="zain" type="default,supl"/>
-    <apn carrier="Zain MMS" mcc="420" mnc="04" apn="zainmms" mmsproxy="10.122.200.10" mmsport="8080" mmsc="http://10.122.200.12:8002/" type="mms"/>
+    <apn carrier="STC(Jawal Net)" mcc="420" mnc="01" apn="Jawalnet.com.sa" type="default,supl"/>
+    <apn carrier="STC(MMS)" mcc="420" mnc="01" apn="mms.net.sa" mmsproxy="10.1.1.1" mmsport="8080" mmsc="http://mms.net.sa:8002" type="mms"/>
+    <apn carrier="Zain Saudi Arabia Internet" mcc="420" mnc="04" apn="zain" type="default,supl"/>
+    <apn carrier="Zain Saudi Arabia MMS" mcc="420" mnc="04" apn="zain" mmsproxy="10.122.200.10" mmsport="8080" mmsc="http://10.122.200.12:8002" type="mms"/>
     <apn carrier="Vodafone MMS" mcc="602" mnc="02" apn="mms.vodafone.com.eg" mmsproxy="163.121.178.2" mmsport="8080" mmsc="http://mms.vodafone.com.eg/servlets/mms" user="mms" password="mms" type="mms"/>
     <apn carrier="Vodafone Internet" mcc="602" mnc="02" apn="internet.vodafone.net" user="internet" password="internet" type="default,supl,dun"/>
     <apn carrier="Vodafone live!" mcc="602" mnc="02" apn="wap.Vodafone.com.eg" proxy="163.121.178.2" port="8080" user="wap" password="wap" type="default,supl"/>
@@ -1381,10 +1365,10 @@
     <apn carrier="Etisalat MMS" mcc="602" mnc="03" apn="etisalat" mmsproxy="10.71.130.29" mmsport="8080" mmsc="http://10.71.131.7:38090" type="mms"/>
     <apn carrier="IMS" mcc="602" mnc="03" apn="ims" type="ims" protocol="IPV4V6" user_visible="false"/>
     <apn carrier="DU internet" mcc="424" mnc="03" apn="du" type="default,supl"/>
-    <apn carrier="DU MMS" mcc="424" mnc="03" apn="du" mmsproxy="10.164.208.4" mmsport="8002" mmsc="http://mms.du.ae:8002" authtype="1" type="mms"/>
+    <apn carrier="DU MMS" mcc="424" mnc="03" apn="du" mmsproxy="10.19.18.4" mmsport="8080" mmsc="http://mms.du.ae:8002" type="mms"/>
     <apn carrier="DU WAP" mcc="424" mnc="03" apn="du" proxy="10.19.18.4" port="8080" type="default,supl"/>
     <apn carrier="DU ims" mcc="424" mnc="03" apn="ims" type="ims" protocol="IP" user_visible="false"/>
-    <apn carrier="Etisalat internet" mcc="424" mnc="02" apn="etisalat.ae" type="default,supl" protocol="IPV4V6"/>
+    <apn carrier="Etisalat internet" mcc="424" mnc="02" apn="etisalat.ae" type="default,supl"/>
     <apn carrier="Etisalat MMS" mcc="424" mnc="02" apn="etisalat" mmsproxy="10.12.0.32" mmsport="8080" mmsc="http://mms/servlets/mms" type="mms"/>
     <apn carrier="Etisalat ims" mcc="424" mnc="02" apn="ims" type="ims" protocol="IP" user_visible="false"/>
     <apn carrier="Etisalat XCAP" mcc="424" mnc="02" apn="ut" type="xcap" protocol="IP" user_visible="false"/>
@@ -1449,7 +1433,6 @@
     <apn carrier="Airtel internet" mcc="639" mnc="03" apn="internet" authtype="1" type="default,supl"/>
     <apn carrier="Airtel WAP" mcc="639" mnc="03" apn="wap" proxy="172.30.9.8" port="8080" type="default,supl"/>
     <apn carrier="Airtel MMS" mcc="639" mnc="03" apn="mms" mmsproxy="172.30.9.8" mmsport="8080" mmsc="http://mms.ke.airtel.com:8002" type="mms"/>
-    <apn carrier="IMS" mcc="639" mnc="03" apn="ims" type="ims" protocol="IP" user_visible="false"/>
     <apn carrier="Safaricom Live" mcc="639" mnc="02" apn="safaricom" proxy="172.022.002.038" port="8080" authtype="1" type="default,supl"/>
     <apn carrier="Safaricom MMS" mcc="639" mnc="02" apn="safaricom" mmsproxy="172.022.002.038" mmsport="8080" mmsc="http://mms.gprs.safaricom.com" user="saf" password="data" type="mms"/>
     <apn carrier="Orange Internet" mcc="639" mnc="07" apn="bew.orange.co.ke" type="default,supl"/>
@@ -1506,8 +1489,8 @@
     <apn carrier="Tunisia Telecom MMS" mcc="605" mnc="02" apn="mms.tn" mmsproxy="192.168.0.2" mmsport="8080" mmsc="http://192.168.0.3:19090/was" type="mms"/>
     <apn carrier="Tunisia Telecom Internet" mcc="605" mnc="02" apn="internet.tn" type="default,supl"/>
     <apn carrier="Tunisia Telecom WAP" mcc="605" mnc="02" apn="wap.tn" proxy="192.168.0.2" port="8080" user="wap@tt1" password="wap" type="default,supl"/>
-    <apn carrier="Ooredoo TN MMS" mcc="605" mnc="03" apn="mms.ooredoo.tn" mmsproxy="10.3.2.100" mmsport="80" mmsc="http://mmsc.ooredoo.tn" type="mms"/>
-    <apn carrier="Ooredoo TN internet" mcc="605" mnc="03" apn="internet.ooredoo.tn" type="default,supl"/>
+    <apn carrier="Tunisiana MMS" mcc="605" mnc="03" apn="mms.tunisiana.com" mmsproxy="10.3.2.100" mmsport="9201" mmsc="http://mmsc.tunisiana.com" user="mms" password="mms" authtype="1" type="mms"/>
+    <apn carrier="Tunisiana Internet" mcc="605" mnc="03" apn="internet.tunisiana.com" proxy="10.3.2.99" port="8080" user="internet" password="internet" authtype="1" type="default,supl"/>
     <apn carrier="Orange Internet" mcc="416" mnc="77" apn="net.orange.jo" user="net" password="net" type="default,supl"/>
     <apn carrier="Orange MMS" mcc="416" mnc="77" apn="mms.orange.jo" mmsproxy="172.16.1.2" mmsport="8080" mmsc="http://172.16.1.96/servlets/mms" user="mmc" password="mmc" authtype="1" type="mms"/>
     <apn carrier="Orange WAP" mcc="416" mnc="77" apn="wap.orange.jo" proxy="172.16.1.2" port="8080" user="wap" password="wap" authtype="1" type="default,supl"/>
@@ -1523,13 +1506,19 @@
     <apn carrier="GAB TELECEL" mcc="628" mnc="02" apn="MOOV" user="MOOV" type="default,supl"/>
     <apn carrier="BINTEL" mcc="628" mnc="04" apn="AZUR" type="default,supl"/>
     <apn carrier="9mobile" mcc="621" mnc="60" apn="9mobile" authtype="1" type="default,supl"/>
-    <apn carrier="Glo High Speed Internet" mcc="621" mnc="50" apn="gloflat" user="flat" password="flat" type="default,supl"/>
-    <apn carrier="Airtel Mobile Internet" mcc="621" mnc="20" apn="internet.ng.airtel.com" user="internet" password="internet" type="default,supl"/>
+    <apn carrier="Glo NG" mcc="621" mnc="50" apn="gloflat" user="flat" password="flat" authtype="3" type="default,supl"/>
+    <apn carrier="Glo Wap" mcc="621" mnc="50" apn="glogwap" proxy="10.100.98.22" port="3130" type="default,supl"/>
+    <apn carrier="Glo MMS" mcc="621" mnc="50" apn="glomms" mmsproxy="10.100.82.4" mmsport="3130" mmsc="http://mms.gloworld.com/mmsc" type="mms"/>
+    <apn carrier="Airtel Internet" mcc="621" mnc="20" apn="internet.ng.airtel.com" user="internet" password="internet" type="default,supl"/>
+    <apn carrier="Airtel WAP" mcc="621" mnc="20" apn="wap.ng.airtel.com" proxy="192.168.175.184" user="wap" password="wap" authtype="1" type="default,supl"/>
+    <apn carrier="Airtel MMS" mcc="621" mnc="20" apn="mms.ng.airtel.com" mmsproxy="192.168.175.184" mmsport="8080" mmsc="http://10.210.3.239:9800/mm1" user="mms" password="mms" authtype="1" type="mms"/>
     <apn carrier="Visafone Internet" mcc="621" mnc="25" apn="#777" user="MDN@viafone.com.ng" password="MDN" type="default,supl"/>
     <apn carrier="Airtel Wap" mcc="621" mnc="25" apn="visa wap" proxy="192.168.165.201" port="8080" user="wap@wap.com" password="wap" type="default,supl"/>
     <apn carrier="Starcomms Internet" mcc="621" mnc="01" apn="#777" user="MDN@starcomms.com" password="MDN" type="default,supl"/>
     <apn carrier="Starcomms Internet" mcc="621" mnc="01" apn="#777" proxy="192.168.165.201" port="8080" user="wap@wap.com" password="wap" type="default,supl"/>
-    <apn carrier="MTN GPRS" mcc="621" mnc="30" apn="web.gprs.mtnnigeria.net" user="web" password="web" type="default,supl"/>
+    <apn carrier="MTN WEB" mcc="621" mnc="30" apn="web.gprs.mtnnigeria.net" type="default,supl"/>
+    <apn carrier="MTN WAP" mcc="621" mnc="30" apn="web.gprs.mtnnigeria.net" proxy="10.197.212.2" port="9201" user="web" password="web" type="default,supl"/>
+    <apn carrier="MTN MMS" mcc="621" mnc="30" apn="web.gprs.mtnnigeria.net" mmsproxy="10.197.212.2" mmsport="8080" mmsc="http://10.199.212.8/servlets/mms" user="web" password="web" authtype="1" type="mms"/>
     <apn carrier="Airtel Congo S.A" mcc="629" mnc="01" apn="internet" type="default,supl"/>
     <apn carrier="Airtel Wap" mcc="629" mnc="01" apn="wap.cg.zain.com" proxy="10.200.4.1" port="8080" authtype="1" type="default,supl"/>
     <apn carrier="Airtel MMS" mcc="629" mnc="01" apn="mms.cg.zain.com" mmsproxy="10.200.4.1" mmsport="8080" mmsc="http://10.200.4.66/servlets/mms" authtype="1" type="mms"/>
@@ -1549,11 +1538,16 @@
     <apn carrier="Orange CM MMS" mcc="624" mnc="02" apn="orangecmgprs" mmsproxy="192.168.122.101" mmsport="8080" mmsc="http://mms.orange.cm" user="orange" password="orange" authtype="3" type="mms"/>
     <apn carrier="NEXTTEL" mcc="624" mnc="04" apn="e-connect" type="default,supl"/>
     <apn carrier="MTN" mcc="624" mnc="01" apn="INTERNET" user="guest" password="guest" type="default,supl"/>
+    <apn carrier="Orange World" mcc="340" mnc="01" apn="orangeweb" user="orange" password="orange" authtype="3" type="default,supl"/>
+    <apn carrier="Orange MMS" mcc="340" mnc="01" apn="orangewap" mmsproxy="10.0.0.10" mmsport="8082" mmsc="http://193.251.160.246/servlets/mms" user="orange" password="orange" authtype="3" type="mms"/>
     <apn carrier="Orange RCA WAP" mcc="623" mnc="03" apn="orangecawap" proxy="192.168.235.68" port="80" type="default,supl"/>
     <apn carrier="internet" mcc="611" mnc="01" apn="internetogn" user="orange" password="orange" authtype="3" type="default,supl"/>
     <apn carrier="Wap" mcc="611" mnc="01" apn="wapogn" user="orange" password="orange" authtype="3" type="default,supl"/>
     <apn carrier="Orange Wap" mcc="627" mnc="01" apn="orangeworld" proxy="192.168.17.2" port="8080" user="wap" password="wap" authtype="3" type="default,supl"/>
     <apn carrier="Orange MMS" mcc="627" mnc="01" apn="orangemms" mmsproxy="192.168.17.2" mmsport="8080" mmsc="http://192.168.17.34/servlets/mms" user="mms" password="mms" authtype="3" type="mms"/>
+    <apn carrier="Orange World" mcc="647" mnc="00" apn="orangerun" proxy="192.168.010.100" port="8080" user="orange" password="orange" authtype="3" type="default,supl"/>
+    <apn carrier="Orange Entreprise" mcc="647" mnc="00" apn="orangerun.entreprise" proxy="192.168.010.100" port="8080" user="orange" password="orange" authtype="3" type="default,supl"/>
+    <apn carrier="Orange MMS" mcc="647" mnc="00" apn="orangerun.acte" mmsproxy="192.168.010.200" mmsport="8080" mmsc="http://mms.orange.re/" user="orange" password="orange" authtype="3" type="mms"/>
     <apn carrier="Orange World" mcc="646" mnc="02" apn="orangeworld" proxy="10.150.0.115" port="8080" user="world" password="orange" authtype="3" type="default,supl"/>
     <apn carrier="Orange MMS" mcc="646" mnc="02" apn="orangemms" mmsproxy="10.150.0.115" mmsport="8080" mmsc="http://10.152.10.70:38090" user="mms" password="orange" authtype="3" type="mms"/>
     <apn carrier="Orange Wap" mcc="610" mnc="02" apn="wap" proxy="10.109.4.35" port="8080" user="wap" password="wap" authtype="3" type="default,supl"/>
@@ -1576,9 +1570,6 @@
     <apn carrier="Movitel" mcc="643" mnc="03" apn="Movitel" type="default,supl"/>
     <apn carrier="VM Internet" mcc="643" mnc="04" apn="internet" authtype="1" type="default,supl"/>
     <apn carrier="VM MMS" mcc="643" mnc="04" apn="mms" mmsc="http://mms.vm.co.mz" authtype="1" type="mms"/>
-    <apn carrier="VoLTE in general" mcc="643" mnc="04" apn="Ims" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false"/>
-    <apn carrier="VoLTE Test" mcc="643" mnc="04" apn="internet-test" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false"/>
-    <apn carrier="VoLTE Test  SOS (Emergency)" mcc="643" mnc="04" apn="Flexi-Internet" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false"/>
     <apn carrier="Vodacom Internet" mcc="651" mnc="01" apn="internet" type="default,supl"/>
     <apn carrier="Vodacom MMS" mcc="651" mnc="01" apn="mms" mmsproxy="10.113.63.12" mmsport="8080" mmsc="http://mmsc.vodacom4me.co.za" type="mms"/>
     <apn carrier="ECONET ZW" mcc="648" mnc="04" apn="econet.net" type="default,supl"/>
@@ -1633,6 +1624,7 @@
     <apn carrier="SmarTone" mcc="454" mnc="06" apn="SmarTone" mmsproxy="10.9.9.9" mmsport="8080" mmsc="http://mms.smartone.com/server" authtype="3" type="default,mms,supl"/>
     <apn carrier="SmarTone" mcc="454" mnc="15" apn="SmarTone" mmsproxy="10.9.9.9" mmsport="8080" mmsc="http://mms.smartone.com/server" authtype="3" type="default,mms,supl"/>
     <apn carrier="SmarTone" mcc="454" mnc="17" apn="SmarTone" mmsproxy="10.9.9.9" mmsport="8080" mmsc="http://mms.smartone.com/server" authtype="3" type="default,mms,supl"/>
+    <apn carrier="Unicom" mcc="454" mnc="07" apn="3gnet" type="default,supl"/>
     <apn carrier="CTExcel" mcc="454" mnc="31" apn="CTExcel" type="default,supl" mvno_type="iccid" mvno_match_data="8985231"/>
     <apn carrier="CTExcel" mcc="454" mnc="00" apn="CTExcel" type="default,supl" mvno_type="iccid" mvno_match_data="8985231"/>
     <apn carrier="CTExcel" mcc="460" mnc="03" apn="CTExcel" type="default,supl" mvno_type="iccid" mvno_match_data="8985231" read_only="true" user_editable="false"/>
@@ -1669,8 +1661,6 @@
     <apn carrier="Digi MMS" mcc="502" mnc="16" apn="digimms" mmsproxy="203.92.128.160" mmsport="80" mmsc="http://mms.digi.com.my/servlets/mms" user="mms" authtype="1" type="mms"/>
     <apn carrier="IMS" mcc="502" mnc="16" apn="ims" type="ims" protocol="IPV4V6" user_visible="false"/>
     <apn carrier="Maxis Internet" mcc="502" mnc="12" apn="unet" mmsproxy="202.75.133.49" mmsport="80" mmsc="http://172.16.74.100:10021/mmsc" user="maxis" password="wap" authtype="1" type="default,mms,supl" protocol="IP" roaming_protocol="IP"/>
-    <apn carrier="Maxis ims" mcc="502" mnc="12" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false"/>
-    <apn carrier="Maxis xcap" mcc="502" mnc="12" apn="xcap" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false"/>
     <apn carrier="U Mobile Internet" mcc="502" mnc="18" apn="my3g" type="default,supl"/>
     <apn carrier="U Mobile MMS" mcc="502" mnc="18" apn="my3g" mmsproxy="10.30.5.11" mmsport="8080" mmsc="http://10.30.3.11/servlets/mms" type="mms"/>
     <apn carrier="IMS" mcc="502" mnc="018" apn="ims" type="ims" protocol="IPV4V6" user_visible="false"/>
@@ -1680,7 +1670,7 @@
     <apn carrier="unifi" mcc="502" mnc="153" apn="unifi" type="default,supl" protocol="IPV4V6" roaming_protocol="IPV4V6"/>
     <apn carrier="IMS" mcc="502" mnc="153" apn="IMS" type="ims" protocol="IPV4V6" user_visible="false"/>
     <apn carrier="Yes Internet" mcc="502" mnc="152" apn="yesnet" type="default,supl"/>
-    <apn carrier="Yes IMS" mcc="502" mnc="152" apn="ims" type="ims" protocol="IPV6" user_visible="false"/>
+    <apn carrier="Yes IMS" mcc="502" mnc="152" apn="ims" type="ims" user_visible="false"/>
     <apn carrier="unifi" mcc="525" mnc="05" apn="unifi" type="default,supl" protocol="IPV4V6" roaming_protocol="IPV4V6" mvno_type="iccid" mvno_match_data="896015"/>
     <apn carrier="IMS" mcc="525" mnc="05" apn="ims" type="ims" protocol="IPV4V6" mvno_type="iccid" mvno_match_data="896015" user_visible="false"/>
     <apn carrier="GPRS APN" mcc="429" mnc="01" apn="ntwap" proxy="192.80.7.133" port="8000" type="default,supl"/>
@@ -1826,7 +1816,7 @@
     <apn carrier="Internet(prepaid)" mcc="257" mnc="01" apn="data" authtype="1" type="default,supl"/>
     <apn carrier="MMS" mcc="257" mnc="01" apn="mms" mmsc="http://mmsc" authtype="1" type="mms"/>
     <apn carrier="ims" mcc="257" mnc="01" apn="ims" type="ims" protocol="IP" roaming_protocol="IP" user_visible="false"/>
-    <apn carrier="XCAP" mcc="257" mnc="01" apn="XCAP" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false"/>
+    <apn carrier="xcap" mcc="257" mnc="01" apn="ims" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false"/>
     <apn carrier="Kcell Internet" mcc="401" mnc="02" apn="internet" type="default,supl"/>
     <apn carrier="Kcell MMS" mcc="401" mnc="02" apn="mms" mmsproxy="195.47.255.7" mmsport="8080" mmsc="http://mms.kcell.kz/post" type="mms"/>
     <apn carrier="Altel 4G" mcc="401" mnc="07" apn="internet" type="default,supl"/>
@@ -1850,34 +1840,35 @@
     <apn carrier="Beeline MMS" mcc="434" mnc="04" apn="mms.beeline.uz" mmsproxy="172.30.30.166" mmsport="8080" mmsc="http://mms" authtype="1" type="mms" protocol="IP" roaming_protocol="IP"/>
     <apn carrier="Beeline Internet" mcc="250" mnc="99" apn="internet.beeline.ru" user="beeline" password="beeline" authtype="1" type="default,supl"/>
     <apn carrier="Beeline MMS" mcc="250" mnc="99" apn="mms.beeline.ru" mmsproxy="192.168.94.23" mmsport="8080" mmsc="http://mms/" user="beeline" password="beeline" authtype="1" type="mms"/>
-    <apn carrier="IMS" mcc="250" mnc="99" apn="IMS" type="ims" protocol="IP" user_visible="true" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20"/>
-    <apn carrier="XCAP" mcc="250" mnc="99" apn="xcap.beeline.ru" type="xcap" protocol="IP" user_visible="true" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20"/>
+    <apn carrier="IMS" mcc="250" mnc="99" apn="IMS" type="ims" protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="XCAP" mcc="250" mnc="99" apn="xcap.beeline.ru" type="xcap" protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
     <apn carrier="MTS Internet" mcc="250" mnc="01" apn="internet.mts.ru" user="mts" password="mts" authtype="1" type="default,supl" protocol="IPV4V6"/>
     <apn carrier="MTS MMS" mcc="250" mnc="01" apn="mms.mts.ru" mmsproxy="192.168.192.192" mmsport="8080" mmsc="http://mmsc" user="mts" password="mts" authtype="1" type="mms" protocol="IPV4V6"/>
-    <apn carrier="IMS" mcc="250" mnc="01" apn="ims" user="mts" password="mts" type="IMS" protocol="IPV4V6" user_visible="true" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20"/>
+    <apn carrier="IMS" mcc="250" mnc="01" apn="ims" user="mts" password="mts" type="IMS" protocol="IPV4V6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
     <apn carrier="MegaFon Internet" mcc="250" mnc="02" apn="Internet" user="gdata" password="gdata" authtype="1" type="default,supl"/>
     <apn carrier="MegaFon Internet" mcc="250" mnc="30" apn="Internet" user="gdata" password="gdata" authtype="1" type="default,supl"/>
     <apn carrier="MegaFon MMS" mcc="250" mnc="02" apn="mms" mmsproxy="10.10.10.10" mmsport="8080" mmsc="http://mmsc:8002" user="mms" password="mms" authtype="1" type="mms"/>
     <apn carrier="MegaFon MMS" mcc="250" mnc="30" apn="mms" mmsproxy="10.10.10.10" mmsport="8080" mmsc="http://mmsc:8002" user="mms" password="mms" authtype="1" type="mms"/>
-    <apn carrier="IMS" mcc="250" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20"/>
-    <apn carrier="IMS" mcc="250" mnc="30" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20"/>
-    <apn carrier="XCAP" mcc="250" mnc="02" apn="internet" type="xcap" protocol="IP" user_visible="true" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20"/>
-    <apn carrier="XCAP" mcc="250" mnc="30" apn="internet" type="xcap" protocol="IP" user_visible="true" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19|20"/>
+    <apn carrier="IMS" mcc="250" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="IMS" mcc="250" mnc="30" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="XCAP" mcc="250" mnc="02" apn="internet" type="xcap" protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="XCAP" mcc="250" mnc="30" apn="internet" type="xcap" protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
     <apn carrier="USI GPRS" mcc="250" mnc="17" apn="internet.usi.ru" type="default,supl"/>
     <apn carrier="USI GPRS" mcc="250" mnc="39" apn="internet.usi.ru" type="default,supl"/>
     <apn carrier="Utel MMS" mcc="250" mnc="17" apn="mms.usi.ru" mmsproxy="192.168.168.192" mmsport="8080" mmsc="http://mms" type="mms"/>
     <apn carrier="Utel MMS" mcc="250" mnc="39" apn="mms.usi.ru" mmsproxy="192.168.168.192" mmsport="8080" mmsc="http://mms" type="mms"/>
-    <apn carrier="Tele2 Internet" mcc="250" mnc="20" apn="internet.tele2.ru" type="default,supl,xcap" protocol="IP" roaming_protocol="IP" user_visible="true"/>
+    <apn carrier="Tele2 Internet" mcc="250" mnc="20" apn="internet.tele2.ru" type="default,supl" protocol="IP"/>
     <apn carrier="Tele2 MMS" mcc="250" mnc="20" apn="mms.tele2.ru" mmsproxy="193.12.40.65" mmsport="8080" mmsc="http://mmsc.tele2.ru" type="mms"/>
-    <apn carrier="Tele2 IMS" mcc="250" mnc="20" apn="ims.tele2.ru" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true"/>
+    <apn carrier="IMS" mcc="250" mnc="20" apn="ims.tele2.ru" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false"/>
+    <apn carrier="XCAP" mcc="250" mnc="20" apn="internet.tele2.ru" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false"/>
     <apn carrier="Yota internet" mcc="250" mnc="11" apn="internet.yota" type="default,supl"/>
     <apn carrier="Yota MMS" mcc="250" mnc="11" apn="mms.yota" mmsproxy="10.10.10.10" mmsport="8080" mmsc="http://mmsc:8002" type="mms"/>
     <apn carrier="Sberbank-Telecom Internet" mcc="250" mnc="50" apn="internet.sberbank-tele.com" type="default,supl"/>
-    <apn carrier="Sberbank-Telecom IMS" mcc="250" mnc="50" apn="ims.sberbank-tele.com" type="ims" user_visible="true"/>
+    <apn carrier="Sberbank-Telecom IMS" mcc="250" mnc="50" apn="ims.sberbank-tele.com" type="ims" user_visible="false"/>
     <apn carrier="Sberbank-Telecom MMS" mcc="250" mnc="50" apn="mms.sberbank-tele.com" mmsproxy="10.77.36.100" mmsport="8080" mmsc="http://mmsc" type="mms"/>
     <apn carrier="Letai MMS" mcc="250" mnc="27" apn="mms" mmsproxy="http://mmsc" mmsport="8080" mmsc="http://mmsc:8002" type="mms"/>
     <apn carrier="Letai Internet" mcc="250" mnc="27" apn="internet.letai.ru" type="default,supl"/>
-    <apn carrier="Letai IMS" mcc="250" mnc="27" apn="Ims.letai.ru" type="ims" protocol="IP" user_visible="true"/>
+    <apn carrier="Letai IMS" mcc="250" mnc="27" apn="Ims.letai.ru" type="ims" protocol="IP" user_visible="false"/>
     <apn carrier="Omnitel Internet" mcc="246" mnc="01" apn="omnitel" user="omni" password="omni" authtype="1" type="default,supl" protocol="IP"/>
     <apn carrier="Omnitel MMS" mcc="246" mnc="01" apn="gprs.mms.lt" mmsproxy="194.176.32.149" mmsport="8080" mmsc="http://mms.omnitel.net:8002/" user="mms" password="mms" authtype="1" type="mms" protocol="IP"/>
     <apn carrier="Omnitel MMS" mcc="246" mnc="01" apn="gprs.mms.lt" mmsproxy="194.176.32.149" mmsport="8080" mmsc="http://mms.omnitel.net:8002/" user="mms" password="mms" authtype="1" type="mms" protocol="IP" mvno_type="spn" mvno_match_data="Omnitel"/>
@@ -2411,21 +2402,24 @@
     <apn carrier="Telenor INTERNET" mcc="414" mnc="06" apn="internet" type="default,supl"/>
     <apn carrier="ooredoo.myanmar" mcc="414" mnc="05" apn="internet" type="default,supl"/>
     <apn carrier="mpt" mcc="414" mnc="01" apn="mptnet" user="mptnet" type="default,supl"/>
-    <apn carrier="Telstra Internet" mcc="505" mnc="01" apn="telstra.wap" authtype="0" type="default,supl" protocol="IP" roaming_protocol="IP"/>
-    <apn carrier="Telstra Internet" mcc="505" mnc="71" apn="telstra.wap" authtype="0" type="default,supl" protocol="IP" roaming_protocol="IP"/>
-    <apn carrier="Telstra Internet" mcc="505" mnc="72" apn="telstra.wap" authtype="0" type="default,supl" protocol="IP" roaming_protocol="IP"/>
-    <apn carrier="Telstra Broadband" mcc="505" mnc="01" apn="telstra.internet" authtype="0" type="dun" protocol="IPV4V6" roaming_protocol="IP"/>
-    <apn carrier="Telstra Broadband" mcc="505" mnc="71" apn="telstra.internet" authtype="0" type="dun" protocol="IPV4V6" roaming_protocol="IP"/>
-    <apn carrier="Telstra Broadband" mcc="505" mnc="72" apn="telstra.internet" authtype="0" type="dun" protocol="IPV4V6" roaming_protocol="IP"/>
-    <apn carrier="Telstra MMS" mcc="505" mnc="01" apn="telstra.mms" mmsproxy="10.1.1.180" mmsport="80" mmsc="http://mmsc.telstra.com:8002" authtype="0" type="mms" protocol="IP" roaming_protocol="IP"/>
-    <apn carrier="Telstra MMS" mcc="505" mnc="71" apn="telstra.mms" mmsproxy="10.1.1.180" mmsport="80" mmsc="http://mmsc.telstra.com:8002" authtype="0" type="mms" protocol="IP" roaming_protocol="IP"/>
-    <apn carrier="Telstra MMS" mcc="505" mnc="72" apn="telstra.mms" mmsproxy="10.1.1.180" mmsport="80" mmsc="http://mmsc.telstra.com:8002" authtype="0" type="mms" protocol="IP" roaming_protocol="IP"/>
-    <apn carrier="IMS" mcc="505" mnc="01" apn="ims" authtype="0" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
-    <apn carrier="IMS" mcc="505" mnc="71" apn="ims" authtype="0" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
-    <apn carrier="IMS" mcc="505" mnc="72" apn="ims" authtype="0" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
-    <apn carrier="HOS" mcc="505" mnc="01" apn="hos" authtype="0" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
-    <apn carrier="HOS" mcc="505" mnc="71" apn="hos" authtype="0" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
-    <apn carrier="HOS" mcc="505" mnc="72" apn="hos" authtype="0" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="Telstra Internet" mcc="505" mnc="01" apn="telstra.wap" type="default,supl" protocol="IP" roaming_protocol="IP"/>
+    <apn carrier="Telstra Internet" mcc="505" mnc="71" apn="telstra.wap" type="default,supl" protocol="IP" roaming_protocol="IP"/>
+    <apn carrier="Telstra Internet" mcc="505" mnc="72" apn="telstra.wap" type="default,supl" protocol="IP" roaming_protocol="IP"/>
+    <apn carrier="Telstra Broadband" mcc="505" mnc="01" apn="telstra.internet" type="dun" protocol="IPV4V6" roaming_protocol="IP"/>
+    <apn carrier="Telstra Broadband" mcc="505" mnc="71" apn="telstra.internet" type="dun" protocol="IPV4V6" roaming_protocol="IP"/>
+    <apn carrier="Telstra Broadband" mcc="505" mnc="72" apn="telstra.internet" type="dun" protocol="IPV4V6" roaming_protocol="IP"/>
+    <apn carrier="Telstra MMS" mcc="505" mnc="01" apn="telstra.mms" mmsproxy="10.1.1.180" mmsport="80" mmsc="http://mmsc.telstra.com:8002" type="mms" protocol="IP" roaming_protocol="IP"/>
+    <apn carrier="Telstra MMS" mcc="505" mnc="71" apn="telstra.mms" mmsproxy="10.1.1.180" mmsport="80" mmsc="http://mmsc.telstra.com:8002" type="mms" protocol="IP" roaming_protocol="IP"/>
+    <apn carrier="Telstra MMS" mcc="505" mnc="72" apn="telstra.mms" mmsproxy="10.1.1.180" mmsport="80" mmsc="http://mmsc.telstra.com:8002" type="mms" protocol="IP" roaming_protocol="IP"/>
+    <apn carrier="IMS" mcc="505" mnc="01" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="IMS" mcc="505" mnc="71" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="IMS" mcc="505" mnc="72" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="HOS" mcc="505" mnc="01" apn="hos" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="HOS" mcc="505" mnc="71" apn="hos" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="HOS" mcc="505" mnc="72" apn="hos" type="xcap" protocol="IP" roaming_protocol="IP" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
+    <apn carrier="Telstra Broadband – legacy" mcc="505" mnc="01" apn="telstra.internet" type="dun" protocol="IP" roaming_protocol="IP"/>
+    <apn carrier="Telstra Broadband – legacy" mcc="505" mnc="71" apn="telstra.internet" type="dun" protocol="IP" roaming_protocol="IP"/>
+    <apn carrier="Telstra Broadband – legacy" mcc="505" mnc="72" apn="telstra.internet" type="dun" protocol="IP" roaming_protocol="IP"/>
     <apn carrier="Optus Internet" mcc="505" mnc="02" apn="yesinternet" type="default,supl" protocol="IP" roaming_protocol="IP"/>
     <apn carrier="Optus MMS" mcc="505" mnc="02" apn="mms" mmsproxy="61.88.190.10" mmsport="8070" mmsc="http://mmsc.optus.com.au:8002/" type="mms" protocol="IP" roaming_protocol="IP"/>
     <apn carrier="IMS" mcc="505" mnc="02" apn="IMS" type="ims" protocol="IPV6" roaming_protocol="IPV6" user_visible="false" bearer_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19" network_type_bitmask="1|2|3|4|5|6|7|8|9|10|11|12|13|14|15|16|17|18|19"/>
@@ -2513,15 +2507,17 @@
     <apn carrier="MMS" mcc="438" mnc="01" apn="mms.mts.tm" mmsproxy="10.192.35.1" mmsport="3128" mmsc="http://mmsc" type="mms"/>
     <apn carrier="KT IMS" mcc="450" mnc="08" apn="IMS" mmsc="http://mmsc.ktfwing.com:9082" type="ims,mms" protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
     <apn carrier="KT IMS" mcc="450" mnc="02" apn="IMS" mmsc="http://mmsc.ktfwing.com:9082" type="ims,mms" protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="KT Roaming ia" mcc="450" mnc="08" apn="" type="ia" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="KT Roaming ia" mcc="450" mnc="02" apn="" type="ia" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
+    <apn carrier="KT ia" mcc="450" mnc="08" apn="" type="ia" protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
+    <apn carrier="KT ia" mcc="450" mnc="02" apn="" type="ia" protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
     <apn carrier="KT internet" mcc="450" mnc="08" apn="internet" type="default,supl" protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="KT internet" mcc="450" mnc="02" apn="internet" type="default,supl" protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
-    <apn carrier="KT Tethering" mcc="450" mnc="08" apn="tethering" type="default,dun" protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
-    <apn carrier="KT Tethering" mcc="450" mnc="02" apn="tethering" type="default,dun" protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
-    <apn carrier="KT Roaming" mcc="450" mnc="08" apn="internet" port="80" mmsc="http://mmsc.ktfwing.com:9082" type="default,supl,mms,dun" protocol="IP" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="KT Roaming" mcc="450" mnc="02" apn="internet" port="80" mmsc="http://mmsc.ktfwing.com:9082" type="default,supl,mms,dun" protocol="IP" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false"/>
-    <apn carrier="SKT" mcc="450" mnc="05" apn="5g.sktelecom.com" mmsproxy="smart.nate.com" mmsport="9093" mmsc="http://omms.nate.com:9082/oma_mms" type="default,supl,dun,mms" protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
+    <apn carrier="KT Tethering" mcc="450" mnc="08" apn="tethering" type="default,dun,supl" protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
+    <apn carrier="KT Tethering" mcc="450" mnc="02" apn="tethering" type="default,dun,supl" protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
+    <apn carrier="KT Roaming" mcc="450" mnc="08" apn="internet" mmsc="http://mmsc.ktfwing.com:9082" type="default,supl,mms,dun" protocol="IP" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false"/>
+    <apn carrier="KT Roaming" mcc="450" mnc="02" apn="internet" mmsc="http://mmsc.ktfwing.com:9082" type="default,supl,mms,dun" protocol="IP" roaming_protocol="IP" user_visible="false" read_only="true" user_editable="false"/>
+    <apn carrier="KT Roaming IMS" mcc="450" mnc="08" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
+    <apn carrier="KT Roaming IMS" mcc="450" mnc="02" apn="IMS" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
+    <apn carrier="SKT" mcc="450" mnc="05" apn="lte.sktelecom.com" mmsproxy="smart.nate.com" mmsport="9093" mmsc="http://omms.nate.com:9082/oma_mms" type="default,supl,dun,mms" protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="SKT" mcc="450" mnc="05" apn="ims" mmsproxy="lteoma.nate.com" mmsport="9093" mmsc="http://omms.nate.com:9082/oma_mms" type="ims,mms" protocol="IPV4V6" user_visible="false" read_only="true" user_editable="false"/>
     <apn carrier="KCT" mcc="450" mnc="11" apn="web.sktelecom.com" mmsproxy="smart.nate.com" mmsport="9093" mmsc="http://omms.nate.com:9082/oma_mms" type="default,supl,mms" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="SKTelink" mcc="450" mnc="12" apn="web.sktelecom.com" mmsproxy="smart.nate.com" mmsport="9093" mmsc="http://omms.nate.com:9082/oma_mms" type="default,supl,mms" user_visible="true" read_only="true" user_editable="false"/>
@@ -2561,15 +2557,16 @@
     <apn carrier="沃宽带用户手机上网" mcc="460" mnc="09" apn="3gwap" proxy="10.0.0.172" port="80" type="default,supl" protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="IMS" mcc="460" mnc="09" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="3gnet" mcc="454" mnc="07" apn="3gnet" type="default,supl" user_visible="true" read_only="true" user_editable="false"/>
-    <apn carrier="Unicom" mcc="454" mnc="07" apn="hkw" type="default,supl" mvno_type="imsi" mvno_match_data="454078" user_visible="true" read_only="true" user_editable="false"/>
-    <apn carrier="Unicom" mcc="454" mnc="07" apn="cuhkiot" type="default,supl" mvno_type="imsi" mvno_match_data="454079" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="中国移动因特网设置" mcc="460" mnc="00" apn="cmnet" type="default,supl,net,xcap,rcs" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
+    <apn carrier="中国移动WAP设置" mcc="460" mnc="00" apn="cmwap" proxy="10.0.0.172" port="80" type="default,supl,wap" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="中国移动彩信设置" mcc="460" mnc="00" apn="cmwap" proxy="10.0.0.172" port="80" mmsproxy="10.0.0.172" mmsport="80" mmsc="http://mmsc.monternet.com" type="mms" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="中国移动IMS" mcc="460" mnc="00" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="中国移动因特网设置" mcc="460" mnc="02" apn="cmnet" type="default,supl,net,xcap,rcs" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
+    <apn carrier="中国移动WAP设置" mcc="460" mnc="02" apn="cmwap" proxy="10.0.0.172" port="80" type="default,supl,wap" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="中国移动彩信设置" mcc="460" mnc="02" apn="cmwap" proxy="10.0.0.172" port="80" mmsproxy="10.0.0.172" mmsport="80" mmsc="http://mmsc.monternet.com" type="mms" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="中国移动IMS" mcc="460" mnc="02" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="中国移动因特网设置" mcc="460" mnc="07" apn="cmnet" type="default,supl,net,xcap,rcs" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
+    <apn carrier="中国移动WAP设置" mcc="460" mnc="07" apn="cmwap" proxy="10.0.0.172" port="80" type="default,supl,wap" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="中国移动彩信设置" mcc="460" mnc="07" apn="cmwap" proxy="10.0.0.172" port="80" mmsproxy="10.0.0.172" mmsport="80" mmsc="http://mmsc.monternet.com" type="mms" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="中国移动IMS" mcc="460" mnc="07" apn="ims" type="ims" protocol="IPV4V6" roaming_protocol="IPV4V6" user_visible="true" read_only="true" user_editable="false"/>
     <apn carrier="zte" mcc="460" mnc="19" apn="zte.com" type="default,supl"/>

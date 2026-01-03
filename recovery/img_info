@@ -3,14 +3,14 @@ ramdisk=ramdisk
 page_size=2048
 dtbo=dtbo.img
 dt=dt.img
-kernel_size=17708696
-ramdisk_size=7514027
+kernel_size=17402520
+ramdisk_size=7510652
 dtb_size=1
 base_addr=0x00000000
 kernel_offset=0x00008000
 ramdisk_offset=0x05400000
 tags_offset=0x00000100
-dtbo_offset=0x0180e800
+dtbo_offset=0x017c3800
 cmd_line='console=ttyS1,115200n8 buildvariant=user'
 board=""
 format=gzip

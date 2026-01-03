@@ -29,11 +29,11 @@ debug.atrace.tags.enableflags=0
 ro.opa.eligible_device=true
 ro.setupwizard.mode=OPTIONAL
 setupwizard.feature.predeferred_enabled=false
-ro.com.google.gmsversion=9_201907
+ro.com.google.gmsversion=9_201905
 #
 # BOOTIMAGE_BUILD_PROPERTIES
 #
-ro.bootimage.build.date=Thu Oct 17 03:23:53 CST 2019
-ro.bootimage.build.date.utc=1571253833
-ro.bootimage.build.fingerprint=ZTE/P963F01/P963F01:9/PPR1.180610.011/20191017.032424:user/release-keys
+ro.bootimage.build.date=Mon Jun 24 19:20:22 CST 2019
+ro.bootimage.build.date.utc=1561375222
+ro.bootimage.build.fingerprint=A1/A1_AT_P963F01/P963F01D:9/PPR1.180610.011/20190624.192052:user/release-keys
 persist.sys.usb.config=none

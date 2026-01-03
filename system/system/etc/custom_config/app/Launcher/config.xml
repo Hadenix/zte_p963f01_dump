@@ -32,5 +32,4 @@
     <boolean name="ALLOW_ROTATE">true</boolean>
     <integer name="ICON_SIZE_LANDSCAPE">34</integer>
     <boolean name="MINUS_ONE_ENABLE_DEFAULT">false</boolean>
-    <boolean name="SUPPORT_TRANSFORM">true</boolean>
 </resources>

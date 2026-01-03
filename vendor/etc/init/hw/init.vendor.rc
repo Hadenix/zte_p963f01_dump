@@ -27,20 +27,15 @@ on boot
     chown system system /sys/devices/virtual/tsp_fw/touchscreen/tpd_test_ini_file_path
     chown system system /sys/devices/virtual/tsp_fw/touchscreen/tpd_test_save_file_path
     chown system system /sys/devices/virtual/tsp_fw/touchscreen/tpd_test_save_file_name
-    chown system system /proc/gmnode
     chmod 0646 /sys/devices/virtual/tsp_fw/touchscreen/tpd_test_cmd
     chmod 0646 /sys/devices/virtual/tsp_fw/touchscreen/tpd_test_filename
     chmod 0646 /sys/devices/virtual/tsp_fw/touchscreen/tpd_test_ini_file_path
     chmod 0646 /sys/devices/virtual/tsp_fw/touchscreen/tpd_test_save_file_path
     chmod 0646 /sys/devices/virtual/tsp_fw/touchscreen/tpd_test_save_file_name
-    chmod 0666 /proc/gmnode
 
     # add for SAR sensor pv-test
     chown system system /sys/bus/i2c/drivers/sx932x/4-0028/status
     chown system system /sys/bus/i2c/drivers/sx932x/4-0028/diff
-    chown system system /sys/bus/i2c/drivers/sx932x/4-0028/manual_calibrate
-    chmod 0666 /sys/bus/i2c/drivers/sx932x/4-0028/register_write
-    chmod 0444 /sys/bus/i2c/drivers/sx932x/4-0028/status
     #add for after-sale-requirement
 
 
@@ -76,11 +71,6 @@ on post-fs
     chown system system /sys/class/sprd_sensorhub/sensor_hub/light_sensor_calibrator
     chmod 666 /sys/class/sprd_sensorhub/sensor_hub/raw_data3
     chmod 666 /sys/class/sprd_sensorhub/sensor_hub/light_sensor_calibrator
-    chown system  system  /sys/class/leds/keyboard-backlight/brightness
-    chmod 0660  /sys/class/leds/keyboard-backlight/brightness
-    chown system  system  /sys/module/gpio_keys/parameters/lock_status
-    chmod 0664  /sys/module/gpio_keys/parameters/lock_status
-
 
 
 on property:sys.demochargingpolicy.protect=1

@@ -84,9 +84,6 @@ on post-fs
     chown system system /sys/class/sprd_sensorhub/sensor_hub/op_download
     chown system system /sys/class/sprd_sensorhub/sensor_hub/mag_cali_flag
     chown system system /sys/class/sprd_sensorhub/sensor_hub/sensorhub
-    chown system system /sys/class/sprd_sensorhub/sensor_hub/raw_data3
-    chown system root /sys/class/sprd_sensorhub/sensor_hub/raw_data4
-    chown system system /sys/class/sprd_sensorhub/sensor_hub/light_sensor_calibrator
 
     chmod 660 /sys/class/sprd_sensorhub/sensor_hub/iio/trigger/current_trigger
     chmod 660 /sys/class/sprd_sensorhub/sensor_hub/batch
@@ -100,9 +97,6 @@ on post-fs
     chmod 660 /sys/class/sprd_sensorhub/sensor_hub/op_download
     chmod 660 /sys/class/sprd_sensorhub/sensor_hub/mag_cali_flag
     chmod 660 /sys/class/sprd_sensorhub/sensor_hub/sensorhub
-    chmod 666 /sys/class/sprd_sensorhub/sensor_hub/raw_data3
-    chmod 666 /sys/class/sprd_sensorhub/sensor_hub/raw_data4
-    chmod 666 /sys/class/sprd_sensorhub/sensor_hub/light_sensor_calibrator
 
 on post-fs-data
     mkdir /data/vendor/local 0751 root root

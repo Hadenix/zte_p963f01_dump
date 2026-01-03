@@ -119,8 +119,6 @@ ro.config.wallpaper            u:object_r:jsonweb_system_prop:s0
 ro.config.lock_wallpaper       u:object_r:jsonweb_system_prop:s0
 ro.config.media_vol_default    u:object_r:jsonweb_system_prop:s0
 ro.config.ring_vol_default     u:object_r:jsonweb_system_prop:s0
-ro.config.alarm_vol_default    u:object_r:jsonweb_system_prop:s0
-ro.config.media_vol_steps      u:object_r:jsonweb_system_prop:s0
 
 ro.build.sw_internal_version         u:object_r:jsonweb_system_prop:s0
 ro.build.hardware_version      u:object_r:jsonweb_system_prop:s0
@@ -138,7 +136,6 @@ ro.build.disable.overseas  u:object_r:jsonweb_default_prop:s0
 ro.build.overseas.type u:object_r:jsonweb_default_prop:s0
 ro.build.battery_disable u:object_r:jsonweb_default_prop:s0
 ro.build.speedupdialog_disable u:object_r:jsonweb_default_prop:s0
-ro.build.battery_5g_save u:object_r:jsonweb_default_prop:s0
 persist.backup.ntpServer u:object_r:jsonweb_default_prop:s0
 ro.build.shutdown_timeout u:object_r:jsonweb_default_prop:s0
 persist.demo.hdmirotationlock u:object_r:jsonweb_default_prop:s0
@@ -173,8 +170,12 @@ vendor.sensor.prox_result        u:object_r:sensorcali_test_prop:s0
 vendor.sensorcali.test-start     u:object_r:sensorcali_test_prop:s0
 persist.vendor.sensor.acc_exist  u:object_r:sensor_test_prop:s0
 
-#support google set in the json system.
-ro.com.google.              u:object_r:exported3_default_prop:s0
+ro.com.google.clientidbase u:object_r:jsonweb_system_prop:s0
+ro.com.google.clientidbase.ms u:object_r:jsonweb_system_prop:s0
+ro.com.google.clientidbase.am u:object_r:jsonweb_system_prop:s0
+ro.com.google.clientidbase.wal u:object_r:jsonweb_system_prop:s0
+ro.com.google.clientidbase.cr u:object_r:jsonweb_system_prop:s0
+ro.com.google.acsa u:object_r:jsonweb_system_prop:s0
 
 ro.notsupport.hwpin              u:object_r:jsonweb_default_prop:s0
 persist.vendor.radio.signal_on   u:object_r:jsonweb_default_prop:s0
@@ -207,10 +208,8 @@ ro.config.ringtone_opr2            u:object_r:jsonweb_default_prop:s0
 ro.config.notification_opr2        u:object_r:jsonweb_default_prop:s0
 ro.config.alarm_opr2               u:object_r:jsonweb_default_prop:s0
 ro.feature.ringtone.chameleon      u:object_r:jsonweb_default_prop:s0
-testing.mediascanner.skiplist      u:object_r:jsonweb_default_prop:s0
 ro.program_type             u:object_r:system_prop:s0
 ro.anti_theft_flag          u:object_r:system_prop:s0
-ro.feature.zte_feature_rm_add_menu u:object_r:vendor_sys_prop:s0
 #line 1 "system/sepolicy/reqd_mask/property_contexts"
 # empty property_contexts file - this file is used to generate an empty
 # non-platform property context for devices without any property_contexts
