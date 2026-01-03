@@ -383,6 +383,16 @@
         <fqname>@1.0::IConnmgr/default</fqname>
     </hal>
     <hal format="hidl">
+        <name>vendor.sprd.hardware.cplog_connmgr</name>
+        <transport>hwbinder</transport>
+        <version>1.0</version>
+        <interface>
+            <name>IConnectControl</name>
+            <instance>default</instance>
+        </interface>
+        <fqname>@1.0::IConnectControl/default</fqname>
+    </hal>
+    <hal format="hidl">
         <name>vendor.sprd.hardware.enhance</name>
         <transport>hwbinder</transport>
         <version>1.0</version>

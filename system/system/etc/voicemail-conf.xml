@@ -44,6 +44,11 @@ when                 who                  what , where,  why                    
         vmnumber="*86"
         vmtag="Voicemail"/>
     <voicemail
+        numeric="36449"
+        carrier="aliv"
+        vmnumber="*123"
+        vmtag="Voicemail"/>
+    <voicemail
         numeric="376350"
         carrier="FLOW"
         vmnumber="*123"
@@ -365,6 +370,12 @@ when                 who                  what , where,  why                    
         vmtag="Voicemail"/>
 
     <voicemail
+        numeric="20809"
+        carrier="SFR"
+        vmnumber="123"
+        vmtag="Voicemail" />
+
+    <voicemail
         numeric="20810"
         carrier="SFR"
         vmnumber="123"
@@ -375,6 +386,12 @@ when                 who                  what , where,  why                    
         carrier="SFR (France)"
         vmnumber="123"
         vmtag="Voicemail"/>
+
+    <voicemail
+        numeric="20813"
+        carrier="SFR"
+        vmnumber="123"
+        vmtag="Voicemail" />
 
     <!-- begin      ZTE_LEESEN_P735F  -->
     <voicemail
@@ -456,7 +473,7 @@ when                 who                  what , where,  why                    
     <voicemail
         numeric="64700"
         carrier="Orange"
-        vmnumber="555"
+        vmnumber="800"
         vmtag="Voicemail"/>
 
     <voicemail
@@ -590,6 +607,20 @@ when                 who                  what , where,  why                    
         vmnumber="*555"
         vmtag=""/>
 
+    <!-- begin      ZTE_LY_BR_CLARO -->
+    <voicemail
+        numeric="72405"
+        carrier="Claro"
+        vmnumber="*100"
+        vmtag=""/>
+
+    <voicemail
+        numeric="72438"
+        carrier="Claro"
+        vmnumber="*100"
+        vmtag=""/>
+    <!-- end      ZTE_LY_BR_CLARO -->
+
     <voicemail
         numeric="74000"
         carrier="movistar"
@@ -597,24 +628,33 @@ when                 who                  what , where,  why                    
         vmtag="Voicemail"/>
     <voicemail
         numeric="74001"
-        carrier="movistar"
-        vmnumber="*82"
+        carrier="Claro"
+        vmnumber="*99"
         vmtag="Voicemail"/>
     <voicemail
         numeric="74002"
         carrier="CNT"
         vmnumber="*123"
         vmtag="Voicemail"/>
+    <!--liuyan: mx_mvs-->
     <voicemail
         numeric="33403"
         carrier="movistar"
-        vmnumber="186"
+        vmnumber="*86"
         vmtag="Voicemail"/>
     <voicemail
         numeric="334030"
         carrier="movistar"
-        vmnumber="186"
+        vmnumber="*86"
         vmtag="Voicemail"/>
+    <!--liuyan: mx_mvs,end-->
+    <!--clc: mx_altan,begin -->
+    <voicemail
+        numeric="334140"
+        carrier="MX Altan"
+        vmnumber="*86"
+        vmtag="Voicemail"/>
+    <!--clc: mx_altan,begin -->
     <voicemail
         numeric="33430"
         carrier="movistar"
@@ -803,6 +843,11 @@ when                 who                  what , where,  why                    
         carrier="ETB 4G"
         vmnumber="*123"
         vmtag="Voicemail" />
+    <voicemail
+        numeric="732123"
+        carrier="Movistar"
+        vmnumber="*123"
+        vmtag="Voicemail" />
     <!--ZTE_wangsong_20120224 end-->
 
     <!-- begin  ZTE_YTS_ATT_TF -->
@@ -933,6 +978,18 @@ when                 who                  what , where,  why                    
         vmnumber="42020"
         vmtag="Voicemail" />
     <!-- Italy voicemail,end-->
+    <!-- Italy WindTre voicemail-->
+    <voicemail
+        numeric="22299"
+        carrier="WindTre"
+        vmnumber="4133"
+        vmtag="Voicemail" />
+    <voicemail
+        numeric="22288"
+        carrier="WindTre"
+        vmnumber="4200"
+        vmtag="Voicemail" />
+    <!-- Italy WindTre voicemail,end-->
     <!-- VDF Ro voicemail-->
     <voicemail
         numeric="22601"
@@ -961,13 +1018,6 @@ when                 who                  what , where,  why                    
         vmnumber="135"
         vmtag="Voicemail" />
     <!-- Vodafone ALBNIA voicemail,end-->
-    <!-- vodafone 莱索托voicemail-->
-    <voicemail
-        numeric="65101"
-        carrier="Vodacom"
-        vmnumber="133"
-        vmtag="Voicemail" />
-    <!-- Vodafone 莱索托 voicemail,end-->
     <!-- vodafone iceland voicemail-->
     <voicemail
         numeric="27402"
@@ -1067,4 +1117,23 @@ when                 who                  what , where,  why                    
         carrier="ORE"
         vmnumber="800"
         vmtag="Voicemail" />
+    <!-- Duomilia Altice-->
+    <voicemail
+        numeric="37001"
+        carrier="Altice"
+        vmnumber="*777"
+        vmtag="Voicemail"/>
+    <!-- Duomilia Altice,end-->
+    <voicemail
+        numeric="20201"
+        carrier="TMO_GR"
+        vmnumber="+306971000123"
+        vmtag="Voicemail"/>
+    <!-- Duomilia Altice,ZTE_CGLY,begin-->
+    <voicemail
+        numeric="71603"
+        carrier="SVTigo"
+        vmnumber="*80"
+        vmtag="Voicemail" />
+    <!-- Duomilia Altice,ZTE_CGLY,end-->
 </voicemail>

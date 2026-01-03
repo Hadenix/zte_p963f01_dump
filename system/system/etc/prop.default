@@ -28,12 +28,12 @@ dalvik.vm.dex2oat-minidebuginfo=true
 debug.atrace.tags.enableflags=0
 ro.opa.eligible_device=true
 ro.setupwizard.mode=OPTIONAL
-setupwizard.feature.predeferred_enabled=false
-ro.com.google.gmsversion=9_201905
+setupwizard.feature.predeferred_enabled=true
+ro.com.google.gmsversion=9_202001
 #
 # BOOTIMAGE_BUILD_PROPERTIES
 #
-ro.bootimage.build.date=Mon Jun 24 19:20:22 CST 2019
-ro.bootimage.build.date.utc=1561375222
-ro.bootimage.build.fingerprint=A1/A1_AT_P963F01/P963F01D:9/PPR1.180610.011/20190624.192052:user/release-keys
+ro.bootimage.build.date=Wed Apr 22 09:07:22 CST 2020
+ro.bootimage.build.date.utc=1587517642
+ro.bootimage.build.fingerprint=A1/A1_AT_P963F01/P963F01D:9/PPR1.180610.011/20200422.090806:user/release-keys
 persist.sys.usb.config=none

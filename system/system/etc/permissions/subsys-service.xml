@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <permissions>
-	<library name="com.android.subsys.SubsysService"
-	file="/system/framework/subsys-service.jar"/>
+    <library name="subsys-service"
+             file="/system/framework/subsys-service.jar"
+             dependency="subsys-plugin"/>
 </permissions>

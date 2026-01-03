@@ -1,4 +1,4 @@
-# All blobs from s9863a1h10_Natv-user 9 PPR1.180610.011 101 release-keys, unless pinned
+# All blobs from s9863a1h10_Natv-user 9 PPR1.180610.011 449 release-keys, unless pinned
 
 # Audio
 vendor/lib/libAudioCustomMmi.so
@@ -334,6 +334,7 @@ vendor/lib64/vendor.sprd.hardware.wifi.supplicant@1.1.so
 -vendor/app/SGPS/SGPS.apk
 vendor/bin/aprctl
 vendor/bin/battery_record_daemon
+vendor/bin/bdt_unisoc
 vendor/bin/btools
 vendor/bin/charge
 vendor/bin/connmgr
@@ -352,6 +353,7 @@ vendor/bin/hw/android.hardware.wired_se@1.0-service
 vendor/bin/hw/sprdrild
 vendor/bin/hw/vendor.sprd.hardware.aprd@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.connmgr@1.0-service
+vendor/bin/hw/vendor.sprd.hardware.cplog_connmgr@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.enhance@1.0-service
 vendor/bin/hw/vendor.sprd.hardware.log@1.0-service
 vendor/bin/init_expand
@@ -417,7 +419,7 @@ vendor/bin/refnotify
 vendor/bin/rpmbserver
 vendor/bin/rscompiler
 vendor/bin/sensor_cali_test
-vendor/bin/slogmodem
+vendor/bin/slogmodem_vendor
 vendor/bin/sprdstorageproxyd
 vendor/bin/srtd
 vendor/bin/ssdaemon_vendor
@@ -426,7 +428,6 @@ vendor/bin/tsupplicant
 vendor/bin/wifi_mac_gen
 vendor/bin/ylog_lite
 vendor/bin/ylog_lite_cli
-vendor/etc/.jenkinsinfo.gpg
 vendor/etc/.sshinfo
 vendor/etc/adb.iso
 vendor/etc/BBAT.conf
@@ -448,7 +449,6 @@ vendor/etc/init/ext_data.rc
 vendor/etc/init/factorytest.rc
 vendor/etc/init/init.leddrv.rc
 vendor/etc/init/init.microarray.rc
-vendor/etc/init/init.tcs3430.rc
 vendor/etc/init/init.vibdrv.rc
 vendor/etc/init/init_expand.rc
 vendor/etc/init/iqfeed.rc
@@ -459,7 +459,7 @@ vendor/etc/init/otpd.rc
 vendor/etc/init/phasecheckserver.rc
 vendor/etc/init/refnotify.rc
 vendor/etc/init/rpmbserver_androido.rc
-vendor/etc/init/slogmodem.rc
+vendor/etc/init/slogmodem_vendor.rc
 vendor/etc/init/sprdrild.rc
 vendor/etc/init/srtd.rc
 vendor/etc/init/ssdaemon_vendor.rc
@@ -467,11 +467,13 @@ vendor/etc/init/storageproxyd_androidp.rc
 vendor/etc/init/tsupplicant.rc
 vendor/etc/init/vendor.sprd.hardware.aprd@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.connmgr@1.0-service.rc
+vendor/etc/init/vendor.sprd.hardware.cplog_connmgr@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.enhance@1.0-service.rc
 vendor/etc/init/vendor.sprd.hardware.log@1.0-service.rc
 vendor/etc/init/wcn.rc
 vendor/etc/init/wcnd.rc
 vendor/etc/init/ylog_lite.rc
+vendor/etc/lgtsensor_ts_para.conf
 vendor/etc/mlogservice.conf
 vendor/etc/numeric_operator.xml
 vendor/etc/PCBA.conf
@@ -618,6 +620,7 @@ vendor/lib/hw/enhance.sp9863a.so
 vendor/lib/hw/gsp.sp9863a.so
 vendor/lib/hw/vendor.sprd.hardware.aprd@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.connmgr@1.0-impl.so
+vendor/lib/hw/vendor.sprd.hardware.cplog_connmgr@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.enhance@1.0-impl.so
 vendor/lib/hw/vendor.sprd.hardware.log@1.0-impl.so
 vendor/lib/libae.so
@@ -645,6 +648,7 @@ vendor/lib/libflash.so
 vendor/lib/libFMHalSource.so
 vendor/lib/libfmjni.so
 vendor/lib/libfprint-x32.so
+vendor/lib/libframework.so
 vendor/lib/libglslcompiler.so
 vendor/lib/libgyrostab.so
 vendor/lib/libhdr.so
@@ -713,6 +717,9 @@ vendor/lib/libsprdscenedetect.so
 vendor/lib/libsprdswisp.so
 vendor/lib/libsprd_omx_core.so
 vendor/lib/libsrv_um.so
+vendor/lib/libss-base.so
+vendor/lib/libss-sprd.so
+vendor/lib/libss-util.so
 vendor/lib/libstagefright_soft_imaadpcmdec.so
 vendor/lib/libstagefright_soft_mjpgdec.so
 vendor/lib/libstagefright_sprd_deintl.so
@@ -737,10 +744,12 @@ vendor/lib/libusc.so
 vendor/lib/libvbeffect.so
 vendor/lib/libvbpga.so
 vendor/lib/libvendorcfg_vendor.so
+vendor/lib/libvendorutils.so
 vendor/lib/libwifi-hal.so
 vendor/lib/libXMPCore.so
 vendor/lib/libXMPFiles.so
 vendor/lib/libyuv420_scaler.so
+vendor/lib/libztesensor.so
 vendor/lib/lib_factorytest_ft2.so
 vendor/lib/npidevice/autotestfinger.so
 vendor/lib/npidevice/autotestfm.so
@@ -771,17 +780,21 @@ vendor/lib/power.sprd.so
 vendor/lib/production/libpubefuseapi.so
 vendor/lib/vendor.sprd.hardware.aprd@1.0.so
 vendor/lib/vendor.sprd.hardware.connmgr@1.0.so
+vendor/lib/vendor.sprd.hardware.cplog_connmgr@1.0.so
 vendor/lib/vendor.sprd.hardware.enhance@1.0.so
 vendor/lib/vendor.sprd.hardware.log@1.0.so
+vendor/lib/vendor.zte.subsys@1.0.so
 vendor/lib64/drm-vts-test-libs/libvtswidevine.so
 vendor/lib64/hw/dpu.sp9863a.so
 vendor/lib64/hw/enhance.sp9863a.so
 vendor/lib64/hw/gsp.sp9863a.so
 vendor/lib64/hw/vendor.sprd.hardware.aprd@1.0-impl.so
 vendor/lib64/hw/vendor.sprd.hardware.connmgr@1.0-impl.so
+vendor/lib64/hw/vendor.sprd.hardware.cplog_connmgr@1.0-impl.so
 vendor/lib64/hw/vendor.sprd.hardware.enhance@1.0-impl.so
 vendor/lib64/hw/vendor.sprd.hardware.log@1.0-impl.so
 vendor/lib64/libae.so
+vendor/lib64/libapp-framework.so
 vendor/lib64/libatci.so
 vendor/lib64/libatm.so
 vendor/lib64/libawb1.so
@@ -798,6 +811,7 @@ vendor/lib64/libfacepose.so
 vendor/lib64/libfactorylib.so
 vendor/lib64/libflash.so
 vendor/lib64/libfprint-x64.so
+vendor/lib64/libframework.so
 vendor/lib64/libglslcompiler.so
 vendor/lib64/libgyrostab.so
 vendor/lib64/libhdr.so
@@ -864,7 +878,9 @@ vendor/lib64/libsprdswisp.so
 vendor/lib64/libsprd_omx_core.so
 vendor/lib64/libsrv_um.so
 vendor/lib64/libss-base.so
+vendor/lib64/libss-plugin.so
 vendor/lib64/libss-sprd.so
+vendor/lib64/libss-util.so
 vendor/lib64/libstagefright_soft_imaadpcmdec.so
 vendor/lib64/libstagefright_soft_mjpgdec.so
 vendor/lib64/libstagefright_sprd_deintl.so
@@ -890,6 +906,7 @@ vendor/lib64/libvendorutils.so
 vendor/lib64/libXMPCore.so
 vendor/lib64/libXMPFiles.so
 vendor/lib64/libyuv420_scaler.so
+vendor/lib64/libztesensor.so
 vendor/lib64/npidevice/libcheckkeybox.so
 vendor/lib64/npidevice/libFactoryRadioTest.so
 vendor/lib64/npidevice/libgetuid.so
@@ -898,6 +915,7 @@ vendor/lib64/power.sprd.so
 vendor/lib64/production/libpubefuseapi.so
 vendor/lib64/vendor.sprd.hardware.aprd@1.0.so
 vendor/lib64/vendor.sprd.hardware.connmgr@1.0.so
+vendor/lib64/vendor.sprd.hardware.cplog_connmgr@1.0.so
 vendor/lib64/vendor.sprd.hardware.enhance@1.0.so
 vendor/lib64/vendor.sprd.hardware.log@1.0.so
 vendor/lib64/vendor.zte.subsys@1.0.so

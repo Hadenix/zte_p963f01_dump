@@ -1,4 +1,4 @@
-## s9863a1h10_Natv-user 9 PPR1.180610.011 101 release-keys
+## s9863a1h10_Natv-user 9 PPR1.180610.011 449 release-keys
 - Manufacturer: a1
 - Platform: sp9863a
 - Codename: P963F01D
@@ -7,14 +7,14 @@
 - Release Version: 9
 - Kernel Version: 4.4.147
 - Id: PPR1.180610.011
-- Incremental: 20190624.192052
+- Incremental: 20200422.090806
 - Tags: release-keys
 - CPU Abilist: arm64-v8a,armeabi-v7a,armeabi
 - A/B Device: false
 - Treble Device: true
 - Locale: en-US
 - Screen Density: undefined
-- Fingerprint: A1/A1_AT_P963F01/P963F01D:9/PPR1.180610.011/20190624.192052:user/release-keys
+- Fingerprint: A1/A1_AT_P963F01/P963F01D:9/PPR1.180610.011/20200422.090806:user/release-keys
 - OTA version: 
-- Branch: s9863a1h10_Natv-user-9-PPR1.180610.011-101-release-keys
+- Branch: s9863a1h10_Natv-user-9-PPR1.180610.011-449-release-keys
 - Repo: a1_p963f01d_dump

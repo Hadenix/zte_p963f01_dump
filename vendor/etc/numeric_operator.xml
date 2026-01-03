@@ -44,7 +44,7 @@
         <item>3631=SETAR</item>
         <item>3632=Digicel</item>
         <item>5051=Telstra</item>
-        <item>5052=Optus</item>
+        <item>5052=YES OPTUS</item>
         <item>5053=Vodafone AU</item>
         <item>5054=\t</item>
         <item>5055=Ozitel</item>
@@ -81,8 +81,8 @@
         <item>4003=FONEX</item>
         <item>4004=Nar Mobile</item>
         <item>36439=BTC</item>
-        <item>364390=BaTelCo</item>
-        <item>36449=NewCo</item>
+        <item>364390=BTC</item>
+        <item>36449=Aliv</item>
         <item>4261=Batelco</item>
         <item>4262=zain BH</item>
         <item>4264=VIVA</item>
@@ -398,17 +398,17 @@
         <item>2824=Beeline</item>
         <item>2825=Silknet</item>
         <item>2828=Silk</item>
-        <item>2621=Telekom</item>
+        <item>2621=Telekom.de</item>
         <item>2622=Vodafone.de</item>
-        <item>2623=O2</item>
+        <item>2623=o2 - de</item>
         <item>2624=Vodafone.de</item>
         <item>2625=E-Plus</item>
         <item>2626=T-Mobile</item>
         <item>2627=o2 - de</item>
-        <item>2628=O2</item>
+        <item>2628=o2 - de</item>
         <item>2629=Vodafone.de</item>
         <item>26210=\t</item>
-        <item>26211=O2</item>
+        <item>26211=o2 - de</item>
         <item>26212=\t</item>
         <item>26213=\t</item>
         <item>26214=\t</item>
@@ -816,9 +816,9 @@
         <item>22230=RFI</item>
         <item>22250=ILIAD</item>
         <item>22277=IPSE 2000</item>
-        <item>22288=Wind</item>
+        <item>22288=I WIND</item>
         <item>22298=Blu</item>
-        <item>22299=3 Italia</item>
+        <item>22299=3 ITA</item>
         <item>6121=Comstar</item>
         <item>6122=Moov</item>
         <item>6123=Orange</item>
@@ -950,8 +950,7 @@
         <item>4506=LGU+</item>
         <item>4508=KT</item>
         <item>2121=Vala</item>
-        <item>29341=IPKO</item>
-        <item>29341=D3 Mobile</item>
+        <item>29341=Mobitel</item>
         <item>2121=Z Mobile</item>
         <item>4192=zain KW</item>
         <item>4193=Wataniya</item>
@@ -1011,8 +1010,8 @@
         <item>4555=3</item>
         <item>4557=China Telecom</item>
         <item>2941=T-Mobile MK</item>
-        <item>2942=ONE</item>
-        <item>2943=A1.mkd</item>
+        <item>2942=A1 MK</item>
+        <item>2943=A1 MK</item>
         <item>6461=Airtel</item>
         <item>6462=Orange</item>
         <item>6463=Sacel</item>
@@ -1058,7 +1057,7 @@
         <item>3343=Movistar</item>
         <item>33410=Nextel</item>
         <item>33420=TELCEL</item>
-        <item>33430=movistar</item>
+        <item>33430=Movistar</item>
         <item>33440=Iusacell / Unefon</item>
         <item>33450=Iusacell</item>
         <item>33470=AT&amp;T</item>
@@ -1089,7 +1088,7 @@
         <item>6045=INWI</item>
         <item>6431=mCel</item>
         <item>6433=Movitel</item>
-        <item>6434=Vodacom</item>
+        <item>6434=VodaCom-MZ</item>
         <item>4141=MPT</item>
         <item>4145=Ooredoo</item>
         <item>4146=Telenor</item>
@@ -1188,7 +1187,7 @@
         <item>55280=Palau Mobile</item>
         <item>4255=Jawwal</item>
         <item>4256=Wataniya</item>
-        <item>7141=+movil</item>
+        <item>7141=+Movil</item>
         <item>7142=movistar</item>
         <item>71420=Movistar</item>
         <item>7144=Digicel</item>
@@ -1238,7 +1237,7 @@
         <item>26015=CenterNet</item>
         <item>26016=Mobyland</item>
         <item>26017=Aero2</item>
-        <item>2681=vodafone</item>
+        <item>2681=vodafone P</item>
         <item>2683=NOS</item>
         <item>2686=MEO</item>
         <item>26821=Zapp</item>
@@ -1272,7 +1271,7 @@
         <item>2507=SMARTS</item>
         <item>2509=Skylink</item>
         <item>25010=DTC</item>
-        <item>25011=Yota</item>
+        <item>25011=YOTA</item>
         <item>25012=Baykalwestcom</item>
         <item>25012=Akos</item>
         <item>25013=KUGSM</item>
@@ -1373,7 +1372,7 @@
         <item>65538=rain</item>
         <item>25030=Megafon</item>
         <item>2141=vodafone ES</item>
-        <item>2143=Orange SP</item>
+        <item>2143=Orange</item>
         <item>2144=Yoigo</item>
         <item>2145=TME</item>
         <item>2146=Vodafone ES</item>
@@ -1484,7 +1483,7 @@
         <item>5391=U-CALL</item>
         <item>53943=\t</item>
         <item>53988=Digicel</item>
-        <item>37412=bmobile</item>
+        <item>37412=TSTT</item>
         <item>374130=Digicel</item>
         <item>6051=Orange TN</item>
         <item>6052=TUNISIE TELECOM</item>
@@ -1501,7 +1500,7 @@
         <item>3385=Digicel</item>
         <item>5531=TTC</item>
         <item>5541=Teletok</item>
-        <item>6411=Airtel</item>
+        <item>6411=Airtel Uganda</item>
         <item>64110=MTN</item>
         <item>64111=Uganda Telecom</item>
         <item>64114=Africell Uganda</item>
@@ -1910,5 +1909,6 @@
         <item>22615=RO 2K Telecom</item>
         <item>23866=Telia-Telenor DK</item>
         <item>24214=ice.net</item>
+        <item>72438=Claro</item>
     </string-array>
 </resources>

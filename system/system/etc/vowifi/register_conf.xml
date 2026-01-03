@@ -10,5 +10,5 @@
     userAgent The UA will be used with VOWIFI sip
  -->
 <AccountSettings>
-    <operator spn="Telstra AUS" mcc="505" mnc="001,071,072" userAgent="Telstra ZTE Blade A3 2019-T Android9 T01" />
+    <operator spn="Telstra AUS" mcc="505" mnc="001,071,072" userAgent="Telstra ZTE Blade_A3_2020-T Android9 T02" />
 </AccountSettings>

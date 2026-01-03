@@ -3,4 +3,7 @@
     <secure key = "swipe_up_to_switch_apps_enabled"
         value = "0"
     />
+    <secure key = "assist_disclosure_enabled"
+        value = "0"
+    />
 </settings>

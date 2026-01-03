@@ -68,9 +68,10 @@ Description:
         <OperatorOverrideInfo simNumeric="334020" plmnNumeric="29403" plmnOverride="MKD"/>
         <OperatorOverrideInfo simNumeric="334020" plmnNumeric="25701" plmnOverride="BY VELCOM"/>
         <OperatorOverrideInfo simNumeric="334020" plmnNumeric="22005" plmnOverride="SRB"/>
-
+        <!-- TELCEL -->
+        <RoamingCancelInfo simNumeric="334020" plmnNumeric="334"/>
         <!-- Sweden -->
-    <RoamingCancelInfo simNumeric="240" plmnNumeric="240"/>
+        <RoamingCancelInfo simNumeric="240" plmnNumeric="240"/>
 
         <!-- Finland -->
         <RoamingCancelInfo simNumeric="244" plmnNumeric="244"/>
@@ -154,6 +155,9 @@ Description:
         <OperatorOverrideInfo simNumeric="71606" plmnOverride="Movistar" />
 
         <OperatorOverrideInfo simNumeric="71610" showSpn="false" showPlmn="true"/>
+
+        <OperatorOverrideInfo simNumeric="71617" showSpn="false" showPlmn="true"/>
+
         <!-- Dominican -->
         <OperatorOverrideInfo simNumeric="37002" plmnOverride="Claro" showSpn="false" showPlmn="true"/>
 
@@ -206,10 +210,19 @@ Description:
         <!-- DTAC -->
         <RoamingCancelInfo simNumeric="52005,52018" plmnNumeric="52005,52018"/>
 
+        <!-- BS-ALIV -->
+        <OperatorOverrideInfo simNumeric="36449" plmnNumeric="36449" plmnOverride="Aliv" showSpn="false" showPlmn="true"/>
+
         <!-- ETB 4G -->
         <OperatorOverrideInfo simNumeric="732187" showSpn="true" showPlmn="false"/>
 
         <!-- Maxis -->
-        <RoamingCancelInfo simNumeric="50218" plmnNumeric="50212" rat="2"/>
-        <RoamingCancelInfo simNumeric="502153,50211" plmnNumeric="50219" rat="2,3,9,10,11,15"/>
+        <RoamingCancelInfo simNumeric="50218" plmnNumeric="50212" rat="01,02,16"/>
+        <RoamingCancelInfo simNumeric="502153,50211" plmnNumeric="50219" rat="01,02,03,09,10,11,15,16,17"/>
+        <OperatorOverrideInfo simNumeric="502153" plmnNumeric="50219" plmnOverride="unifi"/>
+        <!-- S.Africa Vodacom -->
+        <OperatorOverrideInfo simNumeric="65101" plmnOverride="Vodacom" showPlmn="true"/>
+
+        <!-- Cyprus -->
+        <RoamingCancelInfo simNumeric="280" plmnNumeric="280"/>
 </OperatorOverrideInfos>

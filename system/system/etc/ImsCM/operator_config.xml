@@ -873,6 +873,140 @@
         stayVolteInAudioCall            = "false"
     />
 
+    <!-- VODAFONE TR -->
+    <operator-config
+        operatorName                    = "vodafone_tr"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "true"
+        cellPref4gDbmLow                = "-115"
+        cellPref4gDbmHigh               = "-106"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- VODAFONE GR -->
+    <operator-config
+        operatorName                    = "vodafone_gr"
+
+        vowifiOnAirPlaneMode            = "false"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-118"
+        lteRsrpHigh                     = "-110"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "true"
+        cellPref4gDbmLow                = "-118"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-106"
+        cellPref3gDbmHigh               = "-110"
+        cellPref2gDbmLow                = "-100"
+        cellPref2gDbmHigh               = "-94"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
     <!-- TELCEL -->
     <operator-config
         operatorName                    = "telcel"
@@ -1007,6 +1141,73 @@
         stayVolteInAudioCall            = "false"
     />
 
+    <!-- Etisalat AE -->
+    <operator-config
+        operatorName                    = "etisalat_ae"
+
+        vowifiOnAirPlaneMode            = "false"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "AE,ARE"
+
+        stayVolteInAudioCall            = "false"
+    />
+
     <!-- MTN -->
     <operator-config
         operatorName                    = "mtn"
@@ -1074,7 +1275,7 @@
         stayVolteInAudioCall            = "false"
     />
 
-    <!-- Claro -->
+    <!-- CLARO -->
     <operator-config
         operatorName                    = "claro"
 
@@ -1085,13 +1286,13 @@
 
         triggerVowifiAfter4g            = "false"
 
-        lteRsrpLow                      = "-119"
-        lteRsrpHigh                     = "-116"
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
 
-        wifiIdleRssiLow                 = "-85"
+        wifiIdleRssiLow                 = "-82"
         wifiIdleRssiHigh                = "-75"
-        wifiCallRssiLow                 = "-85"
-        wifiCallRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
 
         qosAudioLossMedium              = "30"
         qosAudioJitterMedium            = "200"
@@ -1141,6 +1342,73 @@
         stayVolteInAudioCall            = "false"
     />
 
+    <!-- Claro DO-->
+    <operator-config
+        operatorName                    = "claro_do"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-119"
+        lteRsrpHigh                     = "-116"
+
+        wifiIdleRssiLow                 = "-85"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-85"
+        wifiCallRssiHigh                = "-75"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "7"
+        volteCallThresholdLoopCount     = "5"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "false"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "true"
+        cellPref4gDbmLow                = "-109"
+        cellPref4gDbmHigh               = "-104"
+        cellPref3gDbmLow                = "-108"
+        cellPref3gDbmHigh               = "-99"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
     <!-- SMART -->
     <operator-config
         operatorName                    = "smart"
@@ -1155,10 +1423,10 @@
         lteRsrpLow                      = "-115"
         lteRsrpHigh                     = "-106"
 
-        wifiIdleRssiLow                 = "-82"
-        wifiIdleRssiHigh                = "-75"
-        wifiCallRssiLow                 = "-75"
-        wifiCallRssiHigh                = "-70"
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
 
         qosAudioLossMedium              = "30"
         qosAudioJitterMedium            = "200"
@@ -1202,8 +1470,8 @@
 
         mobikeAnotherApTimeout          = "6000"
 
-        vowifiOnRoaming                 = "true"
-        countryCodes                    = ""
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "PH,PHL"
 
         stayVolteInAudioCall            = "false"
     />
@@ -1480,7 +1748,7 @@
     <operator-config
         operatorName                    = "mts"
 
-        vowifiOnAirPlaneMode            = "false"
+        vowifiOnAirPlaneMode            = "true"
 
         popupErrorNotification          = "true"
         popupErrorRetryCount            = "3"
@@ -1956,7 +2224,7 @@
 
         triggerVowifiAfter4g            = "false"
 
-        lteRsrpLow                      = "-118"
+        lteRsrpLow                      = "-116"
         lteRsrpHigh                     = "-110"
 
         wifiIdleRssiLow                 = "-82"
@@ -1997,7 +2265,7 @@
         customRetryAttemptTimes         = ""
 
         cellularPreferred432Vowifi      = "true"
-        cellPref4gDbmLow                = "-118"
+        cellPref4gDbmLow                = "-116"
         cellPref4gDbmHigh               = "-110"
         cellPref3gDbmLow                = "-110"
         cellPref3gDbmHigh               = "-106"
@@ -2224,8 +2492,8 @@
 
         triggerVowifiAfter4g            = "false"
 
-        lteRsrpLow                      = "-115"
-        lteRsrpHigh                     = "-106"
+        lteRsrpLow                      = "-118"
+        lteRsrpHigh                     = "-108"
 
         wifiIdleRssiLow                 = "-82"
         wifiIdleRssiHigh                = "-75"
@@ -2264,13 +2532,13 @@
         customRetryPolicyLogic          = "false"
         customRetryAttemptTimes         = ""
 
-        cellularPreferred432Vowifi      = "false"
-        cellPref4gDbmLow                = "-130"
-        cellPref4gDbmHigh               = "-110"
-        cellPref3gDbmLow                = "-120"
-        cellPref3gDbmHigh               = "-105"
-        cellPref2gDbmLow                = "-110"
-        cellPref2gDbmHigh               = "-99"
+        cellularPreferred432Vowifi      = "true"
+        cellPref4gDbmLow                = "-118"
+        cellPref4gDbmHigh               = "-108"
+        cellPref3gDbmLow                = "-108"
+        cellPref3gDbmHigh               = "-98"
+        cellPref2gDbmLow                = "-102"
+        cellPref2gDbmHigh               = "-92"
 
         mobikeAnotherApTimeout          = "6000"
 
@@ -2760,6 +3028,140 @@
 
         triggerVowifiAfter4g            = "false"
 
+        lteRsrpLow                      = "-112"
+        lteRsrpHigh                     = "-103"
+
+        wifiIdleRssiLow                 = "-85"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-85"
+        wifiCallRssiHigh                = "-75"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "FR,FRA"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- TELENOR PK -->
+    <operator-config
+        operatorName                    = "telenor_pk"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "PK,PAK"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- TELENOR NO -->
+    <operator-config
+        operatorName                    = "telenor_no"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
         lteRsrpLow                      = "-115"
         lteRsrpHigh                     = "-106"
 
@@ -2816,9 +3218,76 @@
         stayVolteInAudioCall            = "false"
     />
 
-    <!-- TELENOR -->
+    <!-- Telenor BG -->
     <operator-config
-        operatorName                    = "telenor"
+        operatorName                    = "telenor_bg"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- Telenor SE -->
+    <operator-config
+        operatorName                    = "telenor_se"
 
         vowifiOnAirPlaneMode            = "true"
 
@@ -3616,6 +4085,3222 @@
 
         vowifiOnRoaming                 = "false"
         countryCodes                    = "MY,MYS"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- AIRTEL -->
+    <operator-config
+        operatorName                    = "airtel"
+
+        vowifiOnAirPlaneMode            = "false"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-85"
+        wifiIdleRssiHigh                = "-65"
+        wifiCallRssiLow                 = "-85"
+        wifiCallRssiHigh                = "-65"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- OMANTEL -->
+    <operator-config
+        operatorName                    = "omantel"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- STC -->
+    <operator-config
+        operatorName                    = "stc"
+
+        vowifiOnAirPlaneMode            = "false"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "SA,SAU"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- ZAIN -->
+    <operator-config
+        operatorName                    = "zain"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-85"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-85"
+        wifiCallRssiHigh                = "-75"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- ZAIN KW -->
+    <operator-config
+        operatorName                    = "zain_kw"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- TURKCELL -->
+    <operator-config
+        operatorName                    = "turkcell"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- ATT MX -->
+    <operator-config
+        operatorName                    = "att"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- VIVACOM -->
+    <operator-config
+        operatorName                    = "vivacom"
+
+        vowifiOnAirPlaneMode            = "false"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- PERSONAL -->
+    <operator-config
+        operatorName                    = "personal"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- Beeline -->
+    <operator-config
+        operatorName                    = "beeline"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- CWP PA  -->
+    <operator-config
+        operatorName                    = "cwp"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "true"
+        cellPref4gDbmLow                = "-115"
+        cellPref4gDbmHigh               = "-106"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "PA,PAN"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- HOTMOBILE -->
+    <operator-config
+        operatorName                    = "hotmobile"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- TELIA -->
+    <operator-config
+        operatorName                    = "telia"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- 2DEGREES NZ -->
+    <operator-config
+        operatorName                    = "2degrees"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- TELECOM -->
+    <operator-config
+        operatorName                    = "telecom"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "MA,MAR"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- BATELCO -->
+    <operator-config
+        operatorName                    = "batelco"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- SAFARICOM -->
+    <operator-config
+        operatorName                    = "safaricom"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-85"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-85"
+        wifiCallRssiHigh                = "-75"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- M1 -->
+    <operator-config
+        operatorName                    = "m1"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- DNA -->
+    <operator-config
+        operatorName                    = "dna"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- ELISA -->
+    <operator-config
+        operatorName                    = "elisa"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- eir -->
+    <operator-config
+        operatorName                    = "eir"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "true"
+        cellPref4gDbmLow                = "-115"
+        cellPref4gDbmHigh               = "-106"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- LETAI -->
+    <operator-config
+        operatorName                    = "letai"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- SWISSCOM -->
+    <operator-config
+        operatorName                    = "swisscom"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "true"
+        cellPref4gDbmLow                = "-115"
+        cellPref4gDbmHigh               = "-106"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Cayman -->
+    <operator-config
+        operatorName                    = "flow_ky"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "KY,CYM"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Jamaica -->
+    <operator-config
+        operatorName                    = "flow_jm"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "JM,JAM"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Anguilla -->
+    <operator-config
+        operatorName                    = "flow_ai"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "AI,AIA"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Antigua -->
+    <operator-config
+        operatorName                    = "flow_ag"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "AG,ATG"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Barbados -->
+    <operator-config
+        operatorName                    = "flow_bb"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "BB,BRB"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW British Virgin Islands -->
+    <operator-config
+        operatorName                    = "flow_vg"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "VG,VGB"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Dominica -->
+    <operator-config
+        operatorName                    = "flow_dm"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "DM,DMA"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Grenada -->
+    <operator-config
+        operatorName                    = "flow_gd"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "GD,GRD"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Montserrat -->
+    <operator-config
+        operatorName                    = "flow_ms"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "MS,MSR"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW St. Kitt's & Nevis -->
+    <operator-config
+        operatorName                    = "flow_kn"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "KN,KNA"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW St. Lucia -->
+    <operator-config
+        operatorName                    = "flow_lc"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "LC,LCA"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW St. Vincent -->
+    <operator-config
+        operatorName                    = "flow_vc"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "VC,VCT"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Turks & Caicos -->
+    <operator-config
+        operatorName                    = "flow_tc"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "TC,TCA"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Bahamas -->
+    <operator-config
+        operatorName                    = "flow_bs"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "BS,BHS"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- FLOW Trinidad & Tobago -->
+    <operator-config
+        operatorName                    = "flow_tt"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-79"
+        wifiIdleRssiHigh                = "-72"
+        wifiCallRssiLow                 = "-79"
+        wifiCallRssiHigh                = "-72"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "TT,TTO"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- PLUS -->
+    <operator-config
+        operatorName                    = "plus"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- KPN Netherlands -->
+    <operator-config
+        operatorName                    = "kpn"
+
+        vowifiOnAirPlaneMode            = "false"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-122"
+        lteRsrpHigh                     = "-114"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "true"
+        cellPref4gDbmLow                = "-122"
+        cellPref4gDbmHigh               = "-114"
+        cellPref3gDbmLow                = "-110"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-104"
+        cellPref2gDbmHigh               = "-100"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "NL,NLD"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- PARTNER -->
+    <operator-config
+        operatorName                    = "partner"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "IL,ISR"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- PELEPHONE -->
+    <operator-config
+        operatorName                    = "pelephone"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- TELE2 -->
+    <operator-config
+        operatorName                    = "tele2"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "SE,SWE"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- JAZZ -->
+    <operator-config
+        operatorName                    = "jazz"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "PK,PAK"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- VIETNAMOBILE VN -->
+    <operator-config
+        operatorName                    = "vietnamobile_vn"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "VN,VNM"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- VIETTEL VN -->
+    <operator-config
+        operatorName                    = "viettel_vn"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "false"
+        countryCodes                    = "VN,VNM"
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- MOBILY -->
+    <operator-config
+        operatorName                    = "mobily"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
+
+        stayVolteInAudioCall            = "false"
+    />
+
+    <!-- Maxis MY -->
+    <operator-config
+        operatorName                    = "maxis"
+
+        vowifiOnAirPlaneMode            = "true"
+
+        popupErrorNotification          = "true"
+        popupErrorRetryCount            = "3"
+
+        triggerVowifiAfter4g            = "false"
+
+        lteRsrpLow                      = "-115"
+        lteRsrpHigh                     = "-106"
+
+        wifiIdleRssiLow                 = "-82"
+        wifiIdleRssiHigh                = "-75"
+        wifiCallRssiLow                 = "-75"
+        wifiCallRssiHigh                = "-70"
+
+        qosAudioLossMedium              = "30"
+        qosAudioJitterMedium            = "200"
+        qosAudioRttMedium               = "2000"
+        qosVideoLossMedium              = "20"
+        qosVideoJitterMedium            = "200"
+        qosVideoRttMedium               = "2000"
+
+        qosAudioLossLow                 = "40"
+        qosAudioJitterLow               = "300"
+        qosAudioRttLow                  = "3000"
+        qosVideoLossLow                 = "30"
+        qosVideoJitterLow               = "300"
+        qosVideoRttLow                  = "3000"
+
+        vowifiThresholdLoopCount        = "7"
+        vowifiQosLoopCount              = "7"
+        volteThresholdLoopCount         = "15"
+        volteCallThresholdLoopCount     = "15"
+
+        quicklyCalculatePolicyLogic     = "true"
+        quicklyCalculateTime            = "1"
+
+        exactlyCalculatePolicyLogic     = "true"
+        exactlyCalculateLastCount       = "2"
+
+        punitivePolicyLogic             = "true"
+        punitiveIntervalTime            = "5"
+        punitiveMaxTime                 = "30"
+
+        customRetryPolicyLogic          = "false"
+        customRetryAttemptTimes         = ""
+
+        cellularPreferred432Vowifi      = "false"
+        cellPref4gDbmLow                = "-130"
+        cellPref4gDbmHigh               = "-110"
+        cellPref3gDbmLow                = "-120"
+        cellPref3gDbmHigh               = "-105"
+        cellPref2gDbmLow                = "-110"
+        cellPref2gDbmHigh               = "-99"
+
+        mobikeAnotherApTimeout          = "6000"
+
+        vowifiOnRoaming                 = "true"
+        countryCodes                    = ""
 
         stayVolteInAudioCall            = "false"
     />

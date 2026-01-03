@@ -161,6 +161,9 @@ on post-fs-data
        mkdir /data/vendor 0751 root root
        mkdir /data/vendor/local 0751 root root
        # slogmodem config dir
+       mkdir /data/ylog 0770 shell system
+       mkdir /data/local 0751 root root
+       mkdir /data/local/slogmodem 0770 shell system
        mkdir /data/vendor/ylog 0770 shell system
        mkdir /data/vendor/local/slogmodem 0770 shell system
       mkdir /data/vendor/local/mlogservice 0770 shell system 
@@ -499,6 +502,9 @@ on boot
     chown system system /sys/class/sprd_sensorhub/sensor_hub/op_download
     chown system system /sys/class/sprd_sensorhub/sensor_hub/mag_cali_flag
     chown system system /sys/class/sprd_sensorhub/sensor_hub/sensorhub
+    chown system system /sys/class/sprd_sensorhub/sensor_hub/raw_data3
+    chown system root /sys/class/sprd_sensorhub/sensor_hub/raw_data4
+    chown system system /sys/class/sprd_sensorhub/sensor_hub/light_sensor_calibrator
 
     chmod 660 /sys/class/sprd_sensorhub/sensor_hub/iio/trigger/current_trigger
     chmod 660 /sys/class/sprd_sensorhub/sensor_hub/batch
@@ -512,6 +518,9 @@ on boot
     chmod 660 /sys/class/sprd_sensorhub/sensor_hub/op_download
     chmod 660 /sys/class/sprd_sensorhub/sensor_hub/mag_cali_flag
     chmod 660 /sys/class/sprd_sensorhub/sensor_hub/sensorhub
+    chmod 666 /sys/class/sprd_sensorhub/sensor_hub/raw_data3
+    chmod 666 /sys/class/sprd_sensorhub/sensor_hub/raw_data4
+    chmod 666 /sys/class/sprd_sensorhub/sensor_hub/light_sensor_calibrator
 
 on property:ro.bootmode=factorytest && property:ro.debuggable=0
     write /config/usb_gadget/g1/UDC ${sys.usb.controller}
